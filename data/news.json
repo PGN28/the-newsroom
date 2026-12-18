@@ -1,239 +1,230 @@
 {
-  "updated_at": "2026-12-18T05:27:11.236211+00:00",
+  "updated_at": "2026-12-18T15:02:38.082086+00:00",
   "source": "GDELT DOC API with Google News RSS fallback",
   "window_hours": 72,
   "max_per_section": 12,
   "sections": {
     "India": [
       {
-        "title": "Supreme Court orders NABARD to pay Rs 74.75 crore to Kolhapur bank; 98% of farmers to benefit - Deccan Herald",
-        "description": "Supreme Court orders NABARD to pay Rs 74.75 crore to Kolhapur bank; 98% of farmers to benefit    Deccan Herald",
-        "source": "Deccan Herald",
-        "domain": "Deccan Herald",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNczZ4czBIeTZpeWRiUklTckpJN0Z5NC1aby1waFNSelJ5NERTM21seEdYTXYtS3pFWW1GWDRhQ2RnWGpNdzY3aDByLXpWd01JMFliMWh0bFVRUGF4ZWhfUDE4UTdJdFlFeVYwVDVOMDZfOHJMckxoMWtHRHZic3ZsdnNqMlI4b2F1UzlhZHVNWmRXWTR6WGJrM2MwLWY3TklvZWVEa0RrSjlPRWVIU1gwR0ZWOXI0TUhhT3hiUnltMnhiOGpLdDQ4UzdhekdGZw?oc=5",
-        "published": "2026-12-18T04:14:24+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Supreme Court Acquits 2 Brothers In 43-Year-Old Attempt To Murder Case - NDTV",
-        "description": "Supreme Court Acquits 2 Brothers In 43-Year-Old Attempt To Murder Case    NDTV",
+        "title": "Additional Solicitor General KM Nataraj Recommended As Supreme Court Judge - NDTV",
+        "description": "Additional Solicitor General KM Nataraj Recommended As Supreme Court Judge    NDTV",
         "source": "NDTV",
         "domain": "NDTV",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOek9xWnVfMnBKa1VJQTV3aXdIM2lhak0xckZKWndpVE1FYXBUelB6R25KY3I1MEgzN1p6SHRpU29CN0gxQkhrYmtKR1F4R25pN3JpVWp2dGR0VFB4UE5pSmFjV3M5c0NKb0E2SV9DajI5SnpoTzhVb1pCNHpNVkp3ckFLcDVPSVBELUZXVEdjTUU4dXNLVFlCZjFTR2hzakNNV0ZOOW83MTFpLVpUOU42NNIBuAFBVV95cUxQMjJDS0p6alZRRk9oQWpXSVFOYXplenRNMFhIbTRqdFVJazhGeVJtNFFZZ2JIU1BZVXVUSEJMNUZid0pRVVhYVlcyVHI2YjdSZERFQ2xLdWI1QmdHRmVUS1FIU3FicDZXTlJvaDdQREJtWUpQc1YzUlNCXzk1bzdFaU5OMEtxRjFDckV3UXY5TzViUkRDc21HWTZoQ2hNZHEzMlYwamFxMlJsM0ZDRWdoaGNEaWRJNGdf?oc=5",
-        "published": "2026-12-18T02:45:17+00:00",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1JCN0FvQ1NMc01xdF9HX09OODllV2dKZnhPUVk5ekNPT3pYUVR6ZVZFMnU5Q3JzVGlOOUFIcXQweHNnZV9WbzNGRUEtRVN6WDlqeFZzcm1mWExyWFQ3bFBnVUpzYUdQRDd5b1FOUUtwQThoaU15bENZb1RiaXhfZmRsWmdWX1NRZzVrUjhYVG1GeVVFaVJKbU1sTzY1R1psQlpRMHhjanJjT3FBcWlkNG9vdFRTZ9IBvgFBVV95cUxNR2lHY2tjdUhNRENqUnFLSmJJeEZiZ0FLR0Nwc3R1bm80azA2OGtaam5aQ3VDTXhURzgyVXBHUGFIaUZrR1hKcGY5dzFmdjNTUldSMTdDMi03bW9LUXAwZ3lCMW1uVm85SVRicXcwQmpIUlEzTEpkMVlmSWltZzlxbHNZd1ZTZ19veHlGamlQMFFCdXlLbzY0a25OUHQyX3ZRZ3lVa3plNzB3RVVVNHJwZ09aQ2pnUDd6ME0zUmt3?oc=5",
+        "published": "2026-12-18T14:46:17+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "An Australian homeowner's driveway collapsed after excavation work at a neighbouring apartment constructi - The Times of India",
-        "description": "An Australian homeowner's driveway collapsed after excavation work at a neighbouring apartment constructi    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQc3Z4S09PdE5zNlpyYXlNYkJuaGpyVGl1dmVhcTE2Q1hreVBFbGJpaUFVdWZkN3dBQThTYjRjajdSd2ZBQjNzZHY0d3ViOUlMdVlBZUV1MkFVMlNaVmNQclM1MjJJSmtpN1RvVjlvRmQtVTR0WlBESFpWQ3F2SEFvOFNVTWhfYWlDM3JvS0E4ZmtSdngxcGpCcURERkdjT1h0TklEMi04TVFRdGJIN1J0em9LN3JjZF9HSmlLOEtyZXBaWkV4TGlxLVhERHF1dk5OeEFhMVhFYWFTZjJRTzU1Nmw0NkJmN25UUXplcFlyemVGMm85QlRlMFk1bnotQVNMTDR4WUo2VTliWld1alp5Z0hodHFxRFhhLXU5NzNXdXNRc3BONkRsQ3hidktnWUtWbDdQZ2xOSXp5WENnVnRDM0E0Y29TbXhWZk8xVU16N0hxM0JfSHBDUXpaQUZsMVJXR3lZa0pLNlRrQkNQaHRjb255T1BWN1YzcjJfbDBVV2d0VnBtei1ZNVp2MU5xOWdnTy1jTTl6dGxMeThxWlRXNNIBpgNBVV95cUxNbkhSSnlLMUh5VlgxLXBzamxMS0NBQmpSaVZSVEhhWms4ZEpLLWQtNlc1MWoxeUU5SzVsczJWV1Y5MlBZM2VlR0otdFFZT19WQ3ZmWG5BNWk0NHlmd1NPQ29STDVOSlh4X2NGRDVjU0wyemxtQ2llSmhLTkNKT2FKTDh2T3JKYUpYV3h4TTNEeFRiTTN2dEc1NmFVZVpRZmJKTDNHaXN4ZFA5RFA5ckI2RnNnU0E2dHFaWlVLU1NMME54cjZlWFhscFVIV0tSdkFQZVdfZU9VQlRCRG9LVDhxNkw1bUxocUxEVVl0OGhwNEg1emdiQ2V6WGJSRk83OEF4NFpkam94XzZLS09lTVkwSmVOckRlRU50OE5aX3BCdWlidXI2TktvX0l6YW5WWjZzWE9fRGE0Sk1sdW1PMV8tRUxtVDFhWHNHQjFnSHF6aGRVc3Q4Y3A4aWVWNnZjRXdVZ0NTVVlaSU1wYlhIUGdPSm4xTXNqdHU1ODBFUUVGTTlSbDJzYWg0WDlVRlV3RlVua3NxV1U1cTJKMlJObG5Bc053RkpVZw?oc=5",
-        "published": "2026-12-18T02:31:00+00:00",
+        "title": "Supreme Court rejects Pawan Khera's plea against charges over remarks on PM Modi, sets 8-month deadline for trial - Deccan Herald",
+        "description": "Supreme Court rejects Pawan Khera's plea against charges over remarks on PM Modi, sets 8-month deadline for trial    Deccan Herald",
+        "source": "Deccan Herald",
+        "domain": "Deccan Herald",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMVJtbUs0VXBiMDVNODZLenFNOU9OdlNpS2pxOUZBZTNrUzNXcHNRZFJ1OVpTbDZGQTI4OFNxVHFhM1ZpWGJ3UDZGV3RWRm11OVg2T1lkTVE1UGdJc0tNd3cwRHk1VTdYUWw4MktwUTlLdkhLV0ZDQjhzekoxTWYxVWlDM1JQWDZxaHdQQUFLcmtDSUZwc05lOS1KLUhDRkhvS0lGUWlnNUMwVkQybXZlbjlGeGtkNUl4M25WdWFVS2tySFdNTVBocUtXcDB6bFdjYmRsWjRrVmktNk82S0JaSG5TbDhWOVVDaVE?oc=5",
+        "published": "2026-12-18T14:35:17+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "NLU Jodhpur finishes runner-up at 31st Stetson International Environmental Moot Court Competition — India Rounds - SCC Online",
-        "description": "NLU Jodhpur finishes runner-up at 31st Stetson International Environmental Moot Court Competition — India Rounds    SCC Online",
-        "source": "SCC Online",
-        "domain": "SCC Online",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ3pQQlZEV1JQczkxVERxWnNKcHR0TWc4NnJMSl93NG1yWUxDZ2Q3MWZpcWIwQ0RUdmJiVzl3OUQ3R3pVUkZHRVFVVnFPR3ZVbEZJdW02NFU0ZXBQbm83aUgtc1JqRXNEUFNNeE1fYjhTeElMbDJDeXJzNzVuUDAyYTM1bGFrekJjTVJHczdnUXZ5Zl9XLUJHZUthWHVtazNoSnFTU3pnb0dyRWZZYThlb0x6dU5aS1FhYnNKTm04cXR0OFZUNU15ekxtYjlLZw?oc=5",
-        "published": "2026-12-18T02:30:48+00:00",
+        "title": "Air India plane crash in Ahmedabad: Supreme Court to hear probe pleas on January 28 - The Economic Times",
+        "description": "Air India plane crash in Ahmedabad: Supreme Court to hear probe pleas on January 28    The Economic Times",
+        "source": "The Economic Times",
+        "domain": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmJlSE5qX3U0cnlFWkZ5SlpjYkd1RjV4Zlh0T1pMUmphcC1WM3FScHV5SEhoYzlZYWxPMjd6eC1ZMkNfUHpESkFtQnIwMXJ6TDBsanhvUW9jVjIzanh5LUNhQVpVb0J4YXJjM21XcmpscExaOU9FTXpNRG5rRFdkdkotdF9PTDVOU0ZpS0ZVUFpUSHdSb3FNbzBVYnpEbXRnU2t3RnBZbTdQTGNrQlNhbHVtNXlvQ0hxaER0ZGhlNEpOelNZTUtxMFo5MFNmSkUxNHk4UVpXWUFvbW1IWkNmQdIB5gFBVV95cUxOa3hmUndKVnBFeG45aEZaZ3dMNHNzNVVEODBfUGxMLXRqYXhKQklkZ3otT05tX2g5TDdfMG41WkRYMkZJVVZSbGt3U051YmFLQUFlanlSZVRpbVVpdGVZaUFDRUZ5SnJ4ZmZoSkNxclloOUU5aWhCXzJEUXU5YTFVb1lOazFLVE43bmMwZ3ViaEotLTA4ZmhkSGRRbWJMT0dVWWVITHpvUTJlT1JRMDQ4VUhkbDE2RmRpTkxTZ0lQWjBCOFIzSEpaTjkxRWN3Y3NPdHcxbkJoT2EzT2V2QnFtVWRhLU9UZw?oc=5",
+        "published": "2026-12-18T14:27:11+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "No construction in entire Ganga floodplain: Supreme Court - The Tribune",
-        "description": "No construction in entire Ganga floodplain: Supreme Court    The Tribune",
-        "source": "The Tribune",
-        "domain": "The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFVrdmNGR01Sd1ZpODVoVjFwdC1LYkNodHNJTm9oOHpBSWxyTGdtNHJMWDhpQzRPcFZZdnlJY2thRE5EVXJmajB4VW9FMWctdG96a2d5Q1pXeWZJRlpMbURuanVQa3lZTzVZR1AxVmJKTFdPTDhFVjZyZUczVjFxT3B5Q2FJd0ZKSHZIRnl2ZVZDTEp0eEtQMlJKZTZwUdIBogFBVV95cUxOVkNnOEp5eEdMZW1DbHlOSmxNXzZRY2hYQWJ1YVZCMFktdTd2c3ZJdm1MWE1KVmx0LU1RYVRWenU5YnZ6SGZ0dkF3OENxZ2dSczlkbmpDeFVZWEoweC12SUFQRzN3U05BbThWNUxqZ2pQMFRZdW9qLU9tOUdzZzhTWmtTc0lJNnZXSnlXUzh4Y2tvZ2d6cjhkTXhDR3AzNVFmaEE?oc=5",
-        "published": "2026-12-18T02:12:31+00:00",
+        "title": "Supreme Court forms nine-member panel to examine acquisition of animals by Vantara - Deccan Herald",
+        "description": "Supreme Court forms nine-member panel to examine acquisition of animals by Vantara    Deccan Herald",
+        "source": "Deccan Herald",
+        "domain": "Deccan Herald",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWhQUVh4ZVpvQV9TWU82T3BXbVlGTU1UVHdPU3JuNUhQY1VNbWNBc0F6V0FLczVfV042cTVpWGdBRUw5cmVMclVRUkE0clRtY0dHUWVVc2ZRcnBEcU1kSWhheHZNWGlUbXpzTUpkR1hGMUhwRUdpaDZPdGJkYTVtMWV1eHVLN2lMVHNBbk56a3VpckNpQXU0Q2R2LWE4QTBNRTl1bVhZYVdmSFJ4aUs5WG1yTURBaktpS1pSaURkVm1ub3lnMDBXel9lWVdBZw?oc=5",
+        "published": "2026-12-18T14:25:19+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Madras high court warns of Presidential rule in Tamil Nadu over government flouting court orders - The Times of India",
-        "description": "Madras high court warns of Presidential rule in Tamil Nadu over government flouting court orders    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYzh2SUJ1UXFfekVtdjFOUXBYYzNnUElydFJxdUtRV3lMWW9rM2NQWkZWLU5XeXhvVXBycmN6QzZfRUVEUkJnU19Wa3R5ZllldXpGVjNDR2ctbl9reGRWLURRQWhLcVBVeFJuR1ZlM1hLcGM0UXI0cEUtNVZ1VVBSNDR2bWRKUEZmMTNmX1Uzc0tGSHJZQ2VSZm1ETnBmVmFKZDd0am40NU9iclhFOU40TngyMWpQVGtGM1Yxa0JOdWZxZjJvNU1IenFJMjcweXdFd3RXUEJvRXllbGZVc01NNUIyQzRiVlN5eENJV9IB8gFBVV95cUxQV1NmOWFBX2pSZ3BZNXpXUWE3bnROSlRRaFJkUkxaMGxPR3ZLV3Njc0pzbWNGM1BnSGFzbDhIZVlCU3hEank4NEMtZkVZaUVLWmhmSzNLeldZOEFSZ0NsV3YtZTJOVmtsMXJ1SGZLM3F4cnRoMTl1dThVbm9hVFRnTHpsQ21RWWR0UklrVUVxX3MzVzBRaGdISlZzWF9STnUyNG1aUk40WjFrYjdDSzNKaTBoWWdvaFB5clZwWmN4dUZCZVdDb0dzdFhnVkpYRFJreEFhYzhmMk1HQi10SUdGOHlvUEt5eDB5LXZVaWw1ZlJQUQ?oc=5",
-        "published": "2026-12-18T02:08:00+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Supreme Court set to draw line between legislators’ resignation, defection | India News - Hindustan Times",
-        "description": "Supreme Court set to draw line between legislators’ resignation, defection | India News    Hindustan Times",
+        "title": "Supreme Court allows state cricket body members to continue beyond tenure under Lodha reforms | India News - Hindustan Times",
+        "description": "Supreme Court allows state cricket body members to continue beyond tenure under Lodha reforms | India News    Hindustan Times",
         "source": "Hindustan Times",
         "domain": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazJEQTE5bGp5bDNsdWFIS3VqUEoyZDZESWxzNEh5dEs5UlVaSkpQU3NLajFRcFFTcl9KQTVFVVY3ZXdKbW1FbUJFcUtiUmhvX0dFeGtoeUxLVVpjSEZkdnItbmFVTUdFcXhWUzlJYmtLbWdJZV9yc3Q2WC1UU19paldNbXF4Y2VQY2JrVnc5cEhNMDFVOXNCOFRFTDY0Q3gzdnd0T0otdkk2VlNIdmlNMUpzdjNDcDQ0UVRoelNsamd1WmdLMzlmNG5tbTFPaUhv0gHWAUFVX3lxTFBBaWQ4bjFEZ1FZa2tyNXVfdEpVUFdhbUtQM3VLaHZEcjF0YkM2QS1rbml6SXVTajI2ak1YTXRBaklOMk5SQ3ltNzlnSWhfX2dtMGxLSTMxRUxpZFpPUElEanlRdXJicmR2QXRTS0djdkt0MTliaTNwakdoUWJTZk9LRjE0SnVmNko2VWpUMkdHQ0VMMlBBb29FcmRnOUpwSUxkeXJJdzdIU1I0Wl9XVnhkend5UUJ5Q3dMRkJmR0lKN2d5VkM3SkNSbXhTNkk0bDZoVTVjNGc?oc=5",
-        "published": "2026-12-18T02:06:31+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSEs4ekt5ZzlNR3lDYjRzempmeVVGMXJnUl95NWR2UHdHY3Fud1hUbk5JTV9HaEVDWHRsaGFzSEZnMGR4UWJnYXJZeXFtbmltdnVyQUcwcExxdjUwRG5kWW1oQWNrQ2oxUW1HQVpFVGJkNVhQVVVqakhLS3VXNGppNUNFYmZCWklSZkJ6ZDMyU2N2dmFYaWRKMk15N09tanlEWldFVk9wSENKaHNwSThBTlVHWUpiaU9uMHY0eVdQNHU0TTBPSWF6YTZlSmo3SHNnVGVHU2VOMDU0UVN4Xy0xNnoyYnhtNkd4dE55NdIB8gFBVV95cUxNQlgxNVktQzYtQ1IxZnoxZVIyMXBRelEtTGFRRDJVbERfNTBzLVAxM2Y0c2FQX1hsdm10VjRrNG1COGxJdnZoRTl6em52S0FkY0dOREI1Z3VFT3VvWXpYUlZKN0hidXFxaDBiZ1FkS05ZX09RdGlfU2tUelFYTWNfQmJ4M1phYmE0UUllajRnY3pBamZPczV0Ni1BekpwUi1Kd3hERFVOUHl6bHBCZXNSRk1OeXBDZWh1dS1PVENkN1pZTW9vdmI4Y2x1SU1jMGVwd19hRnJuOHNoZDJjeFJtRVhMTVJIMmFVUE01czJXN2pZQQ?oc=5",
+        "published": "2026-12-18T13:58:34+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Supreme Court urges Bar Council of India to review menstrual leave for law students - FlipItMoney",
-        "description": "Supreme Court urges Bar Council of India to review menstrual leave for law students    FlipItMoney",
-        "source": "FlipItMoney",
-        "domain": "FlipItMoney",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUndTN3NVMkR4RHdSZlhtZHkwUG5FcVc3Rkc5U2J1eXV6M3BWdDdQWF93NlRSMmxfQmY5TzMtQnljOFY5Ym1WMlBvTURFckY0YUluNXVMOXNwaS15TnVGX0dMMnU2RVIzVVFGV3FSbnNrZ2tWLU9Yby1QMkI0MExrTzVfWlJ0aUlOZlA5QWdzR1pILTJkaHVHTmR6YS1zUl9FVmZtNE9FYmxkd1poa2pj?oc=5",
-        "published": "2026-12-18T01:54:21+00:00",
+        "title": "Bengal must revisit policy denying welfare benefits to voters deleted from electoral rolls: Supreme Court - The Times of India",
+        "description": "Bengal must revisit policy denying welfare benefits to voters deleted from electoral rolls: Supreme Court    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbm93cWxvUlJkdWF3N1hJLUpsS0x3b0lMQjI1VlUtQ1dmd0plcDVqdlJtUm9nbUNHRTJDaGtyQTJWd3pTTF9JOUg0bXZaUzhDOUdXWlRwTjJnaUJXdmNSaUw0MkFCd2hESzZ4Z1hMZkdPNnJOMm5keTdmdGJlZkF3RHpxdTVSN2xlOU51Sm91OFdzSFgxeDJWeWpiMzBuZkdpTU1nN0h0Uk5jV0g0VDViaHl4YzlVbHdaeTQ4Q2JfYzh4TDBqM0JBTVpLZWdtenBCTm90VUhxU3NCRjY3WTFlZDM0UnlPdWFUUFF3YVFIeTlhMDRaX2xYLS1OSEpTMTk5Q1HSAYcCQVVfeXFMTWhtTzdJLUpEdXNJVzR1RVp6SmlrdmVpUnlVbGl4eXItcVdkQzVzM0xyU2xVRHJjM2RxbHF3Qk51R0RLSVlOTnhnOGRSNmRvRmZMMWZBLTZFRzBSZnZPaEc5VDFiSVJDRV94cjcyeEpxaENDaXlJZkJ0WG1MS21VbjQ5dDhEcmhrdTBveHBfbjBuQWVkWE1CaVpSWVB2UXlKSW1ndi1GczZsUjhHZXlLOEFDMjUxUGd6WXZtQzF3UW5oc3NKeW14dV9NS0YxZU9wZzhaY2hYay11bkdFdUF0b3FpZXlONVFNTjZYaW00T1kzOXNibV83WUdtR3RzV3RfblliTkUta0E?oc=5",
+        "published": "2026-12-18T13:46:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Supreme Court bars construction in Ganga floodplain, orders zoning by States - Decode Civils",
-        "description": "Supreme Court bars construction in Ganga floodplain, orders zoning by States    Decode Civils",
-        "source": "Decode Civils",
-        "domain": "Decode Civils",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbGZBSWcxaXRScTJEOUxTcDB1R0o1Y3RQS3F3NXd1UEk3REhWbVpCVG01dm9yVjd3bWpUMUNQS3IxQ2FadTRtcHJBUHlXWjNlTFhfSDRycFM5ZjVacXJUNERFZ1lNOE9vM2MyRk1PRmFEeXdtbWI0LUNNaVJrdVd6U3Nnb0ZPY1ZobGxRRWhlOWltYmQ3RU55cW1CWnEyQlBheExpSmdkdlVmc2VEY1hlTFJ5aHJNbEdyd015ejhYTTRFdHVIUXcwUTdhMDh6VzJEOFNkSXlZYWRvZHYtLXdvYmFYeXZOQnlNQVpXa3dTdVVpMi1hRzRySjJDdWg?oc=5",
-        "published": "2026-12-18T01:30:07+00:00",
+        "title": "Couple living as husband and wife 'sufficient' to frame dowry death, cruelty charges: SC - The New Indian Express",
+        "description": "Couple living as husband and wife 'sufficient' to frame dowry death, cruelty charges: SC    The New Indian Express",
+        "source": "The New Indian Express",
+        "domain": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTTZFT2VwWTFQcWZSb2pvRXNxSDVmM3FqZ3hITFpsYXNGNk1fM215XzBfSF9TTTJIOXVtaVMtX0Z5bFctLXdhUUlYQ0pOMlFTRU8xMDdnWV9aUUYyWmIwUmhWRW9lVURXUWJTMXpuZFFSV0VLaWhWWDdIMVhsQVVxNFdVd2NSMzhFRHhmWDZrVXFsc1pEZnRsRThJc2NZNDZBU01icXJIT3JseGxmWEc2THB0MWFpT1A1RDNHaEMwa2xmVlFtNnVhYzF5RkVGSzVC0gHeAUFVX3lxTE1CRGtVOHM1VG5rOHlCNEpaZ19wRGRUUy1Hd091ampVcnZBZDhiRjlqOGIzVkdwMlIxalNMbjg3dGlTMFZ3SmI5cDY0c2V1VklVYThPbUxGdTBCMXFuZGs5X0piNlR1LUpQSjNjTTR3eTVDNlJ5aVVlSl8weTF1U2FtcHc1cFo0bmhLcmMwUnE3UU9jZ2VpeDRSbkVBX1pSekFyZ1hEM1hRQ0lfbFFiSW1reXFPNy1CWWFINlNOR0hnR3ZSN01PeXBmOHhyWFRyYm1GS1FoY0xkZWpCNmxjdw?oc=5",
+        "published": "2026-12-18T13:43:29+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "All India Judicial Service under Article 312 - Decode Civils",
-        "description": "All India Judicial Service under Article 312    Decode Civils",
-        "source": "Decode Civils",
-        "domain": "Decode Civils",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUZRa2NEY2R0MDVwOTQwN0JZM1JaOFQ5V2ZETVpxZVNKd1kyOFFUblhUYk41d0tLLUR5b0FaZmZkNnJONU5KZUtCbEFSSjg5ZzhPN1dEdlJTcExfa2MzcXhRcVA4aDNzbFNQYkJxQTQ1Q1hKbDVkaDVXV3l0X2ZQN09wRHZwdTY0aFlOTVg0bE5RdVE5UURuMGRuMW5HVFgxdXNUaWVRY284TTI3bnRTNTNndXVLaFFtdXVOcmZPTk1zc0VERXNQbWNqN2xDWXFMMERz?oc=5",
-        "published": "2026-12-18T01:30:05+00:00",
+        "title": "From Indian to Kuwaiti, then stateless: Woman turns to SC for help - The Siasat Daily",
+        "description": "From Indian to Kuwaiti, then stateless: Woman turns to SC for help    The Siasat Daily",
+        "source": "The Siasat Daily",
+        "domain": "The Siasat Daily",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT3l0QldSekdCYXhTYmMxV1BHV0pWZHo4Mk1IVFEzb3pGOFJ3ckdnczRsZkdQVDcyUUNZNVAwd1JhQkQzNDAxeTJndmZES1NYSldoUU5VQ2tSQmFpVEhRZS1lUFJxWGdrTWE1MXNKdUw5U2lKbXROaWFwOWc1cjZ1Mkg0MElnSm16Y3FaT19TaDFNTzBVQ1lOd2xDUEc?oc=5",
+        "published": "2026-12-18T13:06:03+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Supreme Court: hotels need separate copyright licence for music on room TVs - Decode Civils",
-        "description": "Supreme Court: hotels need separate copyright licence for music on room TVs    Decode Civils",
-        "source": "Decode Civils",
-        "domain": "Decode Civils",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSE1lcDQ1UGFCekpYWHRBWVJod2JJaG9UeWtjcDlXRWlvckdfV0Q1ay1XXzJyUFZSM0ZMSndDOWJKeDJHeFBNcFg0b245TVJoT2kzT2x5N0VheklLM0J5ZGczUVg5RkdNNmpwaW14aGN6VkRzMmxoWW1CM0hjN2VKZjFzaE5JaUJ6TENWT3Nmam5TNVo2MkVIVHhHSUs4RUw5YnV1NkhVc3JacUh0emNZMXRuTlBfcndoRHRzc2R2czN2VHNHV2lqSXNkZl8xd0ZFMjJQVU5NV2dXMUhfRGdVU3Byc3VES19RbnFIMld5OXloUmVUc0NiM0g5OA?oc=5",
-        "published": "2026-12-18T01:30:00+00:00",
+        "title": "Vantara Animal Intake: Supreme Court Forms Chelameswar Commission, Keeps SIT Findings Closed - LawChakra",
+        "description": "Vantara Animal Intake: Supreme Court Forms Chelameswar Commission, Keeps SIT Findings Closed    LawChakra",
+        "source": "LawChakra",
+        "domain": "LawChakra",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xRGtNZGJFMHJBOURzOVNIejB5LTVCalNVdWVrcmJTbFlUMEp2QUFnZENOTTM5bEZmUUFEZ1o3c1AyVk53cS1aX3dmRXhaTHg2cGhDWldBdkFielZsVUhGVFdiU3pDZWdn?oc=5",
+        "published": "2026-12-18T12:48:35+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "SC cancels bail of five accused in Dalit lynching case, orders them to surrender - Telegraph India",
-        "description": "SC cancels bail of five accused in Dalit lynching case, orders them to surrender    Telegraph India",
-        "source": "Telegraph India",
-        "domain": "Telegraph India",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYjFwREJXWVFXN2pyS3hDZGVQOTNJMHJoRlNvWmVxUzR2T0tuQTBfSm5CXzBPTHNOTG53UXdVY0F3TFVweVFpRnZWYmVLM0g3VGJZOXgyYjc0NDdlLUh1eTJpYURRcnRpZno1UGhLejdzZXB1MVlKdUhVdjM1bHh2RzZBMng5NHF0bnVVRjVBdGRabUVwT2dST3VPRjJmS3pjaGd2eVRZQWNqN1lVV2NHaHlrdUQ1ZmNNbHBNQmZwWjhNemVzR3Q4Y0dsM2VKT3FyQ1HSAdcBQVVfeXFMT0cySWYwRU8ybUNxOHd6bmFtRTlfVUpnckRYam9Va3NtdkxKakdhUXI4OWFNdGwySjcwTHdCclF2V0o1RkJIOUE1ckh0MTlnc0t2QzBtYm5JUEdfOTVMU3ZuejkzeGJPSlFSamNaUlhTenJ4UmZ0T0RCTTZhTXBiOS1CWDJjQVBOblhWYk5FOWllbkhYVEhmUzZTN0Rua0ppa3gyams4bVVQYUVZX0k2SWsyZHJNN2pkVlBrQXJteXhVWGxGalFHX0VqRElsNDc4bndpX0Z2ZFE?oc=5",
-        "published": "2026-12-17T23:36:20+00:00",
+        "title": "Supreme Court allows NHRC, state rights panels to probe private human rights violations linked to state... - Vartha Bharati",
+        "description": "Supreme Court allows NHRC, state rights panels to probe private human rights violations linked to state...    Vartha Bharati",
+        "source": "Vartha Bharati",
+        "domain": "Vartha Bharati",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWG5Cdm1zZkFKTVpRMm56dF9YckpVNDBjakxteGxIQTVBUmhBSF9XUDRrQVdtcXpUZ280YjN6M1NxRmtEcnA1dFpOc1RMR25JWURENG5HTk11cThQOUhUNlZsUVlXS0pBS0RuNkVaZHJ6d3ZtR2I3cUdObjl2MEhQWUJSZGNEVWM1NWRMbjhLa0tFTWhkbTNnNEY5N2RPeHJ4YXIwNzA0SkpmY1VMN1FSVjI1Y1daZkJUek9WRXAyNS1GYm5fQ0E0WHBfbWctWnJ3aU9sRXNwY3hoZXN3cTV1c3ZDc3FzVk1kYUJHX3BZY9IB9AFBVV95cUxPbllEVkRMb0FISjF1ZjZidXQ2c3g2aHlVUVVlYU80M1JaZFBMeDI3bHdiVFU4cll1b2JRNDh0Z1BLMnVuSGpZVE41NVE4Umc3azVfeklPakFLOURDNk1WcEs4U2hndmFJVVVTakVWNHd5alpQal90TXdtVEx0dnlmQURsQ1JJRkRQQms5SVM5M2dRUmZadmhZR3YzMXVvcmNmbmI4NlhyTUs4Mk54U3B4M3lNTktFejczQVMtdlo1ZTA1OVE4Yll4aWl0UkxrMkd0TGZ3TG1tRGxMMl80bWplT0FBRkxiUFhVU05DZWpBLWlVVFJi?oc=5",
+        "published": "2026-12-18T12:33:21+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "SC Collegium recommends ASG KM Nataraj for appointment as Supreme Court judge - The Times of India",
+        "description": "SC Collegium recommends ASG KM Nataraj for appointment as Supreme Court judge    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWJlTjF5OHUzSHY4M3lzOEVyUEFqTXBGVWNDM013SmtyR1NfbHd5TWRkUy1vUGY3cFBsSkRNM3prSzhqalJiTlZBdUFGcGwxaktSZDQ4MDJUT1UyY09UV2cyM090dHBGbmxVdUhyX2NLUG1FN19rV0MteVo0ei14aUZGcnJFM0ZRR1dmbFVTUnV1N01xUVEtOHBKQUc5dHhPMjYzeTJkT1NXazJuR2R4OFZPVkJZb1RLX0VkUlFDbkFBcklDbXNxajJiTzBvZ1JsQ0RaVUhDTVRqUzlIWFHSAeMBQVVfeXFMTWRHdnhqNGdrcVFOU0s4TTA3Wm9JTm5yTEFOaW8wTXoyeW5OU0U4YjhwSGxrLTJtUnd0YW1vNS1MTjFOV2c2ODVjMkx5M2ltelFvc1BVYjR4WC1zRFdxc1NNckE5Z0J1c19xNGE5T2dfRkNkOG94dWtKbGFJYlQwY2JwTmlJOXE1UDZWenBZaHYwbGZwVUxrNzV2WTVBY3JNUmlFVV9wbDI2VVU2eHhRY3hkWnpFVTFzeDJERUprTW1uYV82SlE3akhfN3FGMUhfcGN2RHM0OWM2SW5hQnlhZ0xaeWs?oc=5",
+        "published": "2026-12-18T12:25:00+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Government Benefits Cannot Be Denied Over Name Deleted In SIR: Supreme Court - NDTV",
+        "description": "Government Benefits Cannot Be Denied Over Name Deleted In SIR: Supreme Court    NDTV",
+        "source": "NDTV",
+        "domain": "NDTV",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTBSM2NoOUdBUXNaMmZKUnlRdl9wUTVFckJoLXA5U1R2bEZYNlh3UVh6c01RLTQtTHVzZ0lweXFMNGdLSUtHV1IxeU1EcGVaR3NYbFRNZGpYWmNXb1NRdUpxVkdCd19iQWxEODdFN3FXV2dhbF90S3FYSkUyd3o5WWZtWFFYYTEzTEtVUmpvQTVPSmRfTjBlXzBNNkZTYmNDUHFwNW1icEM0TVpSYXYtdGptQ19YRzDSAb8BQVVfeXFMTnIyRTZvWk9IZF95T3B3RUNQcUI0YVY4WGN0UHpuZlJOdEE2NzlQQTljd0I5UmdmS3NpRl9UcHE1aEk1SUFCQjRxbnRlbWRVMlNKbHJqblV5Zl9xRVlKQjhFNWQxZnFFeVRuQ3JDVUhtZ3ZpTWY0NWlKNnIzMFFsVnBlWWFTWnp3dWkzemYzRXUzMlpXOUFnNHpUa204bUM5ektSSEtwRU9qV1d6Q1pBYkMtRldQZE00RFdVLWFLRGs?oc=5",
+        "published": "2026-12-18T12:15:26+00:00",
         "indexed_by": "Google News RSS"
       }
     ],
     "Kerala": [
       {
-        "title": "Five 2011-batch Kerala cadre IAS officers in focus for Super Time Scale in 2027 - Whispers in the Corridors",
-        "description": "Five 2011-batch Kerala cadre IAS officers in focus for Super Time Scale in 2027    Whispers in the Corridors",
-        "source": "Whispers in the Corridors",
-        "domain": "Whispers in the Corridors",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHdsMDZNNUVCa1ZWZGIxQmlNRzdKeXJNLTVkeUJQUG5uRG42MlFxNXlLOEVCTktGWnNGRTJEaWt3Uy05YnlELWpfRndjeUQxQXhxb1l2ZGQ4eFhGbWg4VWU2SHFjTGU1LVZvdFpzNHYyZFNrd2RublhDM2hfZzZDNGNRZmF0Q2ZGdzBKdGZnWl9Lbkp2VTVuQ2taSmFKWkpyeF8taHI5dHhxcHJmTE1mM1I4WERCLWMzRlNF?oc=5",
-        "published": "2026-12-18T04:34:34+00:00",
+        "title": "Keralam higher education council plans online consultations with teachers - The Times of India",
+        "description": "Keralam higher education council plans online consultations with teachers    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ3lSd0dXZnlFSnpmdVR3Yng3MUlUX2hXanYtTFc3Tnl1WUtJRnU0UzlvbVNxaUlVQTdyNWVRQ09YXzJ3cjUxVkhsSk9MS2MtSHZIak9TS1MwZDM4TUh0X3J1QVBGS0plZU5pbHJDazNkd1RpaWRYVlg0QjJXU0RDN1hxd01tcHl2V0o1VnlkY3JfRnVOLVpMZTk3SVR2a1F2Z0UyaEluQlhMc3NndlV1V05SRldOaG43cjdMZ1dwak93a0tfVVhsaF9VMEdHR3lpeThrdW1NOG51RGhjcW9uMDJPa2dacVIyLUlEaGlCWVHSAfYBQVVfeXFMTVphTWlxUExwNkZBaTVQbGsyQUhmcHVVZXVvekU0U01XN3B1SE85STFDUml4UmVLVlRRWE9fY1hZbThjZV94Z0M5SGpqbDR0dGxpcWZOdEhqekM1WnVBLXRxek9ERzR6eWNUamJVOUJFNEtCcUpwZWhicFRmb2FCa2Q4NGw2SzNqck9fQXJRb0V0Y3lBLW9qSEhDUlJtVE5nUEJXTmhxdWlpR09XZlRWWGlwckFLd1RSXzdpQUZFa2lBcHdfWGtaSXZBZ0FEcGFwQ0NCZFpTa2VNZzY2ZEdQNnNWbzYzMGJyLTVSaFRlaVI5OFRZNzJR?oc=5",
+        "published": "2026-12-18T14:52:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Kerala IPS promotion calendar expected to cover three major grade milestones - Whispers in the Corridors",
-        "description": "Kerala IPS promotion calendar expected to cover three major grade milestones    Whispers in the Corridors",
-        "source": "Whispers in the Corridors",
-        "domain": "Whispers in the Corridors",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEt5ZlNwN1NKeVY3VXg0b2xac2YwM0Z1dTB1cm9FdVBMeFI0SnZkT3hfSzdEMGhkaFRZTFZLY3pRd1hvb2Q5OFlRRnpyaWJ2RlYzeFo4TTdhamlpSGRsM000dmZZdzdEVzJzU2VrdFd6cFNpRWFhSEJxdXBiTzRYNExFUmFBUUdldE1OWkQxc1FxbnFEZmVCZUVVQnI4RzZyUWQ4RmREamtPYmp5bEdMRWxFenJGeXM?oc=5",
-        "published": "2026-12-18T04:33:22+00:00",
+        "title": "BJP seeks NHRC action over Sabarimala pilgrims’ plight - The Times of India",
+        "description": "BJP seeks NHRC action over Sabarimala pilgrims’ plight    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQkNCcklJTm9WYUJtTm92d1Q0T2N2WlltaW02eWFpRkRPY1BhYVRVaVI0WUQyb1dGRG84UjNsRjBGVkl0NnRReHUyOE96X2RWdDAxS3luMUV5R0VpbHZ6STlVQXQzb2taYjdLcWNfak5sNU43WDhBUnRhNEZ1YUJKY3RLNzFaSDJlWlVPZlRrVVZ1M0ZqMTlCeDJBakVTbEctVEVoX1dFZFY2QWFHMEdObllaM01ibV8wa2J1QmZJSE91SGd2SkNLODI1QTF2eGRqTjYycThB0gHbAUFVX3lxTE45UUJteXFhMDc0dzRLaFZ3UEJ4YU1xVEI0dmNRQjhvdWFxS2V4OVJmdDVOZEtUdHNBTnlMaHBBdTU0WU53cXNNUHkzOUNxTFBMckRnUzhOUjhGSTJKNGNNak1kTl9YYVpWVXp2cVNvbnBhSlA1aFA3elhxNEFUMzFBZ0V0dmVIazFLaXVocW84Q0RVWElFSlN1emUwQjVFRWMxQ2o0NlplaHRON0E1a1c2WVVDOFRWMDRLbmZNNlJqT3U3UmU5OVExZXo2ZzdDV0ViajlvRGNEdXFXVQ?oc=5",
+        "published": "2026-12-18T14:49:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Kerala High Court Seeks State's Response To Plea For Fresh Probe In ₹3.5 Crore Cooperative Bank... - Live Law",
-        "description": "Kerala High Court Seeks State's Response To Plea For Fresh Probe In ₹3.5 Crore Cooperative Bank...    Live Law",
+        "title": "Kerala priest reimagines Nativity in Kathakali; painting selected for Vatican exhibition - The Economic Times",
+        "description": "Kerala priest reimagines Nativity in Kathakali; painting selected for Vatican exhibition    The Economic Times",
+        "source": "The Economic Times",
+        "domain": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWczUEJjSzZhNnJ2UXR4VXliMXdiMVFVaVgzMXFSSU4zTUs0VUtrWFdqZ214UVVHZGo4Q2xuVDEybjhPdjU5UTNGbFY2LXZPX2g5MEs0YXFZb3ZnZ3VNYURtc3Mwak5TN25LM3ZPdjE2UFVLeDFGVkZ6OTU2TUJEc1NoMTZQMVFGb2w3RXc3ZE9OcUl4bHE3eFloMzJDdjJOVi03Y1RXczducVRodm92Mm1JZWpvX3VtTXhWZVIyNFhYRkJEbUEzNFNxalpWV0xvYndPREoyR25Ld0VCbjhiY3ZRZlpaYUnSAewBQVVfeXFMUGFLSjdhNUpvVE11eWRkYmcwZmhsWnRHZ1V3Y1JxMUVMeUswWEdQUDJTTnFPVXpDWmxTOXQxTDMyVm5MMi0waXFtQnI0QmVHcnNBdDlZMkFLWVBQWlU1SVl5dDRQR2FETGV0aUtxSDl0MmJwaXk5MU5HYTgtdE1XbE5sVlBpdnFCMEVnZ05MNWtBelZaUGtqRldFZGpDU3VyRjJzTXdqaG01eVptVlZxRlNTeU5PV091YlZKTlcwRVJjZVlnT05rLVFCNGlVVy15cWlMc1RCLTZuZ2NqZlNWSEU3WHdYMnhQd29TRDc?oc=5",
+        "published": "2026-12-18T14:25:42+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Kerala HC directs govt. to decide on raising retirement age of public sector employees within 6 months - The Hindu",
+        "description": "Kerala HC directs govt. to decide on raising retirement age of public sector employees within 6 months    The Hindu",
+        "source": "The Hindu",
+        "domain": "The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQjc2WWZaZ3QyTFJSeERfbWkxVi1yb0hoRGtMYnBRbDhKQlpaMlkwb1hCWDBUQzJWVDdwQWVmREdZN0dQM1Q5WWgxeHkzU3JRb3oxdUpXRU5jZl8tNGFRcVBhZWFTSDR1TVVYWXlodlgzMHdPZ3BDTTAyVndYOFB0WUF4bW9zeG1qMDJNZkE2YTJGYkxUYnlWSUlsMm40eFp2eElIemxPUnlLTzZCaHo5U3NkMWNBVVRvMEFEREsxZnpBTml0ZGlTYTRJY0RYSWpSNTBZeDViekI0QlJlaXF3VnN1R1k1enNIdllnX2J2MFFlNkxmZE9Hc2dZVdIBggJBVV95cUxNM2JsY2R5UDRvV0l6UkpzNjQ5dDloZzgxMTViNEo2ZWlwMDlHNlh4QXUyYk9xVERuQmVLMVhJbGR4M2lnMXA0ckd1aUxkblE0dGp3M1RkQXlYTEJwSVJQWTlwdHNBOUhxaHpWZFdkTG4xRmZNNVhkRnhPMnNBR0N6NlZXQVBiMXRsN2lfR29GVTZYYkVGU1NOMjhYZ3MzVUl6d3hiX2dsQXJZZWxaNHEyd1pPZVRSbjdGSVdNdWR4VVlraDdWSWlvdlhpMk5nQU5YQ0dPWl9fNWRGU3I5QTVBZEtWVWd1dTRzMlNhRVBaVndjVGpQcm1uNXc5MVJ4N1gzQ3c?oc=5",
+        "published": "2026-12-18T14:23:52+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "CMRL-Exalogic pay-off case: Kerala HC extends interim protection to CMRL top officials against arrest - The Hindu",
+        "description": "CMRL-Exalogic pay-off case: Kerala HC extends interim protection to CMRL top officials against arrest    The Hindu",
+        "source": "The Hindu",
+        "domain": "The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONnZnOExvUkVoZndRR3prUC1mTk9QenJfOVpuTENxaC1jR0ppX3dxSTdhUmVTdm5XSEQzSEV2SUhaVllUQl94a0JnVHFQcmxkZ3lvdFNJZ1k3a3FjUGxoVkNFN3U2ZjFCNnFpX0JORjdzUEVhS052NmNnVDlMbDFESm81NG94VW0yN3pCWENDMFROUjR4NHdzMXo0YUozd1JVdHRWVjE3SWRtcTEwRGFzSGliUDMtT1d3QnowWTBLNWJSRThzcENZMEw0T2djWTVUZFd1aFlWNFlmOTVoMlJEQWJoOU1xZzlTcEtsQTJrWVQzb0RaNEh4SnhR0gGAAkFVX3lxTE1yNlBpRFRfeHJOYnBwTWJOR29tZGdhbFQ4M2R4MDgyYUUyb3BwUlVqS0MtMFNuclE5cjVPeklFakxHbUF5STEtQ3Bnek1pOGE5V1IxRFN3RUQtRHR5RFVQTG4yeExvVk5aUGIwRFV3UUpWVk1iZGIxbjRhSG5tZlFMdk84a0d1aDVlMF8xRE5yeWN5QzlQV3Y5RDBwNU4xQXZzSkxyMDFoSDR3aXNGRzY3azczS3ZsbVUzdE85MGVkWjlDWkdxdkhFLUo5UUtmajgzM3JLN3p3RzhCMFlHWWpOT3hKRVpsT25EdUl0SVBxMXFRMmxvMVFtaXI4NWlaTVU?oc=5",
+        "published": "2026-12-18T14:03:25+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Financial Irregularities Linked to Messi Visit Former Kerala Sports Minister Slams ED Raids - Deccan Chronicle",
+        "description": "Financial Irregularities Linked to Messi Visit Former Kerala Sports Minister Slams ED Raids    Deccan Chronicle",
+        "source": "Deccan Chronicle",
+        "domain": "Deccan Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYXl4SUpuTWQyYndOSkkyUUV5TzhvOUlHZnVUQUk2RGxZbFRvTm1YRllaYl9SLTVzLUxWWWszUEhTTk9pbWtxNHJGRFZySnU2M3FUSUxxZktVZDdWNnNTWG13MEtweklnMF9fMU1zVDNwSHk3LUxaZTA4X2YzWHIwNjB2clRtcDhsdHBWdHpYYzZaYUJ4MTU5S2phNDVyaTYybkNDNHZfMGF6UGZKNEFXVEV1Yl9aTUYwWFZIZVoxbXpSRzh5eVJKOWplYWpmdE95Z0pLdHNWYnVvb1pnV1RwM1NBVzR0cUlvVUHSAe8BQVVfeXFMT0dVZ2l3X19oa1ZKQmdPVFpyY1dYVUhlNy1YbmhqMEFFWUQ2RURkcjd6NjZJbFc5R2Q0ZWJkaV9UYUV0Vk9rZk5BLUQtUnVDLTRORkw1cjZXYU1sUFFQcl96Z3M4Y3VMTkxoOG1XeFJHelc2RlBIQVpQa0RPZDR5bUFOLWJ5MWQwVkpPM2RTb19NaWpFN0I1bkJVdmktN29Vc1VPMmdDNmt6SDlhNmd0R0RxT0ZKbVBENVl1YVhud1JJQjhTQWN5TXk3YUJTX3o5NXZtLXJEM0c1REFtaUc5dmliTWpIMkNKSk4xNnE3akk?oc=5",
+        "published": "2026-12-18T13:01:46+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Kerala High Court Accepts Women's Commission Suggestion For Mandatory Referral Of Trafficking Survivors... - Live Law",
+        "description": "Kerala High Court Accepts Women's Commission Suggestion For Mandatory Referral Of Trafficking Survivors...    Live Law",
         "source": "Live Law",
         "domain": "Live Law",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdUJnNG5xYmhXMVk0am43OEVRd0tCVVJESFNybkk0UEtlb0JxdkE4ejNULWlRSjBiaXBGaER6ODNKMDZ1VVFYVWdiYWRVR2t4TURhbV82Y25LX2oyZGlpbkcxemRteC1kN3pfdkk3M2hFM1FWeVJfbm8zcWFtTmpuQ1FKT2hpSTJUaHdWMXMtTDRuVWNKR01NWFN1YVdOZmtQbHVidS00RzNST1pUaDZhNTJkMElRU3lHVTZyUURR0gHDAUFVX3lxTE1UV2VBQWY2WU1SNkdWLTBGZkZBdkE5Q2tUSXYySGh1ejNLd1VMUXpGY25WVEJqSlhqVVoydDdRaDNBeVZyOFl3TUkxdVVFTmd1YXRMcGlpRjQxZkxkLXRkS2ZLLS1xOFpBdFFjeklLS2lPNlZkWThycnJ4X3U4X2t1OE5HYkM3Vy14TTlUTGFMeUlFTERDak5YOHBmbjFqTnp3RXZOUGNSV2tfUUNsOV9URnUzVlZKaVFHcjVGMmtvNnVmdw?oc=5",
-        "published": "2026-12-18T04:32:48+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZWZTeDh6VkhPYkRweHNyOExSSm1XZjdaMl92ZWh1a0djanhubWs3ZVZlWksxSzFGc2dmenFHMTh6a05XTVlhUDRZYl9KM1RuU0NSV0NMLVFCdHRTbXlTYko4SjVncDJYbEtEVUN2anBUNnV5eU8xVUhwODUwLUh6Ym1zQ1RoR0hXakhXRTVKei1aQWIySTJ6elZTaDAwYjB3NXpSWDVCMml2UElLakJlcEVVektPa0pmM3pBX1lEVHE4enFYTDBqZG9Rd3k0cG9ZMHZVOTkwY1N1ZjdValdCZC1zUFnSAeoBQVVfeXFMTXdTeG41TjU3WUZSaWhQakhhNGlzRW8zYWpmT2VNRjBYUDVGalZGSE04N1ZvT0t1VlliR05meTdEOVFFZi12dlhaWGZmYXp3Rk9NdkFGYm5oSjF4SVRGajRHNzVvc3VRMHVtN0dGcWczeFh0cy1jQk1KTHdoUVFfNmdrN0NBaTFNNzlzVFN6cDVONDBHaUkwU1pvakcxRHlibGRycUpHNXJpZkJpeUZjYnl2azluWERydVlfa1A4SjF3Q3RZRDl3d0xwMnFVWGFZSXQ0RVhyclEyY3JzdkQ0SVlIUHZHNnlvYU13?oc=5",
+        "published": "2026-12-18T12:30:49+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Kerala's 2011, 2014 and 2018 IPS batches in focus for 2027 grade exercise - Whispers in the Corridors",
-        "description": "Kerala's 2011, 2014 and 2018 IPS batches in focus for 2027 grade exercise    Whispers in the Corridors",
-        "source": "Whispers in the Corridors",
-        "domain": "Whispers in the Corridors",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQl9Odmp1bUZON3dfRU1nWnF4SDExcjVQRjNRQy1OZGdvVENGX1R3RndFUDVXSlR3YjZrM2tZOHlSNkNub0d3RHFHV1ZGaE1FYjNLdk9PVDRZanhDRjdORGdQR3V2cmVVNXpIUU9SV2ZwTU9HSTBJQXpaVkRELTZQSTZQNzc5ZUR1RXROTU8zYUZzM21jbmNlWXBhLWhibmpJV2ZEemhxbWotU1k4OEhSYzRBbHc?oc=5",
-        "published": "2026-12-18T04:32:25+00:00",
+        "title": "Deposit scheme ‘fails’ to pay years after maturity, Kerala man wins Rs 1 lakh payout - The Indian Express",
+        "description": "Deposit scheme ‘fails’ to pay years after maturity, Kerala man wins Rs 1 lakh payout    The Indian Express",
+        "source": "The Indian Express",
+        "domain": "The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXVIXzlXTkdSMFlOVVFJeHBUdFJrSHdQVWF3em0xZDFNUGhLOXFSYWRuYVZvcjhBa09XQlZoNl9KYzB6V2ZRN1d1QVpncU1QYjJrdDhRNzRKRTJBaVFzeVU2MFdPQVI0RGdYNmlxMzFDRXZzeDhBbTJYTGpETFNfV0lOOGNHbVd6elRweHhoMFJ6cHJ6MmVSd2h6cmVRUTAxaVF4SFEzTl_SAa8BQVVfeXFMTWE5emtKTzRWemNwMm1PcExDbURJNkNRd1dKcTJpX2NrZzB5ckgxSXJBcHFXNXFELWZyM2hQaHluV0RlbG9fWlRzNFJPSUlqQzdIal9nRmNTczZ2YkpCQ1FOWU5LZ2pTTkFmOXNsOElMVDh4UlM3ZVpFSHYxTmlEMTFHZlQySTgzeTM2VjBwUTFORTJ3elZkN3ZfMWJweG41NnJ6VkRmUGpEcHRRbzNuSQ?oc=5",
+        "published": "2026-12-18T12:30:01+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Senior Advocate KP Satheesan elected president of Kerala High Court Advocates' Association - Bar and Bench",
-        "description": "Senior Advocate KP Satheesan elected president of Kerala High Court Advocates' Association    Bar and Bench",
-        "source": "Bar and Bench",
-        "domain": "Bar and Bench",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRklEVzRIbUhTZnpsdmF1MFoxU2JWMmdHZzZ6c0xJbnMwbmJFWFdQRGNuc0F5UkxhVEZmR3NUdmU0MVRBRXRrZDh6eXowU2ZHel9nQUlYY3U0UDAxbjVadjh1Vm0zMmFSVGowd1ZKNjVYcXBqdUN4YUtzcU9Tek5lM2M5YTFMY0lIWVF5RFhaSlhua0cyU1VwMUZua3dnZjI4Zm50TmdjMzJZbUtIdURvZjJNUGc4N0JESXFHX0QwUzlWOHktTXE2MTZMbkZPd9IB2wFBVV95cUxPeS1OTk9jeF9PV3FrMG1uTWZZaDhvbHA4QlVZSTBBSHAzQ3pmOTFCcUV6SW1uaVo1NUtQTEw3UTdJZF9JcFVtbkpRUEhYcjYtdEtTQzJNWmZXZTdWamR3eVBQTWJkVFZsRXpUMk5VUTlQa0F0b2RzYkt5WXhZQXd0TzhQMnJsMnBzRkwtZDhCWFBLSUNDdThNcy1EME9HOTByeDdsbTdvR3JzLWdoNVQ0bHJpZHkwTExZUG1iQjBmSUlMNzZxX1FMNEhma3ZlVHJ5NVJsSzdHM1ZXSGM?oc=5",
-        "published": "2026-12-18T04:30:41+00:00",
+        "title": "Kerala Medical College Teachers' Association seeks withdrawal of order transferring 69 doctors - Medical Dialogues",
+        "description": "Kerala Medical College Teachers' Association seeks withdrawal of order transferring 69 doctors    Medical Dialogues",
+        "source": "Medical Dialogues",
+        "domain": "Medical Dialogues",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSTJlSmpUbFFqTVdIWl8xMHZIVmU0OV9sRjUzSUZrTWp4cTk4bUxhRjYxTnB2MTJKTGUyNEQ3bTJGeE44ZzZaeG1yMWRwRzAyZExjNEZvUXRmMktnMU9fTHR4NkktblJfbXczdjFuSmVvMXZqSnVnbWVZXzJjTllCQ0p5YmdheklQaFZpUTFHdGRORWNnRldVeGljemozOG9GTXE4Q0lRVV91ekc3MmhSd1hvZnVZSWVzaVJvSGNoTEhuWWFTSVRPWkNWMkwzT01PNEI0ZmVyU0VNcjl3VVhoa1BB0gHnAUFVX3lxTE1tNHlNR2plakYwYVBxYXlLYzg5SjkwWFpzOWIweVhGMGg0S0JCMVpjSHduM1VNUmh5RHVJSGNlb1RDaU1pTzVHWGQzOVFSbzdZNnNtUnpoQ3lEWkZ1RkJnd2tlVENNcjduQkNqbFZRMGlvNUFKM3pJZmVRODJqcjA3SnM3NnBqZ3Z2d09mdjRfSUFsVnA5WlNETjRrdU1LZGh2NlNLSThHRkc3R0JmalRKVWdwaHRadFMyckR4RXBXOU1rT0tiMVkydGpHcmxXWWxwNDNFOUJhZVlQYkU0SlluLTlQc2FQTQ?oc=5",
+        "published": "2026-12-18T12:15:17+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Kerala HC permits Vizhinjam Port expansion activities at Pulinkudy Beach - India Shipping News",
-        "description": "Kerala HC permits Vizhinjam Port expansion activities at Pulinkudy Beach    India Shipping News",
-        "source": "India Shipping News",
-        "domain": "India Shipping News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUi1USjFYcnNlc0dSN3JudTJ5RTB3bkt0c3F6Q3ZuTEJYcThBdlpJMk5pd2d3WjYwRWNxT293S2pncFdmaU9heXRBQ3J5NkJrUFdQTUswVEZfVG5tcWpUN1JVeVZ5MVZ0bGt2VGZjZVZSSEJUa3dSWHZFRkUwaE5qVDliUUZGanNCZmpvV1Zib2JUbF96Z1VTUGtfcE83amhqdHU0bEhuSUNQenp2QlE?oc=5",
-        "published": "2026-12-18T03:54:54+00:00",
+        "title": "Kerala High Court Directs State To Rename Mental Health Centres As 'Regional Institute Of Mind And... - Live Law",
+        "description": "Kerala High Court Directs State To Rename Mental Health Centres As 'Regional Institute Of Mind And...    Live Law",
+        "source": "Live Law",
+        "domain": "Live Law",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORDZQdmk1ME0wRjFNUkU5clBnVElOZlljWlVuSXRFVjRGNldFR3YyRG1SY3RiY1NrSWY5RXdLbVY0a3dJNm1mSS1lazFlWVQ4ZFNLYWpKejdQSlJxNHFmLXRQXzMyVnBZcEFqUWpMR2pMbFdhbnhQa2NWdHBjaDBzaF9CbjJmZnZXUTljV3B0SnFtTlJzRkVtVWZWZ3VfRDE2dFBhQmFIRG1YQzBNVTZoUmZiR1FncjFvVml0MmxnejB2bnU4a3lNdzlVblBkZFpEa2RjeG1EUzV0QnVhMWhQcm5Yb9IB6AFBVV95cUxPWDdza0NmNXBuR1k4c1ZRQ0FMM3RuczFXTXZLd1ltMktyZ0hwRUQwZVhNWElBODI3QzFMMVYteFI5ZEZsZ0l3c3I5dVExOHhLX1o0RW96Tl9pRlVWTTZtSHJFYzRvdElvck00ZkxlQW5yU0FBU2NKMW0yTUZBdjlpMkdyNVBLWkU1OGtoTFdqYVcwZDVUc3ptLXNCbGJKMjJXRm52UDJJWlpoTDZoclU4NDVQWkN1bzJCZU1GT2NWTnNaTldhOHB5UkZDeHhJNldOOTBEWXV6V2FRbUxndi1iU2ljdjJQbXNj?oc=5",
+        "published": "2026-12-18T11:40:53+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "This Kerala home in Kannur brings an ancient myth to life for two sisters - Architectural Digest India",
-        "description": "This Kerala home in Kannur brings an ancient myth to life for two sisters    Architectural Digest India",
-        "source": "Architectural Digest India",
-        "domain": "Architectural Digest India",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjF5MmI3U2NsOXduRmV3U2YzMnBrNlVEa2FyenVNakxIck1iTjdlOFBLUGp2cGd6d3JFVkF4Wnp0dW8yQ1gzUnlIQXBIdGZvRU1vZzFkakEtS1NRRFNVNFpOZlVRV0tjdHJxN284andPc3E0Rk1aQ3VfalNmb3E0S0N4Z3k4UUVIUWZDTHVwMUhVa1NKb2NnN1NvQUpodU10YzRFVVBYMTlLY2xxbE04V0JYU2pqdw?oc=5",
-        "published": "2026-12-18T03:30:00+00:00",
+        "title": "9 Nobel nominations, no win: Kerala's forgotten physicist EC George Sudarshan - India Today",
+        "description": "9 Nobel nominations, no win: Kerala's forgotten physicist EC George Sudarshan    India Today",
+        "source": "India Today",
+        "domain": "India Today",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQd0dFVjlxeHlqdnptMEhxUWtzcGdzbW1uRDAwakVueHVRQTBibjczTXZJLUNBR25rR2p0XzFUQURiX3ZzNFdsbzJCVy11S2U4VXFEZWJFbElNREdwMktwa05EbWFWVjBiM0k1RHVkMW40MTdzbXpnNjc2Rms4eHdIU1paYjRlRVAxbC1NYW1XNXptYTdmOEJrdXdKMkQ3MVhfMUtBcTZHRFo1cnk0bWMxbXlnUzBGSXVxZm5xYjE1SzJ6MWZfX2RZUHRGeFoxblFzbkd5dHRlazFLemlCM3NXLTJHR1BRck8tVXBYRTJmU3pCSXFBRXM5SXoza0VZZ2l4ODBDRkNfbEJNSkYtSlc3Y9IBkAJBVV95cUxQd0dFVjlxeHlqdnptMEhxUWtzcGdzbW1uRDAwakVueHVRQTBibjczTXZJLUNBR25rR2p0XzFUQURiX3ZzNFdsbzJCVy11S2U4VXFEZWJFbElNREdwMktwa05EbWFWVjBiM0k1RHVkMW40MTdzbXpnNjc2Rms4eHdIU1paYjRlRVAxbC1NYW1XNXptYTdmOEJrdXdKMkQ3MVhfMUtBcTZHRFo1cnk0bWMxbXlnUzBGSXVxZm5xYjE1SzJ6MWZfX2RZUHRGeFoxblFzbkd5dHRlazFLemlCM3NXLTJHR1BRck8tVXBYRTJmU3pCSXFBRXM5SXoza0VZZ2l4ODBDRkNfbEJNSkYtSlc3Yw?oc=5",
+        "published": "2026-12-18T11:30:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Kerala YouTuber Faces Charges For Defaming Police Officer - Rediff.com",
-        "description": "Kerala YouTuber Faces Charges For Defaming Police Officer    Rediff.com",
-        "source": "Rediff.com",
-        "domain": "Rediff.com",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWFqUkVLM1UwZHVORXV2UUNYNThSYUdGWHhuWTE5a19ERU5Eal9WS01HV1prYllCeWRVUEktSnBJYXlERWhfaWJXV05jU0JBWThXQjFLT2FVd2hXQTU2R09fUHhlWS0teVNKZ05jS2xGMDZsOGFvaW9rQzBWOU5CdGdTWjVoQngzN3NxbFhSQmF4NDQwYVU2SmREUGllZkZPcWRuc25IcmJ2dGxPdFRV0gGyAUFVX3lxTE4zLUlBdGVTeVN3VXBtaWZnX3NGLVlOcnNiN2gxUHFqQXBBWThuR1BSREg3c25FRGk2R3JTc3Zpa084bWtWbDUtZHNqc0w4enVLR3paRmp5M1NfeG1scFNpTmJFQWJwRnJZUExuYzBnQjU5MjJhVzg3ZFcyUjFCUzY4M3VDU3Q4VDRyNkhHVG9TWXNYVVhpMGJ6SXR6d1hGUUdPLWhQcHZRMkMta2JfZ2N3WWc?oc=5",
-        "published": "2026-12-18T03:16:11+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Temple-inspired terminals, 2.7 Cr passengers in sight: Kerala capital's airport makeover gets nod - Mathrubhumi English",
-        "description": "Temple-inspired terminals, 2.7 Cr passengers in sight: Kerala capital's airport makeover gets nod    Mathrubhumi English",
-        "source": "Mathrubhumi English",
-        "domain": "Mathrubhumi English",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVFZWUZrZ0pDNFo4QUVzUHBpcXRPSTJRbDlMeFV6RGF0QWhxSkR4NVp2Zm5kSko4c3ZyYlVrdGUxQ2FwQ0pqTW9MRkVFSTRTMDBJLWJsdXBzMjRYVWJOTFAzZFk2Y3RhVUFMTkpRU3hIVGtRM3JCRVhPLW5heWtQeFZ0ZmlaWjFNNnlIOGpqbWd1MFVtOTFKX0ozbl9mYVA4UXhjNWpudzd0Y1NuV1lOeWxPZjNRX0VEMkdTQzgxb3M5NUx6RjRqejMxYnJoWWl3X2paWTFiRWlvLWs1czRz0gHkAUFVX3lxTE45dF9sWEprWm8tV3NEeEx1OXdycm9hM2kyS0NnMS00aTFOV3BIZU1FaXZMR3d6bFpMMDVUXzBjWXZhQzhLUjdsdC1BZmhwRlVhMXF6YU5malhrUnprd2hBQVkwWDFIa2RkdGUzOTFBRG50QXZDR3BDODZiVU9oREEwMjZGQXYzUURQMUpZY3VPaGRnMnB1c1hOR3JzRkJDd1ZvWE9iT3dSektPbkJ0SERGUVRPRXpieXJGLXdKUHFNUmg3U2RGSWhIVDRYSDZmM3BSZGJkdUJCX29tQW5rNVBlemJZdA?oc=5",
-        "published": "2026-12-18T02:57:11+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Kerala continues to reel under intense heat; IMD issues advisory, warns fishermen of rough weather - Hindusthan Samachar English",
-        "description": "Kerala continues to reel under intense heat; IMD issues advisory, warns fishermen of rough weather    Hindusthan Samachar English",
-        "source": "Hindusthan Samachar English",
-        "domain": "Hindusthan Samachar English",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWM1enNGVVp1WFpLLXhPRVp6V3dLSXJMd3hQVGJEOEtHQS04YV9JVFh2ZWZ4OGRNMWFta1RNUWZkNzJ1TjRJem9sV2xtT2M1S3VWVURTRlMxMXBUaWFYbDZyd1lZRlMtak5kRjNBMDNjMGQydVlQRUtVTElKejNmb0RaUEhJc2pnRzkxTkhMM3ZEVlE?oc=5",
-        "published": "2026-12-18T02:55:15+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Kerala to position state as international hub for MVT and wellness tourism - Medical Buyer",
-        "description": "Kerala to position state as international hub for MVT and wellness tourism    Medical Buyer",
-        "source": "Medical Buyer",
-        "domain": "Medical Buyer",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUm9XMzdrWi1wNnIxb0l6c3o0VTdjYktKc1d0ZU5aaGpWY1d3elkwbEw3NjYzYVJ4TTRKX1dUQlIzQnp3Z0NtZnZDZmZkUGV6bXEtUnQ4dUxuQk8xYktpblRKcXByVkpCRktYQmZCZ3NMUmtDa040MTVmbWduWV8yZ2NiRXY2V01sa1hlQUo5X0k3N2hlLVR1dDQtVzZBc2lFUzREbw?oc=5",
-        "published": "2026-12-18T02:49:08+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "India-EU trade deal: From rubber to Ayurveda, how Kerala stands to gain - Mathrubhumi English",
-        "description": "India-EU trade deal: From rubber to Ayurveda, how Kerala stands to gain    Mathrubhumi English",
-        "source": "Mathrubhumi English",
-        "domain": "Mathrubhumi English",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdHVHQ2ZRa3JrTHphdm9BRkFqdEJSa09MNGRGSWlWS1lIdWZBQllXZks3S1RtSkxGUExqLUxZc2NLQTJkSjcwdDJNZGJsZXQ0Z01YMmVDc1d1MExyeUIwaWhzd05LVE9TakJJenhqRmN0RmJiWVZtZk1sRjZjZy1fNUlXdDFXR3BnQ0RaTnNFSmJlRUxqWkFjbFFwU3E2QW50SUU0RTlOMXRKTmNiSTgzTWFiTTRRdVFIQnZjM1hiOVBBQ184Xy1EanZIUdIB0AFBVV95cUxNcTBRNUZySjhSdUtSY2J6UXFJS3lUajlvNlp3ZnBWSElwZmFsSHFpUGZ5ZXozaHpXVWh1QTZzTFhmX0Jaa1A4Rzdza1p3cmQ3N3FmX1NjUGRqNGgxQ1BFTnN6Z25PQm5sTm5LMDFvekZjYUVGNFR6bDZfcW1tZFI1OVJLQVNWaVZpcF90QWJIaVRJRW9GUGdNcXhSb1VHUmh6aWVUZm52dVJYVlR0d1FiZFI2cjIwRnVDcl9iUzZQRUREX3AwZDQ0TGMxZ09JMjFI?oc=5",
-        "published": "2026-12-18T02:25:18+00:00",
+        "title": "KSERC Flags Transmission Project Delays, Directs KSEB To Strengthen Northern Kerala’s Power Grid - SolarQuarter",
+        "description": "KSERC Flags Transmission Project Delays, Directs KSEB To Strengthen Northern Kerala’s Power Grid    SolarQuarter",
+        "source": "SolarQuarter",
+        "domain": "SolarQuarter",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLW5UbjQwUG1TalJtYV9HMlRuWmxfeENlLU0zRUxZaTR3eWxwcno1QmZabVZrcWl1SzNNV1dyVk1LR2t2NGhBZHhjTW1XVlQtZDJlYnlHMTdZUzdTeGxlMTRGLTFPQkxWM2dFU0lEaU9GMG5wV3Y5X1d1WkpSVEhVQ29ZTHhXSUpza1lWMzF6SW9MQzBaanA0UDVUZEZUcjlqLUV5WHpGTVJZZVdUSzdPc1cwRlI0WW5WNVlRYy1uSUpwajJCU2d0V2FjYw?oc=5",
+        "published": "2026-12-18T11:22:19+00:00",
         "indexed_by": "Google News RSS"
       }
     ],
     "World Affairs": [
-      {
-        "title": "Minister of Foreign Affairs Le Hoai Trung: Vietnam affirms its policy of proactively and comprehensively integrating into the international community. - Vietnam.vn",
-        "description": "Minister of Foreign Affairs Le Hoai Trung: Vietnam affirms its policy of proactively and comprehensively integrating into the international community.    Vietnam.vn",
-        "source": "Vietnam.vn",
-        "domain": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN3ZsM2xDamRLMkVNbFFEWjVfZmFXX3pUa0dKRGhKMDhGN2pwU3kxdjktbC1VcXNpZlZHLURrZzhxdXIwZWV6THdxZ2lQLTZPMkFtMWFqT096RUVsMmZRRDQwYnRZSE9oS1hUOU11c25WZmhROTVEdk9nSmJzOEVyaVFNT3Z0QXdSV29XaFR3TU04WW9Dd29CRDg3T1lLWnJGazRHeVpPUkVhLVVTSTU2YmRFSHdrM2FybTd1bVBJazRxRG1oVE5OUU5HdkZkODdFZ19vYnJiWE5vMDlOUVhCUXJR?oc=5",
-        "published": "2026-12-16T23:22:38+00:00",
-        "indexed_by": "Google News RSS"
-      },
       {
         "title": "Lee appoints Lim Woong-soon as foreign minister ahead of US summit - Chosunbiz",
         "description": "Lee appoints Lim Woong-soon as foreign minister ahead of US summit    Chosunbiz",
@@ -250,6 +241,15 @@
         "domain": "Министерство иностранных дел Российской Федерации",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1USE9NWGxMSVB4VlNMSWZReFEtUEFLa3lsQXVoMWxWRjdSVE5vVFY4UnA3dzQ4bURxNXZpLVpsaFVZc0RkaElvTExLekNZRDUweUJnN1gzeUFwdw?oc=5",
         "published": "2026-12-16T09:53:36+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Xi Jinping outlines 3-point roadmap for global growth at G20: Chinese envoy to India - ANI News",
+        "description": "Xi Jinping outlines 3-point roadmap for global growth at G20: Chinese envoy to India    ANI News",
+        "source": "ANI News",
+        "domain": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2tsYWZ2c3hOaWxTSUxuOEtyeGc5cEJSS3N6OHJncEk5N3BZcmtYRHhKTzhLSkc4czVZUjBKZUdWTEJEQUZIbU9WR1Z5WmdFdGF4aUI5OEdVT2sydmtUcVdNMGR5UlhKNVNuS1NtbV9PM2dmT1cwZjJjSHU4Ymp4c1RJaDJ2WmdHZnhRVWVjMDZ4UWU2dGRSTzJTa3MtNTl2LUNFenhJVHpnMDRPenhRZjBRWlc4dS1HTHZ2U19senFWNjhURkhPcDJicjd4OWM5?oc=5",
+        "published": "2026-12-15T12:16:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
@@ -271,24 +271,6 @@
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "How did Louis Saint Laurent’s government respond to the Korean War and the Suez Crisis? - Britannica",
-        "description": "How did Louis Saint Laurent’s government respond to the Korean War and the Suez Crisis?    Britannica",
-        "source": "Britannica",
-        "domain": "Britannica",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGEtT1dzSUtSQ3BtLXVBOEJqTlJJMDg5bnhIVUhOeWhrZ2dYZkMwRF91NkZMQ0YzbTJwZXFrSUsxdkhyNFBiRzFKaW5ZRW9idm1Dc05mblZrRVZTMWdJMFFIY0xzOV9aUkJHXzlBNXo3a19PT2RuUnU3d1VNNEkzY2RIcVlHVUJQQVdsRGhRLU43MmtFVzBFMl9tQzNkUDV3ZG00dXJLclZONmN4TDRfNU9WV0lKRHgzSlZRc0hpOA?oc=5",
-        "published": "2026-12-18T00:42:06+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Iran cites Amnesty report to accuse US military of violating laws of war by housing troops in Gulf civilian hotels - ANI News",
-        "description": "Iran cites Amnesty report to accuse US military of violating laws of war by housing troops in Gulf civilian hotels    ANI News",
-        "source": "ANI News",
-        "domain": "ANI News",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeEhPTTVtaDBNSkk0a1lqcW5PbndtOEd4TGtsY2ZKTlNQZWlyU0JrUkZ6TnR5UFdJbUNIT0xYQzZOV1BTUDI0eVNaNlZaNGpWaC1QZjlEdUlzTkpCQmk5NlV4QjdCcnlILXNuTHdSMFp4TmFLTE5uN2pYUEdkNFlVaVMwT0ozLXZwNFo2ckhrNFNGLXRtRHZIX2FZdE5PWU5LZks2UFMxOEZ2eHZsdnVGaWE5QUNkUEUwakQ3UG5MbV9KTFJ5MndLV25wUzFWRm5uVlp6a0dDbVRFR1dOZ0dEdDVVYmV3V2Z0MGRoZVJUTWJpYWVpSzMxUUtMQjBGbGpteU9ySzJB?oc=5",
-        "published": "2026-12-18T00:23:00+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
         "title": "The U.N. Could Soon Be Leaderless Due to Deadlocked Secretary-General Race - Foreign Policy",
         "description": "The U.N. Could Soon Be Leaderless Due to Deadlocked Secretary-General Race    Foreign Policy",
         "source": "Foreign Policy",
@@ -307,12 +289,30 @@
         "indexed_by": "Google News RSS"
       },
       {
+        "title": "Canada unveils new foreign policy to cut US reliance - ABC News - Breaking News, Latest News and Videos",
+        "description": "Canada unveils new foreign policy to cut US reliance    ABC News - Breaking News, Latest News and Videos",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "domain": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjkyTGlFQkNrSmVJSzNNbUJDWFJTbUVhalZiQVpwRG83cEdTUFRGSjhoM2JUT2ZZTzdJTVQ5c2pITTBHTXcxdm14SXdNRXFxRUdhM0o2Z3VVQWxwUkRvTmd0MzFjRzM4ZHQ5NFhtdWZCNkJma0dEaGxLdVlCTVNwN2FhOEJhQVk5M0J5aW1VNzBHeURDMWszd01IN1FXelR2SjNYM3Zn?oc=5",
+        "published": "2026-12-17T12:07:28+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
         "title": "South Africa says genocide case against Israel behind its exclusion from G20 summit - Middle East Monitor",
         "description": "South Africa says genocide case against Israel behind its exclusion from G20 summit    Middle East Monitor",
         "source": "Middle East Monitor",
         "domain": "Middle East Monitor",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDFwY2lnZGhWSFpzWEZ2eVg1WGJYc1EyT1lfQXBuSTNVdFRaMnJYNTY3RGRyZFNvSkxxZld2WVpVVlBOOHZYOWpuSmtNSXdvamp2ckplcnQzZUY3SlhKSmlOTk10c2JxSVljUzc2dFdKdFJYT28yT0MwREhOOE45eG9NdzhQVlNPQ3M2TnNYUDVvZjZEczR3Qml2dGtSU0VHa0RJb1lDV0Z3Sjh2MXpCTWV4M0VSN0FFdEhsSnBKajh0cHJKYkHSAcsBQVVfeXFMTmZfN1NTczBubnpIOFJjSFlrWl81STdOZDFneGhtRVZfeE1qUXhRbjNEUkppbWlpRG1qSEh5WVNJdUpmZmI5c3AxY3doQUViWjQteWdrZHJhT0h0R0swcjRuTHA2SEJ4YzQtZk52cy1Zdzc0NXQ5ZkxoQ1BQZm1sTGVLMUFwOXltUXA5dy1xQU1ISUpCQjJlOFJYYzRzZ1M2U0NPekJrTm5NMkVLelB1VXBWVmkzUkdjTjlCUGM2T214eUZWMUV2cHJ0eUk?oc=5",
         "published": "2026-12-17T11:11:00+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked - The Guardian",
+        "description": "UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked    The Guardian",
+        "source": "The Guardian",
+        "domain": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMk5GR3ZOTGtaRWlDc1FZa1dYc2RJRVVzUnNiTUFSdHhvSjBETE1kWFEtQ251dFcyZEhUN2ZBZEZIQy01YzBXZnZRVWo0d1I5SXFzVlJsZFJyaXFRc3BKX3BvcTZhZFJzSDJTX09kUGZZUXBWZG1MTVdYTEtZdDBoNjlsXzdPcGx3YTY4TjlEcmdTaTVIMlJFSTdqcm9yQlF4RDllNE11ekNEaktrZnJDWXhrYWtueGNTY3g2cA?oc=5",
+        "published": "2026-12-17T10:27:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
@@ -336,274 +336,276 @@
     ],
     "Law": [
       {
-        "title": "Rajasthan UCC: AIMPLB to Challenge Law in Supreme Court Over Ban on First-Cousin Marriages - The Observer Post",
-        "description": "Rajasthan UCC: AIMPLB to Challenge Law in Supreme Court Over Ban on First-Cousin Marriages    The Observer Post",
-        "source": "The Observer Post",
-        "domain": "The Observer Post",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWhrUEZjRTVaYUEyTnhXVzRxb2ViSFNYVzlZaTd0QnV2SnFIbzBTckc4TFZoaUdTX3MtLUtGNHdDcS1lYTV0M25mNnYzQkRfem9zbnhEZjRPYVlXVXRqbDE4QU9SLV9KQlpaaW5yNE1pYkhCRUZNZUZuQzFFTGdtLTU3RXE3N2pXVDV3c1JfUEdWVlNBa1VHWFJQbjlQSkVpQWRCVTFLTEJsaXdDR1pXSmpKc0k1OXRKeEE?oc=5",
-        "published": "2026-12-18T04:57:49+00:00",
+        "title": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules - CBC",
+        "description": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules    CBC",
+        "source": "CBC",
+        "domain": "CBC",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2c2d3dOeXhyVWk1ZmxJczB3bGl4VVVSXzRQVU4tQXZwTVpDZHI0SUxsTUQxejFOSWJwTFRBclhaM205MEtaYnhfSldRN3h3bWcwUnI4blhzeFNDWkRZbDRjaWtuOWszMy1KNkpaU2VsLVhWNDA1bWVRUjRjMDRES1hpNE0tZmtEanZIVjk3Q2U0NDN0dmhQUEdyZzY2Ykdoa1VZZjNVaw?oc=5",
+        "published": "2026-12-18T14:59:46+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Essential Commodities Act | Supreme Court Strikes Down 2009 Law Excluding State-Advised Cane Price From... - Live Law",
-        "description": "Essential Commodities Act | Supreme Court Strikes Down 2009 Law Excluding State-Advised Cane Price From...    Live Law",
-        "source": "Live Law",
-        "domain": "Live Law",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOclhuMVNwVXhyeUxlMTFtNFY4bXNNN1lCRHp4TU0zQlpLZHB4aHJkY2puN0V5T25ySlUybHZBX20wV0pDbS1ocmxxSGZSSVJlMjcyWF8zT1V0ZVZkcVFWRmtTQkYyWVZJbWkxa1BvNzBTRW9RSkVCYV9wc3pDZU5EdWQ4dW43SF90bjg3QVloRnQxWjdad0xOTDlRQWhBVUJIQUl6V0lsWTllZDdGTUlSSjBqcUgwemdfWmVXVkxXY09uNVVnOFlMalJLSnhRTGxzbFVJX01MdG9QOEhPX0tqdzRwenFlcWFpdGJwenNMNnJpSE82ajZaZGJxUFpqTGE3dUJPYkVR0gGGAkFVX3lxTE5yWG4xU3BVeHJ5TGUxMW00Vjhtc003WUJEenhNTTNCWktkcHhocmRjam43RXlPbnJKVTJsdkFfbTBXSkNtLWhybHFIZlJJUmUyNzJYXzNPVXRlVmRxUVZGa1NCRjJZVkltaTFrUG83MFNFb1FKRUJhX3BzekNlTkR1ZDh1bjdIX3RuODdBWWhGdDFaN1p3TE5MOVFBaEFVQkhBSXpXSWxZOWVkN0ZNSVJKMGpxSDB6Z19aZVdWTFdjT241VWc4WUxqUktKeFFMbHNsVUlfTUx0b1A4SE9fS2p3NHB6cWVxYWl0YnB6c0w2cmlITzZqNlpkYnFQWmpMYTd1Qk9iRVE?oc=5",
-        "published": "2026-12-18T04:52:16+00:00",
+        "title": "Supreme Court Asks West Bengal to Reconsider Denial of Welfare Benefits to Voters Deleted During SIR - Law Trend",
+        "description": "Supreme Court Asks West Bengal to Reconsider Denial of Welfare Benefits to Voters Deleted During SIR    Law Trend",
+        "source": "Law Trend",
+        "domain": "Law Trend",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWFvQjlKSmI3djlQalBkZkk2dVFUUVVleVJfVUYzc2NGbV9LcDZGa0F1VExqSzdGQXZra0NOcTFoRksxaEwxZjJhdk5Ob2EzcjFReWRRX1RqUHZLcWFFaDI5blFFQmxTcG5zcGRGNG9QX3JJcWlRSGJCRVZiSkxQb1UwM0xWTTQ0NXJCc21lZk9RQi14a3dfVXBFQ2hXNkxETFo3Q3FZMHVCU3dtYTkxamR2eFhlOEFmdDYxVDhn?oc=5",
+        "published": "2026-12-18T12:55:37+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Supreme Court to hear challenge to federal horse racing safety law - LEX 18 News",
-        "description": "Supreme Court to hear challenge to federal horse racing safety law    LEX 18 News",
-        "source": "LEX 18 News",
-        "domain": "LEX 18 News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXR5Wk5FTXVaMkE0cHdoaDZqN3RpdE14cHpuS0lwYnluZ1ZOVThGelIyXzNUVUlCa2tkRjBVV2phQzZCQVRUcWZrb2JsR2ZfUEMwM2Jvb2FhUlRZbGdEQUNaeVg2Ml9tLUgwbWJYdEVMTE1TMEdlcnpMb2dKRVB1WTNmY0RlRVQ0dlVxS0NycWhXeGN3VlNjWFF4b1hTekl2dS1PWEJvY014M2F1YWIwUw?oc=5",
-        "published": "2026-12-18T04:08:53+00:00",
+        "title": "Supreme Court tosses expired order but leaves Alabama map challenge alive - Alabama Political Reporter",
+        "description": "Supreme Court tosses expired order but leaves Alabama map challenge alive    Alabama Political Reporter",
+        "source": "Alabama Political Reporter",
+        "domain": "Alabama Political Reporter",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWdKYjJFTnY5Mm9rekNjbHo3V3NEbVVxanNVZTZ2R3hsVWVVeXhINExzem1ZZkdackdhckkwRndwdDFXTkJjX2dxMnRaZVI5WFB3NXB3Z0s5bDU4TUlHV0FtV0E5a1dNd3FqMTdIREJ1MTVLTTNLbTljMmxjNmhRWmZDcWZTcDNsWkJVWDk5VEthM3BFRkxpSjJVZFFOdHptNWZiVWoxMjROd3B3d21zb2ZiTlhVU0lIamZQTlBBTFlaejNkRm1r?oc=5",
+        "published": "2026-12-18T12:18:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "U.S. Supreme Court Review Of Corporate Liability Under The Alien Tort Statute -- An Overview Of The Oral Arguments In Kiobel V. Royal Dutch Petroleum - Legal 500",
-        "description": "U.S. Supreme Court Review Of Corporate Liability Under The Alien Tort Statute -- An Overview Of The Oral Arguments In Kiobel V. Royal Dutch Petroleum    Legal 500",
-        "source": "Legal 500",
-        "domain": "Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQWU1ac1NzeUpTZVo4cG1kRjdmTS1FRUJkSEtRYlE3VlZHdG9BOVdzTDB3X3d5MlIzMDNXbUdjeTJhUGlBRmRuYmJvajB3VWlYTkVENjN1LVA1UHM1cC1kZDFITnozdHJrMWh0R05PZ2dUaTVpNnMycWt6ZkE0Vm1LN3VLV1NnN1VCWUFPR2FyQUowSnQwWHNHSml6RDJlbnhQb0dLNjJZcmdtV0I5NVREV0QwRkFBbm54TjZYdEZpc3VVOWRCSmYtTDAxRTY3ZHFtY0lGYmpWTWtKLW1scjMzR2VfT1ZfSXZrN3NhRXdJbTJqX3ZTVkxUUW0zSWU4dElMOFFGQ1VaUG5XQjBqSjdiSUVlNFNJTTl5STdiTVZBUUJNZHVBdHFXNDhJMnZxQWhTdThjZlhRdkhDRUpOa3BRYm93?oc=5",
-        "published": "2026-12-18T03:28:28+00:00",
+        "title": "Can the Police Force Force You to Reveal Your Phone Password? Article 20(3) & Right Against Self-Incrimination - Legal Service India",
+        "description": "Can the Police Force Force You to Reveal Your Phone Password? Article 20(3) & Right Against Self-Incrimination    Legal Service India",
+        "source": "Legal Service India",
+        "domain": "Legal Service India",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcTlnSXdyeXNBT3pUVWRKWUswMEZiUEZrRDgtWXR2RTJqVndOeDdXdzRrQkNvemNrWU83YWpibGtfdTM1ZjA0bmNyUnJnMkFWaVBvRUprODhGVnNHWFdTc3BmeE1WamZra0IwU3UwRTctQm5FeERBODgxX0NXemFsVkpER3pwWU9VY0FLNDdlSjN1UjdqY1J4LVVrd0g1bFVqUHRKNDNHWmJ2NDltTE5QY0dBUUh4aGh2cy1Vb0c3eXItUXBFSVJlZFVNWHdwck83b0hYYi1RN0pXdWswRjZLbTNrbVZFT0RMZDUw?oc=5",
+        "published": "2026-12-18T10:58:52+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Supreme Court set to draw line between legislators’ resignation, defection | India News - Hindustan Times",
-        "description": "Supreme Court set to draw line between legislators’ resignation, defection | India News    Hindustan Times",
-        "source": "Hindustan Times",
-        "domain": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazJEQTE5bGp5bDNsdWFIS3VqUEoyZDZESWxzNEh5dEs5UlVaSkpQU3NLajFRcFFTcl9KQTVFVVY3ZXdKbW1FbUJFcUtiUmhvX0dFeGtoeUxLVVpjSEZkdnItbmFVTUdFcXhWUzlJYmtLbWdJZV9yc3Q2WC1UU19paldNbXF4Y2VQY2JrVnc5cEhNMDFVOXNCOFRFTDY0Q3gzdnd0T0otdkk2VlNIdmlNMUpzdjNDcDQ0UVRoelNsamd1WmdLMzlmNG5tbTFPaUhv0gHWAUFVX3lxTFBBaWQ4bjFEZ1FZa2tyNXVfdEpVUFdhbUtQM3VLaHZEcjF0YkM2QS1rbml6SXVTajI2ak1YTXRBaklOMk5SQ3ltNzlnSWhfX2dtMGxLSTMxRUxpZFpPUElEanlRdXJicmR2QXRTS0djdkt0MTliaTNwakdoUWJTZk9LRjE0SnVmNko2VWpUMkdHQ0VMMlBBb29FcmRnOUpwSUxkeXJJdzdIU1I0Wl9XVnhkend5UUJ5Q3dMRkJmR0lKN2d5VkM3SkNSbXhTNkk0bDZoVTVjNGc?oc=5",
-        "published": "2026-12-18T02:06:31+00:00",
+        "title": "AIMPLB to challenge Rajasthan’s UCC law in Supreme Court after Governor’s assent - Vartha Bharati",
+        "description": "AIMPLB to challenge Rajasthan’s UCC law in Supreme Court after Governor’s assent    Vartha Bharati",
+        "source": "Vartha Bharati",
+        "domain": "Vartha Bharati",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeXZPRnRlYnJ4a1I2aWFHNkItbGdhSlRyY1VPeVBiY0lGN0Z3OVYyUllCNWNid2I5Y0Q4UDhQcU5SVlItcFRpbXZvQVo5bUE2MjdBV3Z0ZmtmVHNfTnplMVZ1TmNRcjNzNld5Mk5oY19kZUxidVFYalNBblFNbVZGQlNBc3c3bHNZS0ZRdTh4MmNCWk4xLWkxMHUwSXBsaWtHT3NWOUFOcEM1X2s0dWlpQ3J4SlFSZ0hLUnNCc2tSVjJUZUXSAcgBQVVfeXFMT3ZPVlZpY2s0d3haZjVKMXhwUkdWOEFSb3Exajg4eU9KNVJNYXI2YWNQbm9qbzhCWVM5ZVpMdWlKUGI5US1iamhqUWNKSVY1eFE4QTJkNFA1S0p5OWxNUExzaF96Y252MkVHWkxDa3gxbkhqekZGQ3N4SU9nS012N1oyTDNYRnozS3gtVmZabVFZaG1WVTR6X3BINS1HSDRjT3JoNlVFNzJVZ1dRbDFaN0pUWWdtWHA0b2NYWE9LQ1V6YlN1LWJ1amc?oc=5",
+        "published": "2026-12-18T10:46:39+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "DM Roopam case: HC order will have ‘chilling effect’ on officials, UP govt tells Supreme Court | Latest News Delhi - Hindustan Times",
-        "description": "DM Roopam case: HC order will have ‘chilling effect’ on officials, UP govt tells Supreme Court | Latest News Delhi    Hindustan Times",
-        "source": "Hindustan Times",
-        "domain": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUTdCR0xzV2g5RFJsNW1WWjZZOWdNME0yd1BDOXBndjgzck8tUnd0Z0d0b0taZnhTMWRSMHdSdkJKNmJQMWcta2hvMkJodXFnZUkwb0I1Q3RkS0JNSDB1cjUwYjhmV1F5WVRCTGRHX3lvTEpUeG0yZGNib1V3TDluSFlIakZ2ZDVPbmloN3JtQzVBNlNwdGU0cGlhLWpJeGVUWVBVR2tob3k1NXhVQkN5b3A3WV9XSXA2akp6bF9WcDE1dnljdWhMSHFRTk9wY0dPZGNFZzRYQ1ZsQmo1T1FzS3BMNnNmUVNsZURBSE1XYUZWQdIB9wFBVV95cUxOa3B1MUV3UXFfTHk0UC1UVVFDRWRvU1pZUjRuTFA1VmpIN0diTTlpOEFXMG9YWlU4cVRJbkd2MFVJaFpGRmNKY2wwYWM1VlBfejNWQzU0MjdkSjJpN1hVZUV1VTNlcGVkbC0wYUFlQnJmNVRqOU81SzdDRFByNUJ3NGVFd0kySlFIMzg0eDhRSXZGeG9IRUxsWWxVek0ySm13TjI1aGVWbms0aEF3Wl9DOEhKM0RZcTI1OW4xXzktSklpSkZPanQtX1I0QzJKTUFmNWgwNk9HWlN3b1B2dUxGWm1TNHhXVFRKd3Ryc3A3SnF2VncyVUM0?oc=5",
-        "published": "2026-12-18T02:06:30+00:00",
+        "title": "SC on menstrual leave policy for law students: Supreme Court asks BCI to frame guidelines, allows LLM stu - The Times of India",
+        "description": "SC on menstrual leave policy for law students: Supreme Court asks BCI to frame guidelines, allows LLM stu    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPb05uUVVXU1dMWjUteDJpTEJud2F4SDdvcHFXX0JYNUlkalRxV2J6QzRWYmFHeFZybzVrOFhHUzJwQTNFRXNiSVJkaVpadHlBUHZPTkwyRmVFaVlwZVFfdkdwUVZfcTVia0lkSTNFOWsycGZXazJNVG5tUmNRaWRGUnY2eHlKMlRORWlJdDR3VzlYbFpweEdKcFdFb2FHajg3Tm4zUmNhdWVjVkV1cEZDUEZUdEpnS2dhb2huTzFJMEZ3eGZsS3loRGJ0ZjBMaHB0a0dMRFN3REZnVWt3NHFEZU1Ndm81NzNCNjQyWldmOXNXbjQzNzZuT19yRW42ZVBEQnI4cW9OMzBoczhxdlc4b1QtQWMtby1LdjFIS01HbGV1SWQ4dFdGT096d9IBsAJBVV95cUxPNll0Mm8wSTl5ZUVPd2pEWWp6MUpxcGN4VzlCV3NQNTdDeGw2cE5uOGNHeVVpMXlNNU9jU1hfaTQzWnNFaV9CXy02Rjh6SW90TFB1Z1Iya0wxNmhMTFc3SUVTU1BFWGdQQ3JGVVMybXd1WjI3cV9zU2JGTW9rZWM2NWtoZHhHaW4wNWJmaWhfZWREVEdkSk0yT19XRFFZdVQydHUtRFhhNkNVVTRTTXVVS1g1bWcxM25xd2dtNDlRMmFQVnJYSml5eG1rbTNYakRWajR4QlU0MndCek96eUVCQ3JSM3ZfNGNGczlCSVYyYnAza3p5T2dVR1dnQ0RSZjFsVTJlXzRObHBSOVV5OUw4T2RmZTZFQzlvY2RRM0pPalQwdnBYNi1RQU1EVXNFdG4t?oc=5",
+        "published": "2026-12-18T10:26:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Supreme Court Declares Prohibition on Bidi Manufacture Void Due to Unreasonable Restrictions. The statute's provisions were found to impose excessive limitations on the fundamental right to carry on trade, lacking reasonable relation to its stated objectives - Lawtext",
-        "description": "Supreme Court Declares Prohibition on Bidi Manufacture Void Due to Unreasonable Restrictions. The statute's provisions were found to impose excessive limitations on the fundamental right to carry on trade, lacking reasonable relation to its stated objectives    Lawtext",
-        "source": "Lawtext",
-        "domain": "Lawtext",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qVFd3MWdTcmlvVVZzcG5hSG83MEY2aHdwaTdIU25EMWlHczVhMWlncTVCaE9oQlN4UG1nR1VJNGFHT0RTMFliQ3ZORUNENFlYLWhNZmJSelJQa3NNS1NaSXJzNjF3UQ?oc=5",
-        "published": "2026-12-18T00:48:15+00:00",
+        "title": "All India Muslim Personal Law Board (AIMPLB) to challenge Rajasthan UCC in Supreme Court - Muslim Mirror",
+        "description": "All India Muslim Personal Law Board (AIMPLB) to challenge Rajasthan UCC in Supreme Court    Muslim Mirror",
+        "source": "Muslim Mirror",
+        "domain": "Muslim Mirror",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUlMcmZQeUtQM09YaWt6V3FXMGFYN1ZEUnk5UkZra3JIc1hrdk84c05uYkE3RGp4RHFEaWJmYU1hOHhTR190bzUtVHZoMDgzaVlraUZVemFkU3FtRzZEWFdscThJSEp3ODEzLWprbXhxLTYya1VuNS1jMjQ4UVdqVk0xdE9ZbTh3VkRIRF95NVRWeUs0bzlqQlFTZVJyYWhuNGNuRXQ1UUg2SWpGbER4R0Jn?oc=5",
+        "published": "2026-12-18T09:50:44+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Challenge of Saskatchewan pronoun law no longer going to Supreme Court - thecanadianpressnews.ca",
-        "description": "Challenge of Saskatchewan pronoun law no longer going to Supreme Court    thecanadianpressnews.ca",
-        "source": "thecanadianpressnews.ca",
-        "domain": "thecanadianpressnews.ca",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZTlubm5PRmpoLTUxZHlHMnBkU0JHdEFhZGd1ZGc4RDNTbUVsSjZpOVItZXcxZ3hpTXpwc2F1Zy12TVdrQVNLSmJ3aVRwaDBvdWNPUEo3UFo4OGt5SUYxS25Lb1ltejZ3SlBEQVJsOHpWNDR5dy1ka0ZqS2I2d09FYkl0a05XSTk3enhlZUR4bHlYczJzbk5JcVQzY0prTk9wV0NVU0xWNHprbW44dE1GODg4b2R3eVY0cTg4aFNCOFVqcFBMMDdncTBkSzZBSFJoa2pnZzB0c3prMVk0eV9vYVY3c3YwZ3BHZjNpX0cwYTN1Rmk4UlZ0OQ?oc=5",
-        "published": "2026-12-17T22:07:10+00:00",
+        "title": "Consent Terms Promising Flats Yet to Be Built Are Executory, Not a Conveyance Under Maharashtra Stamp Act: Supreme Court - Law Trend",
+        "description": "Consent Terms Promising Flats Yet to Be Built Are Executory, Not a Conveyance Under Maharashtra Stamp Act: Supreme Court    Law Trend",
+        "source": "Law Trend",
+        "domain": "Law Trend",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTjhGbTgtcG43d0w1LVNKRGRoMjdpaGZlLWpTOHJhaTljQ1plUFA3cHc1aUVCc243eXVHUWxTQ2hzR05NNnVWNGQyVXI3QXpjSTk1MmdzTGtpV2lNeFNTVzhPRE53dW1pcjZCRXA3X25Yemg0UUg1Ty12TE5tcTdjdEtsZ3lXTmltZVJQQmJCcw?oc=5",
+        "published": "2026-12-18T09:20:36+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Is a Woman Obliged to Disclose Pregnancy During Employment: What the Law Provides and the Supreme Court's Position - Судово-юридична газета",
-        "description": "Is a Woman Obliged to Disclose Pregnancy During Employment: What the Law Provides and the Supreme Court's Position    Судово-юридична газета",
-        "source": "Судово-юридична газета",
-        "domain": "Судово-юридична газета",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVi12X1RIMFNWMUtMbUJmYUZwdjlGQ081SXNqTmNEZWdjOFZNSXBUWVVWZXpZZ0NGTWpnam9oZ3RLZTJjRzF3WnRCZ29hNm9hY3JiX0VtNVc1RDJLYnk1TVFJU0FMNTlpb0FGeEJmek9qYTV1RlZZdTdETGcyRmwzeFRfU25la05LWkZGSjludkROY3B2YWtBRXRnYk5hQzk4Wk41dGt1UGRzdS11MmRVamt0cmZRZmRjelUyWWYxRngtWFVzQ2JqeXI2T1B4eXh6anQyWEM0YkZmU3BFMnloSnlqNkJoaFZXV21Pd3ZySTR0STluY2h1VEpTbkpGNW1fcnBMcUdB?oc=5",
-        "published": "2026-12-17T20:36:00+00:00",
+        "title": "Supreme Court allows Ten Commandments laws in Texas, Louisiana - ABC News - Breaking News, Latest News and Videos",
+        "description": "Supreme Court allows Ten Commandments laws in Texas, Louisiana    ABC News - Breaking News, Latest News and Videos",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "domain": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmlLU29tV29RLW5kUTVWQjg3UG5oUm9uaFdWQXEzUFBUTHFfMXlfWk5TRklyRmkwcGFNOEtaZXZKRnFNenA0WHJZVUVPNGdwNDlocFBTX3Z5UUtjM1B5cTdRYUsycHB0WHpLN3VBSU9rTkxyWGN1VHZIc19aQjd5V1Mxc081Ymp3YjBjMGhRNTZFOHFpdlhKZGM5d2FiV0lKZVZqWWNiQjHSAa4BQVVfeXFMUF9HQkE4WkJOOHZ3RW5NVmFnOE84UXc3UkJiTHBza01vUjBNSHhVUWZrS1Y2cVRuUlJfbjNobWl0U3owSC1HYWtKaDMxVk5hZ0VfRFkxejV1aVVQTU5qakh4Y3pDUlJyUFF1bzBkWm5sOU9CeWthRUJIYnlFZWc1TjcyeDA1NXp4YlZQcVNVLUEtZDVGdjJfeXFMVElyV2c5TWJrOEkyTHY0eFluUUxn?oc=5",
+        "published": "2026-12-18T09:00:45+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Even after findings of intentional racial discrimination, the Supreme Court wouldn’t stop Alabama’s gerrymander - Democracy Docket",
-        "description": "Even after findings of intentional racial discrimination, the Supreme Court wouldn’t stop Alabama’s gerrymander    Democracy Docket",
-        "source": "Democracy Docket",
-        "domain": "Democracy Docket",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX0VFZ2pJd0lSTWVoekRhWmYzLWtNYVF5QVZQWEtsSG5VNDI0TzdmMHZFUWFYZUxyQzZrdWZOQUFndVVZdlJsc1QxSFNiTTRZSjBSM2pDNnNFQ29zdmtwYjJ1eGRpUmkyUFEyN0UzT0ZTQWs5TGJlV2R1dWg3U09mRDlFV0NyWVVITXZTVHNBRWhVYjBMSnd1cTR0Zm5ILTNnZk1TelRPelRObWZFdWdEYS1qcllhbmJPLW1XMVZVT2E0Rl9tejBpY3dFWF9oQzQwdzNSWXRCWDVNb2MzRjcxc2kwWHJMX2d1?oc=5",
-        "published": "2026-12-17T20:13:47+00:00",
+        "title": "Substantive Equality Permits Special Measures: Supreme Court Asks BCI, NLU Consortium To Examine... - Verdictum",
+        "description": "Substantive Equality Permits Special Measures: Supreme Court Asks BCI, NLU Consortium To Examine...    Verdictum",
+        "source": "Verdictum",
+        "domain": "Verdictum",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSWxHQUx2TGFwSWhjejlTYjlMNk84RWhNbFhpTTNYakVvX3ktMEQxNUtxVmxIeXZOVWl6R0s0SnVaVkR5VG4wcjZfY1hyWkxic205c192MVBBdkkyLWRDaHMtb0k4bzIxTUl1ZXlhemhCWGMxV0gyb3RnbFFVZTNHN1RHREhMbTU4dk9vSGVqU2k3SWN5bnNuMVB5UlBPc3RHQkVWMG0tSTBXZHozNVpIaVlVaDVtVVcxYmJHSFpla1gtM0lkRmV3VUUyckliV0l3VFp0U2hYRTQwc1nSAeABQVVfeXFMTWkzSHRTcDVPWTQyOTJ0OUZrOTJRYk0zVmxtdGJScGxBdVFUWjlVcGtVR1RVYzM1bGJGM2ZrUWlTVkM5V1hEUm1RcEh4RVRJWTByWThLQ2dYdlpxcWU4MUhHT0x5Tlc0cGozRXFLbTBoa19PYjlpYTVRQW5PUTREcWFJLWRsOERDbFBtVDFpbGlWZzE1Y1oxdXVlekJ4VzR3NWZ5bUd3RjJpMnNXT3FXMWlveFYxdmE5NTJHMGRGUVRBc1pzcTRncUE3dmpSTGRIY3lCZFBleDZUcGFwSmFsQWQ?oc=5",
+        "published": "2026-12-18T09:00:21+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Saskatchewan withdraws its pronouns law case at Supreme Court - The Globe and Mail",
-        "description": "Saskatchewan withdraws its pronouns law case at Supreme Court    The Globe and Mail",
-        "source": "The Globe and Mail",
-        "domain": "The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNODBkaUNTaE56WXBxenhSRlZ6c3p3UHRtMExWbkFkeGhjcGVFQi1sZVpzckVIYkdJQm9QMld5Tk91NGcxZlktVzNVTnJFcW5KRE5uMnlnb085Y091SUtOUXoycVNLcW16LU5HNGg1SXR6bENlYzZNZjNBMF96YThINVdhd1VjWUJuWU1EVDlkckF2S3gxNXFiLTRLMm16bUk2d3FCR2daYWV6QlZPMnc?oc=5",
-        "published": "2026-12-17T19:37:44+00:00",
+        "title": "Human Rights Commission Can Examine a Private Person's Violation Where the State Fails to Act: Supreme Court - Law Trend",
+        "description": "Human Rights Commission Can Examine a Private Person's Violation Where the State Fails to Act: Supreme Court    Law Trend",
+        "source": "Law Trend",
+        "domain": "Law Trend",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHV6TksybDFPeEFpbWIzNGVWc0JILU5zVl9FaTEtRHpRSTl0SkxJODVBTlh0X3ZJelYzbzlnNnRaSFFISU9EcGtPZG5wUFNoVHBuMGNhQldOOXJjWUlpOGVFT2stT1dzVm04MXcwTFlCWEdvVUE2a3RVdnRuUHFTS2dvMGsxYzNPOEgzNHJ1WmtLdw?oc=5",
+        "published": "2026-12-18T08:48:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "ChatGPT Misled Lawyers with Non-Existent Court Decisions: The Supreme Court Explained How AI-Generated Legal Documents Will Be Verified - Судово-юридична газета",
-        "description": "ChatGPT Misled Lawyers with Non-Existent Court Decisions: The Supreme Court Explained How AI-Generated Legal Documents Will Be Verified    Судово-юридична газета",
-        "source": "Судово-юридична газета",
-        "domain": "Судово-юридична газета",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPci1UdkRzeHUxVnNzWERVVFhoZTJTR1p2SHpyYkwxMzFWV0F4Ti12cF8zcVFOLUFaek9NWjRHc0RnVlNOVDVZaHh5ZzNZdWk1Z2EzY0RkY1hoZTNGTmNaUUpkZkd4NVJBdjV4ZHZkQ0tfMXpiekdaaHZMS3dROG9XNVZld1JWNHVfOHhzSE1VcEZodmJuMDdYN3FJMm5sMVJVYTJUOURZSWkxYUJzVlJ2V28xQW4zeFlGaDJEdndxSHNiajRyWTdFSUNOQnlqM0prMXNaZG5fSTZ4dVd2MGtJb1dCTDdQZzJoZnlVekpyM1FrV0phU1BGVWhTWVpVcGotTjlqSHlwSEkwVE0?oc=5",
-        "published": "2026-12-17T17:00:00+00:00",
+        "title": "From Bar to Bench: Collegium Recommends ASG K. M. Nataraj for Supreme Court - Lawful Talks",
+        "description": "From Bar to Bench: Collegium Recommends ASG K. M. Nataraj for Supreme Court    Lawful Talks",
+        "source": "Lawful Talks",
+        "domain": "Lawful Talks",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnNhTjlMNzB1SDVnTHBraDRMcTNneURETmpPM0pjYWJkV1JuNllHQzNwenBXT2FSSW5aeDYzcG1YR2dsOWZPUlBfWTFucEZtZkRhQ2xuOExnX1A0a3F6Sk1hUWFvRlVkMGJLY05OVjAyTUpXOHdwSWNOakFuREg3LU04MUVyVkNyS1hORUNBNlRHQTZjZDFwUmVSUTdsME5JY25n?oc=5",
+        "published": "2026-12-18T08:39:52+00:00",
         "indexed_by": "Google News RSS"
       }
     ],
     "Politics": [
       {
-        "title": "Supreme Court refuses to close trial against Congress leader Pawan Khera for bungling PM Modi's name - Bar and Bench",
-        "description": "Supreme Court refuses to close trial against Congress leader Pawan Khera for bungling PM Modi's name    Bar and Bench",
-        "source": "Bar and Bench",
-        "domain": "Bar and Bench",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWtSaldrTFZ6OHR4MzBjVm9iNkR1aTFrT3BiTzI5V1NVeDhjQzgtTXFOVGI2dE9DNzRkYjQxWktZV19iZktDUTh4Uld6c21kYTJDVHV1MlFIN05EU204RW1HbTZHUnpWYzdfZENkVHRCWjhERjZGY0dJazhpNGc3Ujd2enpGZFowZ0tZR2U0RWwzUzZ0OUwwSW9SSFBIa1YxMjJjQUdzc3EycjNfeWhpbk5WOVl3V3d2TkdnOE53Q0syS1dhc3V2RXZLS3RjRElNajNURDdBTjRIYTDSAegBQVVfeXFMTTZFRE1lbDR4RzFlOXZUQ1BfUWhZQTE1Y2x2V0sxX3JYdFV3ZU9xQlQ0MmdQYTJiMkhya3NLdkZWR3B4RVJwZnFkckh5UjEwZmVCQ0xzSGh5V2kwOHpPRVgwamNTbEQxdGVZcE5WV1RFdXM3dVhGd29kd0RvZUtEQUFxNG52YkpNRkJmSFRnRGhlSjZ5SHFEWjMxTzZmUXh3aTVSZjIzRVV0dURxaE0wTTRoZFdUbk9VLTlyTV9iNjRuR28tVHlEc0ozQ1ZyUU9IbEZMLVZUTE9udEYwRERQTDE1dldIZHI3ZA?oc=5",
-        "published": "2026-12-18T05:16:05+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "BREAKING | Supreme Court Refuses To Discharge Congress Leader Pawan Khera In Criminal Case Over Remarks... - Live Law",
-        "description": "BREAKING | Supreme Court Refuses To Discharge Congress Leader Pawan Khera In Criminal Case Over Remarks...    Live Law",
-        "source": "Live Law",
-        "domain": "Live Law",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa1Q3bk9LSnM3ZFNpRVNCamVQTnlWMDl0Y0JaeEVNSW5fX2twb1RWTUl4RlRhaXJNQVFlaWgxT3NMdXQzaTFZa1pNcWE4aTk0ek9QSWdKZFNzUk1FakZBMG5iQkwzNGMxYjNiY2pfWlNfNjE3NlRiUW05RF83RnhaRTg2U0J1ZHloeEhjTWwxRkdtbEdQZWFObXo2bzdnLXZDMGYyM1lwQVNqYzVCbVY3WWZDd0RDT3BNYURwbkZaQlNqYmtMc3FTTGQ1YkNLZzROWWI4VnBWODNJNXNYRURJNzliTDVuSU9nWDA3NFkyUkQ0Z1nSAfMBQVVfeXFMT2tUN25PS0pzN2RTaUVTQmplUE55VjA5dGNCWnhFTUluX19rcG9UVk1JeEZUYWlyTUFRZWloMU9zTHV0M2kxWWtaTXFhOGk5NHpPUElnSmRTc1JNRWpGQTBuYkJMMzRjMWIzYmNqX1pTXzYxNzZUYlFtOURfN0Z4WkU4NlNCdWR5aHhIY01sMUZHbWxHUGVhTm16Nm83Zy12QzBmMjNZcEFTamM1Qm1WN1lmQ3dEQ09wTWFEcG5GWkJTamJrTHNxU0xkNWJDS2c0TlliOFZwVjgzSTVzWEVESTc5Ykw1bklPZ1gwNzRZMlJENGdZ?oc=5",
-        "published": "2026-12-18T05:12:18+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Rift between Congress, NCP(SP) over delimitation vote stance puts MVA future in doubt | India News - Hindustan Times",
-        "description": "Rift between Congress, NCP(SP) over delimitation vote stance puts MVA future in doubt | India News    Hindustan Times",
-        "source": "Hindustan Times",
-        "domain": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaFluWVdrUGxJN3Y5TVdhRVVLZXJLN05mU0NGWS1sWW1kNlpaMFB0M1ZjSDdSem9pR0F3MnZIY29Ra051d1o5RXFPQ1VIa3hhdjdQMVBGaS16Q1IzNDVkWXF6S2oxTGxVckYyV1d0bnk4aWJVelUyblJVUTlfRFZPTEczSGtxai1DSlV4UTZ2ZHJmSnh1SUw4cGgtV3VLd3V4OEhsZHRsaE9tdnVtRWJYSmNpYTBzMjRsODN0dEs3NF93bTlldFJhRVkxR2c4LVVtWkU3U3I5VEIxdGZhQXZv0gHkAUFVX3lxTFA4d3JaWEIyVWd5Z1JNTFZCal9zZGVkTXVsX29HNnd6a3Z2cFhDOS1NbUxURWtQeGNZdmNZQ2l2WlY0UGw3c0ZDWWZtMnpxLTVyUV9wVURFMEEyaEJKRF9KVnRIXzRQV1p1MXNJUHJDVjNWTHZHR0FqT1BKSVkwNkU5YWMwN3RMcE9kdEJ6dnNLazVZY0dnT2x3T3ZnWHJ0RGx6WnNCTmc2MHh4OHd5SUxkM2U3ZHJvTXVSVTNWaERIeU0zZmtHb2dHRjFRRWQyMXh3Q2RxZkVaYlNSLUhzZ290WFdLbA?oc=5",
-        "published": "2026-12-18T04:26:05+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Tulsi Gabbard says Congress ‘did the right thing’ by overriding Donald Trump's Epstein files veto - Telegraph India",
-        "description": "Tulsi Gabbard says Congress ‘did the right thing’ by overriding Donald Trump's Epstein files veto    Telegraph India",
-        "source": "Telegraph India",
-        "domain": "Telegraph India",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWMzaHVMelNXSWVLaDluRVh2YlV1X2l6VV9oTVlGUlUxWk5NcHY1TnNVbVJERGxUWEp1YUpEa0xCWTBsUU9FWkh6eFlIdC1iUHFBdm9od2JvTHBvM0hhRDlaVi1ETWhBUGhTelF2c2xfMWZfYnlZUy1RaTBpV3h3TXR3dTRxMkNZRmYzVFB4SnNwaFBwcEhHTzg0TFBmd1JpNDZCNm16NmR6UG80RW5GMi10SVRILXpMTE1TeFBBUmozMGxITEMzNVZLX29EOGthWnhESTFQSzFBc0nSAeABQVVfeXFMUEpNeE41VW9jc0lVUTZfd2hjRmRKY2Ffd1JUUkM4bVBod2hRelg1ZUNsVktGRTM3UVNsd0ZINktjeDhSNE9zS0F6WHA4MHlVbjhZWGRUb1habzlvOFV6V0pWemNYbTBSaXZYR2htMHlkT0FoVXhiSFdpaWpWb0xRSXV4cUM5ajBCb3RZRzVGTk9GaVN3bDY1cnN2QXVUWFYyejhvUHZxVEZKYklSajFnaDZtcWFYSU5VcnJPaE41M2c4MEliZWUwVWltalhwVDVkR1kzZUxHbm1aM21RYTFaaUM?oc=5",
-        "published": "2026-12-18T04:15:27+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Telangana Congress leader’s brother stabbed to death at Warangal home - The Indian Express",
-        "description": "Telangana Congress leader’s brother stabbed to death at Warangal home    The Indian Express",
-        "source": "The Indian Express",
-        "domain": "The Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONDktMk82d0MtM1hNak5KLVBuZkYwVF9rZGJzemxaNlhtMUJzNEM1VmI1NnBIQTFCZ0hraC13SW5jZG1zSGhJU0xNRDVmRVY4d2lqT1NPY1BFengtNDV2dXZNUDBTRXhVUmNoZW9HUXhsc1dOcmhPcFdIaWx1UHVoODlPYTZPRlhtV1BXMmUwMUFZcHlCNk55V09aZkRZM1o4VG1fSm1GZ3ZhSnQwVjZvWWNLcU9vTndlNDdKcWhzZldCWVZyU0ZjM0ZiV0pnMXFNYUJ1blBpcnB5M1dkeFNfN3lldGJMUXlESm53dEI4d1NnQnhf0gH7AUFVX3lxTFBkSnhyeU1jSDhEcVpQNGVWMWNKcWw4ZkVTMktIT005enY2UVNMc1ZKNlBtZ25Veml4TnRfNVF1QU9FVVlfN1VfUkVKc1UteXpGOWhuR2xsYUVzRHZralc3SHFxclkwX1BSbnlRREd1ZkNHcXRVYjFRMkJPQzlNdTRyZE9pSWgyWEdsZXE3dURaYzBvQ285VXg0aTFoMGV0NXg1UHdQTXdGaF9iUVpIeThSN2RCNkNGMW5jNDFrS3E4b0p6TWE4T0ZUWDNxTlRGZ21SS2pBNFhZYmVaOWYtZ0tiSEhsZ09WUnFzTElXaGE5UDU3M2JjTkhtczVJ?oc=5",
-        "published": "2026-12-18T04:08:28+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Rahul-Akhilesh rift? Congress' Uttar Pradesh strategy puts INDIA alliance talks under fresh strain | Videos - Hindustan Times",
-        "description": "Rahul-Akhilesh rift? Congress' Uttar Pradesh strategy puts INDIA alliance talks under fresh strain | Videos    Hindustan Times",
-        "source": "Hindustan Times",
-        "domain": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPel9ORGl3dHViUlRQWGppQnhrSV9nYk9qRHFGa0FlTUFBS2ZocmI3SWJWN0dmVHI1eHRrMk0zWmNqaF9ONmNyY05NRkliNVBscWJIbTJjVVVibGZUX09FWHlteTRnLXN1Yk1oQ1l1UFVPeFVqS2VFbTB5NHBqcmtyQXlNNWMyR3M2aDR4WGtrb0NGOVZnN2VsQ1RtRUhhczlUdFFfT011TFlMZWM4Zm5OLWZCb3cxVkF2aWR4U0NZTG80aVhhUzdzWGp2X1hpa1p2NlNUeGMxNDB5T3RtUVp1OURZUUFYNUtKNWfSAe8BQVVfeXFMUGphTE1ZWG9GVGROYzJfaHo2bldSbVB6ZWVEeGV1Yl9tNUU3X0FmYjZXOXFqNnpCYjNuUEpJdVg3OUs3YTR6STFUMWw2eG91OU93QlUwckkzUC1reEdOOTNtVU53RHllZFlRaHJiYUx2Uzh1MmZWM3Uyb0JWSWlhSHE2ZHRpdVJpb1BMM1NKWHduRG85UHdkWHcyNE4xN0F5QmRJMlB6UlJFRUhvMnpqZ1lIR3kxbWo3YUM2MGNfcldZSVpDd2RmZmdTX1B4S1djaXhhZzZIaUtTTVZvZ0MxQWRqdDhzd2V3bWpoSi1IWkE?oc=5",
-        "published": "2026-12-18T04:03:27+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "How Congress voted on overriding Trump’s veto of Epstein bill - The Washington Post",
-        "description": "How Congress voted on overriding Trump’s veto of Epstein bill    The Washington Post",
-        "source": "The Washington Post",
-        "domain": "The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVlDU2RXcERiNFlnQTZwcnR1OEZiWTRFR0lxdENlaGtDMk9YZlVNUFMxbmttUFlWUU95MTZCZm9BNWZMdTVRMTh6d1dFX183OW9BR3VyY0Q4eVV2Tmd5Y2dBdF9OYUd1ekNqU1BjY2JEby1nUzBVRl9iY1JQc21qLTE2Ulltd3JqODRXOXgtVVI0V3NQSk5ueXlRMjZ5dXQxMzFybHNrdzVIQ3ZhdG5fQVY5VUloaGszY0kzaWlIQlotOVdF?oc=5",
-        "published": "2026-12-18T03:57:19+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Congress overrides Trump veto on Epstein Files bill By Investing.com - Investing.com India",
-        "description": "Congress overrides Trump veto on Epstein Files bill By Investing.com    Investing.com India",
-        "source": "Investing.com India",
-        "domain": "Investing.com India",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbUFDN3MtNVBwcmdfUFBYdUk2bFRlSE1fc1d4MGc3a1lBNDJUek1jejUxcF9Bd2F6ajJnVnJIejZaN3pGUjZLSmRpeEFOZDNnb2RROFlNMnFUVURfUTJhSDktVmV0OWRLV3BvZW1LVk5OSkxxSHlFV0pDTDJUT055LWUtQ1FkS0MwQ18yeTgyQ2NpaU9FR1Y4ZGdXeHNjeC10YmpuNw?oc=5",
-        "published": "2026-12-18T03:44:19+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Chhattisgarh assembly attack row: CM points finger at Congress, hints at INDIA Bloc role - Mathrubhumi English",
-        "description": "Chhattisgarh assembly attack row: CM points finger at Congress, hints at INDIA Bloc role    Mathrubhumi English",
-        "source": "Mathrubhumi English",
-        "domain": "Mathrubhumi English",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUd2dkh6OU1iYzIwbVBZN1F5Y01JUTlvUVFpMll6WkxRcmxNNkFuZGtmblFCWjJzanRyRzBYZFRmcWI5c2xWamhHRXVMYmtqbDhQcWFGMmhXYlM0QWRoaUhQMGxSeURrQUJucWVFT0tnb1NpYVRRTzgwcF9oemI1SmZFYUtLcmNuMGk5akV3VkFlNkJuTUhNSzJFQjk3dVZQOHN6NzNEZlFtME15TGJWb3lyX2Rwb3dxU0J3?oc=5",
-        "published": "2026-12-18T03:44:05+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Chhattisgarh Chief Minister Blames Congress For Assembly Violence, Suspects Ex-Maoists Role - NDTV",
-        "description": "Chhattisgarh Chief Minister Blames Congress For Assembly Violence, Suspects Ex-Maoists Role    NDTV",
-        "source": "NDTV",
-        "domain": "NDTV",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb3MxVzhzOVVXRC1ndVhuaHVyYS1FVjdWRjIxeWVLcUxuYVluM2lvX0RVaVFxcXRuLS1YdHl6Z1RVWDduMFJyT3NZNEI2TjdiTjVlbnVWNFFKa3p2bFhpSF9tVmU1c25hSTVjbjNTdnJNVnQ3Q2hDMG1EWDMtdzFJRGtTMElhR3JFWnpvQlpZblNtUVFTbHlDejAwUDRQMzJCdnpMZ21vQm5lWWFYdzZUQVpqemkxXzd5SldFV3p6VzlpSWxWVGc3dkdIQnRzemFKMWxEeVZ1b0VNcklGRXVpRDFhQlY3Z2tzcVVaTzRzUkbSAfgBQVVfeXFMT01LVkZXN2pRTUZSRmxjYlNjaXA4ekxsWjB0aDdwd3FsUmxzMHl1S2FMSlVtcU1GU1FYV1VYVm9yUjNSanItSUFJZktNUHh2YVU1UDdsZXkzZ3hIbVVFLTdUNURITEg5eGpoSTZRYnQ2MndoaHpsTjN2RTRwNDdxOEhBNHV4M1BJNGRwV3N3NkNiT2xpeHF4Z0RRZVhkQW1PSDlqOGhNa1NOV01QcEpWbnE5ZVYyRklhMFhHQ1lZN3JoVldNb1FxcnhNYUdxMm5ROU40aUVUdzQyM0dsNHJoQno4dnJpTGNYVE53TVBWbF9QclNtVmMzYWs?oc=5",
-        "published": "2026-12-18T03:44:03+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Double standards: Tulsi Gabbard breaks with ex-boss Trump over Epstein files veto - India Today",
-        "description": "Double standards: Tulsi Gabbard breaks with ex-boss Trump over Epstein files veto    India Today",
+        "title": "Punjab Congress leader murder: CCTV shows suspects abandoning car near Haryana border - India Today",
+        "description": "Punjab Congress leader murder: CCTV shows suspects abandoning car near Haryana border    India Today",
         "source": "India Today",
         "domain": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNVc2RTNUeGRIM0dnd1J5amhZQ19CRl9zUlgwWG1wTklfWUY3d016djQ3ZjZ4dXNmQ2I2QkoxcmJTMDZrOVE3REdmZGVsd2hQY1M0aGdWWkZRMlF1N0hZNWZYTldmS1ZPTXJRXzA3WG5CVlhrLTR5SW5TWGhkODRfWnJmOU1uM25qUk03aWoySUtGY3pacjRQbHp2NXp2cWFmR3JuVjlYQmN4czVyMHh2Wk1pWUNFRFc3TGZEeURMTGZZNUlIR2hj0gHMAUFVX3lxTE5hc1ZtRjRSVWxxVmtBSFotUlA5M3ZycWNPbXBTSDRnb2ZsR3UyZnd2a0NuZGo2OFNYQXBXWjN5SGEyR0hjTkJiN0ZNWHVYZC1qT3liSUd5VDdhdnFYRVhpRE1tZkc4M2xJV1FZM3RoWHp3NE5FYVROMi1oZWV2SURYTGR3eHNVYWx3cTJSbEwtX1YzcDlfNW45amZnRjRRRTM0TV9BYmxmRU1XV1pDUjIxX09tZ0VCZnV3WmZzOEVHaUFUNDVWM19zTTN6Uw?oc=5",
-        "published": "2026-12-18T03:43:59+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTGVtN25ESnNDVG8yZWdGeDJRTUVCWDh6N2IxRFA1dU5PMDg0OEVEZUhnRXRhOE5ZTlFVTUxrdnJvTUpCYkJQSUlORk1neEw3RnAtWjI2bFowWlFkSFlRMHNPUkhnTGZtRExneElkM0RWcWJ2MHlDbXdCMG03ZWx3WWFlajZ1VlY4blp3c2xpcnJsZU4tTUtHRmxfWmdRSF9ZalY3NlA0X3VjQmVSd3ItbzNSTG0tWXNXQVNaNUNfcTN6aHQzb05ocFRXZUdBMzlIeUVwQdIB2gFBVV95cUxQY0wwZG5tdGxoUHpzaVJMa0dZRjlCbVpxQzFSTnROTVlfTTlDZkQwMGRISnFhUnlDVkcwc3lDV1NEYTBnSjd0VC13WVQ1TEEwXzVzUnJtZ1ZvZjQ5ZkVBV0Z0MUlhS3VVUXl3bDlOVlhpYkFoMlFjSFhZemtEbTlqOWZnZVRhTkRGMzJ1R1ROcFA4MlY4UHZrSGloWld1bUVQX1pXZUpCN1Y3a1ZGTWdXa0QyUU1BLUp0a1FtZUQzUk5RZ1ZzOTFLb2p2TjVEWncteHRZT1hrUTlTdw?oc=5",
+        "published": "2026-12-18T14:47:32+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Azam Khan criticises BJP over election malpractice in UP - The News Mill",
+        "description": "Azam Khan criticises BJP over election malpractice in UP    The News Mill",
+        "source": "The News Mill",
+        "domain": "The News Mill",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1F0eG1Gamxtc25taDZkQW1HcjZRSnphUHRkZUpidzg1d2cyRHNNY2RYNGs3N0JmYVlVdFBTcWdBWGNHT1g4QkxyMnpKaTcxMWMwOWl2VjBkSjNSd2tnQXFqUlZCUEdrRUxCaWJPR3NCUTNlRmoxNksxZkJGWXg0aXEzRndNS29DMS1STVI2c2dKSVU?oc=5",
+        "published": "2026-12-18T14:42:47+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "BJP"
+        ],
+        "party": "BJP",
+        "label": "BJP"
+      },
+      {
+        "title": "Madhya Pradesh: Congress uses viral videos to attack BJP government - The New Indian Express",
+        "description": "Madhya Pradesh: Congress uses viral videos to attack BJP government    The New Indian Express",
+        "source": "The New Indian Express",
+        "domain": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdk0zMzdTNjhoUk42RW5VWk90akRQQ1JGOUlrZGI0NkRHOVR4dkJnZjl4cnZ3WEtmcTVvc181WmUycXRVY29TWXF2N1ZXY1k4aTZhbDM5VjJ2MU9uMnd3ZHZvZ3ZPMVFReWJQdXVjRi0wcy1lQlk4TGFCb2NEV0wyV2FQSHN3TWJkUEdBX1JzdU5Ob2lhYk1TNlREYS05MDAzYXJsbWx0SG9XcjNnNGF1bFExU2pPcXNxb2lYUkxJaXJpdTdmTkR4MW5KZ0laZ9IB2wFBVV95cUxOemp5MHFzZW9LcGhfeFVZWDRSYXg2cFJrYXVYZXhGYjBHSDBiN0M4bEdoTVV0aGp6aFJmVk5fUEplWmNiMlhocnQtRTAyQ0hQQTlXLTI1aVU1NXkwUzJfU2ZjUEhEZG9GbzFyVDEySGpsTGZSQVA0dEppdkNYZ1JWLTNHS1JQTC03dk1vZnRZbkJaZGxnbFE0d3J3RVpZa1oyanBDREVTRmw1N3dHSlpWYklIaGl4TjBBTmhLTTdaaGxLd25mdUt1TEpvRkNWbDVuSW9lekFXYjFOR3c?oc=5",
+        "published": "2026-12-18T14:30:06+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "BJP",
+          "INC"
+        ],
+        "party": "BJP",
+        "label": "BJP · INC"
+      },
+      {
+        "title": "Parliament Winter Session: Congress slams \"shortest session in history\" over 7-day schedule - The Hindu",
+        "description": "Parliament Winter Session: Congress slams \"shortest session in history\" over 7-day schedule    The Hindu",
+        "source": "The Hindu",
+        "domain": "The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMzBwWlZ5UVJFb0RLdDBNbUYxUGhkMXVJSC1kSDlpZWhkejlla3Z5bDZUSWtaMkpVb0tsYXlYbU52amhfQ3Q1SmlHS3liSndjNF9yajY2dUxoekRGaDBpQUtkRDJsQi1uYS1GY1VBUkZ5TGkxVDdhdkxnX3RRUGhXZV9uUk5DYS1BVmJ5U2dQOExJNDBLX2hnV2czdTNDMXkxTWFFRXZrYlBNNktXUnZCV3p4bkVpTzBicThCa0dvSE5DM3BHVFdWUm5KXy0xRzY1d0wybWVtb9IB3gFBVV95cUxOZUdRb2w2MlA5Tm53bWJlUVdtUHBpNkptc1Q5UHBPNnNYVUFQdmVva0tRZnh3VFpJb2ZaVU1leGJRQk9fTktJemxMRWFzSmhyN0pnSjdJbWVXQjYyNHcwd3ZQVUVqaGE2Ym16RC1LX0hiaWhwMmVwWXVCRDlQYTJMWHdtTTRhUzhLWi1obXBaV19ocm94QUkyYUVPMGlPRkhfc3BDYWMyTy1kT1owMG4wNksyN1RvUGpzUk9HX2lsWEdwZkI5VWhMZ01iT0xSSk5zV3psTkl1amQwRm1WOHc?oc=5",
+        "published": "2026-12-18T14:19:56+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Video | Can Congress Join Hands With AAP After The Election? Sachin Pilot Responds - NDTV",
+        "description": "Video | Can Congress Join Hands With AAP After The Election? Sachin Pilot Responds    NDTV",
+        "source": "NDTV",
+        "domain": "NDTV",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2w1dUhxNEU4MFBtTWtIYU4zQUtmSkVMelJhd0ZPVmNNcHJJbkxReEp0NURBd0FmX192MDdYOGVkbkhqTDh4VDBJdXQ0a0lTbUFlX1Zsa0xlZkI5R0s2QmhuSWdYRmg1TVhfSWd6WFRLZS1ual9JeEpYbG8yQldzdjhPWWhPM0FTRTUxWlI0dVZwaFRrNVo3a3ROaHNVYWUxbDUwamVuVG5zdmhn?oc=5",
+        "published": "2026-12-18T14:04:49+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC",
+          "AAP"
+        ],
+        "party": "INC",
+        "label": "INC · AAP"
+      },
+      {
+        "title": "Modi shoes row: BJP hits back at Rahul, claims he has 'nothing to offer' on trade deals - The New Indian Express",
+        "description": "Modi shoes row: BJP hits back at Rahul, claims he has 'nothing to offer' on trade deals    The New Indian Express",
+        "source": "The New Indian Express",
+        "domain": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2pmT0p5YnJVMVdhbU51UUhqQkpsdVdrYnV2SC1KeGNwNVhaRlFpZVJqckRPMkZGQzVHS3ZJTXd3YzltQi1JZmNYWEJBbk81YXB5U01DMlhsMzlma21zOV8xR0NzRG95VDV0QjRlaUx0bjk4RUJmVVpGazNzTDJ2YkM5MkJzMnFxQm9lakl5cUpWaU05bVB1TFFXelF3Q24yUS14Q1A0SmxraHY4eU9SSC1qNUMxcUkzV3d6RnJjNnUzM1dXQ05QUDZ6OHlISmvSAdwBQVVfeXFMUGJfVHdCVVdYU0VQUDZGTFk1SnVsX18zMXA1cUJmLWVlZjIyN3gzRjlFdkNWR2kzZDZYT0ZoVF9ZcnAwQ1hxMTNKTHVUT2pPY1BTYmtQV3RrOU9sR25Gd3E0bi1Ldnk2ZU04YmVXSGtrTG9SOFhSTFppRWpzWjR5SW1PTGVGdFJyQ3UzQnRTc3V2ekFlazlsbml0VjhralpQZUVIeDZpUWtaNnl5Zmh1YlBDN1dTc2dsWkVTT0xwZVFHYm9nRTNVS2lDa1VSUzhrUm9pekNGUy1LZkdUVA?oc=5",
+        "published": "2026-12-18T14:02:46+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "BJP"
+        ],
+        "party": "BJP",
+        "label": "BJP"
+      },
+      {
+        "title": "Ahead of UP Polls, BJP plans meets to allow cadre vent resentment against sitting MLAs - The New Indian Express",
+        "description": "Ahead of UP Polls, BJP plans meets to allow cadre vent resentment against sitting MLAs    The New Indian Express",
+        "source": "The New Indian Express",
+        "domain": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMWdva2w2Z3hmNVpQWUZOS1IwblZfYmkwUDVtdy1WMEVyQjBpeEtsZDVDSnBWR2xnbkJDUDlTbkJSWjdFWTZaY3hOOVBJWjI0SFBoVTA4RGw0NlpYVVhGZzFKLTgxUUtUcUpoQUxkWTlRWmtpOFBlRjA0Yi1jZl96S3M3cGVSdkFrTk1DeHl0eEF2SVJfNFZsN05jNEFBUTB6N1RwZkVGWUs5ai1KWTRaVWhZQ0djbUpsU2NZazFmRWJmd2NBZFVzWkhDT0JoY01UVkhaa0hSd3ZxUFd0UXdBY0p3NG9YQQ?oc=5",
+        "published": "2026-12-18T13:59:01+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "BJP"
+        ],
+        "party": "BJP",
+        "label": "BJP"
+      },
+      {
+        "title": "Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session | India News - Hindustan Times",
+        "description": "Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session | India News    Hindustan Times",
+        "source": "Hindustan Times",
+        "domain": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUnhkX2lfLTY3YWdyUy1QZjZtT2FjSUt2M0ZSN2ZVZEFzNXFzMGNDSk1BZjM2UkRZSWo4c2E2Z2Mwb2RRcmFpU2xHbDBNTFZlVUx2WTN2NGZtRkJNZUU3enk5RVdOTVpNdE1NSVNubHVndExoS2VKUlR3dFJQWGV5eDcxT1NzOXVpM1RRUTg4NEFSSVdocTJRaHh3V2lRbjdJU2d2ZlE1R3gzMFg3NWZfZDJ3eE9wb3dKZmw1Z3B4dUpXUjlkTkQ0bUtqZVJCSjlNeU1BcTYtTWxIUDlNWFRoZWVkeVdrcTZxaXhmd1ZB0gHzAUFVX3lxTE52d2xlQ043UFJxSFVNQTVBTHc5WFZXNnBFOTdwdnBjZXd3dVpfRzl0U3RkcnV6MW5ITDlWMWF3YkVMdVBDSmhycFBnSXM2emh2U2h5QVZIT05Ick81Q0tXb2xQQll4M3VuM19rcXVfaGJLNzhNQ0xFQjFwMjRkTmFUWlpiYzRrYkdnVFpKQXZPeGpvdUFsWld5TVF5X1VPdnZnN3V4VkhIUm1kR2l1aHdNN2lVMXA3S3pCVmZYbGp2VnNTYzNwS3puYWtZbExZNW05STRRY2JtY0pPbk5kb1JINGp0TXk0dWJPbm9rVTRrdG53OA?oc=5",
+        "published": "2026-12-18T13:41:25+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "'India hijacked': Rahul says Modi, Shah 'holding pistol' to nation's head over social media control - The New Indian Express",
+        "description": "'India hijacked': Rahul says Modi, Shah 'holding pistol' to nation's head over social media control    The New Indian Express",
+        "source": "The New Indian Express",
+        "domain": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTB1cjdUS2llSWxsc2U3U0xuTUFmcjFGYUlGeHhiV2RvWU1tLWlhRnh0WU42LUs0emF6d3pPc2R2cHRRNUVIbjFaYjN6RnFuZ2o3eURIZUFYZ1JuSlJvVVo4MTVkNmpsR09UYWxSU3RtcE40SE5BaXoxaE1YellYZ0RYTDNUbHI1UjdwMmFZcFptYXhZdkNhNlN6YlJkRkRoU2dKZURDdzI2aURwZE5VS2laTm9xX29mNDV2aUJxMnN4UUluZEI1Qjh1TDM2Y0lyVHQ5S0FiX0VYYknSAegBQVVfeXFMTXc5VjNFNm5ZLXZuR0UyaVBCbS1WaGMtdllDVkdxWUJtalQxNi1GOFZnUTdBWW40ZUthS1Fic2dIRFJTcndlTW00dWxfSlJFS0plZmNPS3l0d2NVQU4wWG1tQVdERlZRRk1jcDZ6MC1SSmh6UjZXM25XT2x5ZG81VEt4bS1fNVVHZzA5V1hOTFhZMk9KZWN0Mm15UGxsMFB6ZVc0Y1EwNnNnYm9GeFdzVXkwS2t2bktKckJqMWZOM2k0QlRydm56M0FMZGJQSTQ5UUhzNjBsbllkN0RCSFcxUWRfSWpPWXFVUQ?oc=5",
+        "published": "2026-12-18T13:17:23+00:00",
         "indexed_by": "Google News RSS",
         "parties_mentioned": [],
         "party": "",
         "label": ""
       },
       {
-        "title": "Stop blame game, focus on public issues: Telangana BJP to Congress - The New Indian Express",
-        "description": "Stop blame game, focus on public issues: Telangana BJP to Congress    The New Indian Express",
+        "title": "Return of the elephant: BSP’s resurgence in Rajasthan rings alarm bells for Congress - The New Indian Express",
+        "description": "Return of the elephant: BSP’s resurgence in Rajasthan rings alarm bells for Congress    The New Indian Express",
         "source": "The New Indian Express",
         "domain": "The New Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONXVmY3BTQ2tkb3V5WDE0OXVzbnFIeTZkY0J5VkQ3VmNkUXhUalZBV3RHZ0d2UU9VVldlMlpRRV9iaDZNdXJQQ2VmdXd5RUIwYThNMDM0dURyal9aY3dSZU9qenRIOFM4VEdUYUkxWXlaYnQyYVFzenlqWHNJU1VxeVA3NDVmd1dfX1MyLWQycWF3S0NoYkVYU0xVVkVxcTNYZUlRc2Jxai1JZmtsZHNfUFVZTnNBRUoxY0NDdUZVXzdiUGtn0gHSAUFVX3lxTE5fR2REOE56SFFJODdJeVZISmlXYkNBMWd5YWEzdldyalJwTkFfOHgzbU5vTjlueVc0Q1MzQXRSMmV3bmx3OVFrNFNoQ0h3OU5ZVjhrazhYUWhPczM2S1g2MEJKTzRnZ29IQXVoa1ZQVlUzWGFCY09rNTVHZlNUNURrU0VPNDhfcjNRX0hhLW8zUlBDVE5UQ1VDNm5xanpNcjdmX3VVSlkxVE9xSzRZdndrYV9ZdktVeEVjenMwNXVmTXVxRTBOWktmOGdXMkVlbUJKQQ?oc=5",
-        "published": "2026-12-18T03:32:06+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYmNiYldRUXYxWEh1MUMyVTNJTERMS1lUdUZSeVQ4RVl3UENtb0FiWXRXYWZLbFNrV2ZiODhoRzRvc3RjNDloekdFRDFndFJKRy1kVEcweklFdlBkaXNPMTlaYklod1Jkbm1kbGZMcTVvV1hORF9mUzRsYWVxb21YZ3NoaWx3MlFuYWg4c1VuNEFZY1MweFN6OTF1M2RzamZVSWJqNGNiLUZDQ0pKZWlRNFZEYXl1M29DWGRKWGZSdG5uZ0t4WGZmek1nTy04NDdya3ZESnMyTVcxN1ZN0gHqAUFVX3lxTE1kNEkxQjY4Y3lVVUR4VWg1cVpvUnM0WFpDdjV0LVk1QXBZb3BlY2oyOHlHb1NQRXp3SndwU2Q0YXZZc2djbnhWZTF6Z19kRmZabjV3SV9iM2VPRllaWF9wckZTMEc3bUFibkJXMjBybkUyZWc2YW1GQVJhYTFydFRaUGZrWUJWeEVSeUtuN1NnbWllc2xyb0pFNzVLY1dwMVlsODBJa21vSGhUak5jRDliaFl6TG9adDNYdEMwUzVZOUV2WFpoY0czeFg2VUlUUVdoUHo0blJndTRrS3B3SERrZmpCekFPdnFBUQ?oc=5",
+        "published": "2026-12-18T12:58:07+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "\"Chief Minister bears full responsibility\": Congress leader Sachin Pilot demands Punjab CM Bhagwant Mann's resignation over Kamal Kishore Sharma murder - ANI News",
+        "description": "\"Chief Minister bears full responsibility\": Congress leader Sachin Pilot demands Punjab CM Bhagwant Mann's resignation over Kamal Kishore Sharma murder    ANI News",
+        "source": "ANI News",
+        "domain": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOcXRMQ29CLUdNM3A2b1UxWm1RYW1MODJNVUhZUzlOdDFFdExwNWprTndkOUk1QzZROEFlSHlhYmVnZk9fSDNKVEZDSTZHaG52dU04dzQ3Zm45ZjVBMjJyelRBc0ZuZldHclZvY2tEbTdyVlloTWdvdGFxY1lOcFE5RWs5Y0FwOWV2anhsWVM3OXZRZXpTZml5UzhvWVZlSHdrcGhoblZRY1Y4aDM1ckRrSXFnTE9xZHdGRlJrc3lkWEppM2pJWnBRdDNPc1BpNU91TnRBYUpNejJVdFNnV0tOS0E1M1M4TmR5ZGVoM2VoMlgzWDJ4eW0wS25WbTQyVW1RT3YwNno2dUcyS2NPYnNJYXduYXdkOE9lWUVZb1kyeEpyeUhiTFhfMzRZU0ptUnhFb1E?oc=5",
+        "published": "2026-12-18T12:58:00+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Karnataka: BJP OBC leaders target Congress over delay in survey report release - The New Indian Express",
+        "description": "Karnataka: BJP OBC leaders target Congress over delay in survey report release    The New Indian Express",
+        "source": "The New Indian Express",
+        "domain": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUFBKQndmdjhsVnFqUlk0TEgyaGJmZlUtdmVlNHBvZWRPWHRFWWRNMG44R1k0emZKS1BGSUswSkZDcnIwMV9Nbm55d2xBbEpGUU9ESlIzZzVaUnlKWVRrLVQ4X2EtV0pJRHVzalpaZlo0VU1UY1hkV1M4OVdLQWtQaEhFMHJ1MnEzMWI0ck9GMmVrRjFLVW5NRnd2aWtVR0NQVVhFX242T09ISzZ2UzFqdGtweExtR3lyaEU2NUpjWEpLYm56bTdaT1I2el9vZzFjMHRLdlhn0gHjAUFVX3lxTFB5ZmgyT1FWUmZlY25CUWhIVUxkVEVMQXZNZkdKRWltSWhlSXExSXZTNl9RVmd1SUFMRi1ScDY0NVcyWEpYSVZWQmxjMUNGdjZSZUNQSjV1MXY5ZXNDOTRxMWRnNnhJYWR1SUt6TFpDX1VxVlpudFlOV1RURGd4eFM2Z0VQU2RpWVlhWERncjBpRWRWZkRuTzJCa3ZIcDFJOXFuMVNZRnRRMjR1cVJLQm9YbW9yb0dldXN1bjNqUUl0SkxJeTVDdU1oZjBsU3hOMDdjWUNKaW5SaWc1WVpCYUVPUmVN?oc=5",
+        "published": "2026-12-18T12:55:12+00:00",
         "indexed_by": "Google News RSS",
         "parties_mentioned": [
           "BJP",
