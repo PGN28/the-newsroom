@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:06:41.131325+00:00",
+  "updated_at": "2026-12-20T23:36:05.048986+00:00",
   "source": "GDELT DOC API with Google News RSS fallback",
   "window_hours": 72,
   "max_per_section": 12,
@@ -116,12 +116,48 @@
     ],
     "Kerala": [
       {
-        "title": "ISL: Odisha FC hold Kerala Blasters to goalless draw - MillenniumPost",
-        "description": "ISL: Odisha FC hold Kerala Blasters to goalless draw    MillenniumPost",
-        "source": "MillenniumPost",
-        "domain": "MillenniumPost",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONm9CamYxOEJ6NnVhcEpVY3FTaUtjYjVMdHBOOHNKeXY4bnFPMEkwbEo2VkZscmpCSFZpbkxpZUE4b3ozbVlycDhBZGxHRzlncWRMZEV5dTY4cHNNblR0d0VpZUo0MU1uRkVWa1NDUnZXNTc2TXJydEE2SVFNTzMtRU5SUE9iMWJRekdWV2dnVUc4MUE2NFdRak1xY9IBoAFBVV95cUxQcWRRdEhrWVQ3c2laMm92bDMyNDFxM0l5blJPVmswQmFfdG43ekFXUFBDZWlBUGNVeUtaUm9ZbkRaTDFoRVhLT0RRaHpRb29yVVJWTTBZSEZOelpVenFDcjBWRU44dURXLTlhRTd2WF94amo3U3FvcUFwMDliMWxiNktIYWViQmlrRnJGcnQzY2xEcEpnaXNPVk8xbHBqUVRt?oc=5",
-        "published": "2026-12-20T19:21:34+00:00",
+        "title": "Irrigation dept plans new boat jetties to boost water tourism in Thiruvananthapuram - The Times of India",
+        "description": "Irrigation dept plans new boat jetties to boost water tourism in Thiruvananthapuram    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTFd0T2ttNVVGQXl1dGR5WHRmM0VwZUZ1cWl6UWlHanVXekVDYUZrcDY4U1JfNXRJYjZSSGF1Vm5DT0lLZENBMlo4YktoYU1qZ1JickdPWFJNdmIxVHZKYU9rejdNem4xSndKOVIzendJdncxQ0NoNUxBOU9sa2w5dDlVR3lwVzNORlFDczV2VkkwRXNHeG9nSjRYREctVVRWUThFMU1NVzItOV9ILUdYMWd2Z0lJRUFrVWZUVy1XOFRENlpFRVM4YmhjNlljSTFCZGFMTDBVR3c0WFF5RTdJVk5SVzFkTHk0Zm1Ya0oyb2JNaUFSa0VVeUpSdjd1Z9IBgwJBVV95cUxNajV0TGdfR3RzRDlGc3VPeFE4dTh3ZXV5QkZyLXFkZVhhZlF6NVpobUNIODN6RnhGZThXNzJqT2NfV2lFVElmb084cDN3eUVaY3k5Z1lUUTF2Y3Fpd21GWGM0ajJmMVc3cVNYV2NWM3hKcnlSTHBWczlldjVfY3hmMzN5SUtzQnRRODBoaVZYeE9CdkhIVXBuZzhnME1zNUJ3YXFrZGFKN0ZtQ3hUSkVFVXRjeWd4XzZOOGJaU3J3Z1lqaENXZDJGNHJvTFJjaGl4YnRCM3FWbnlnRHZfR1c0Z1NFVmJUbmh6UUxWbExNYm15UW0teXQ2R2pkRld3akI5NDdj?oc=5",
+        "published": "2026-12-20T20:42:00+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Odisha vs Kerala Blasters: Indian Super League stats & head-to-head - BBC",
+        "description": "Odisha vs Kerala Blasters: Indian Super League stats & head-to-head    BBC",
+        "source": "BBC",
+        "domain": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SS2E0YXZQa2xQVmNqcmgzWW0zUl9XS1VRNFdNWVk2OUV3ZGNBcFpyNkoyZER4bXk4ZzJHWVRDY0VoY3FGbFlOa203dmRLeVlFX2Q1V3RvenhwTFA4eG04OVVYSHJYZw?oc=5",
+        "published": "2026-12-20T20:34:04+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Christmas, New Year airfares to Thiruvananthapuram remain steep; can deter tourists - The Times of India",
+        "description": "Christmas, New Year airfares to Thiruvananthapuram remain steep; can deter tourists    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzdaS3A1cHp4aVFGc29uZFpDcXVWQklTQUljM0xUOFN5MXJvNzJYNXJqYzFwUmQ5R2NlRVFBZzljLWpiWEtGYmJSSmVKWWJEbTNuVDlQNU8yZzVqUmJNdmxNbUM3akNhX2Y0eEstR0ZwbmQ4OEhaZjZycXNzcnhhcW1RaElocVhSczlYU1NqYS1yWWUta2tVZzhlYU42ZVVZZVJldlhnSmtDandIZ0hraXpuMzFJYmtjMmVVMkgzalAxUXphX2xuN0tuX0M5VWZmZG1pbHFkaWV6T2RKcF8zdmctOGJwQ2prRnJIMHBxOVg4Vk8tWDBkMTN6c9IBgAJBVV95cUxPdmtEQ19qamMxc2VkbmNYNDM4TnRGM19PRU5VS2s0aUF0c2tjZmpQQ1d1ZXZtYnVMNjVxdVZpLXFKTTVJNV9yN05SWjkxY3Q0eC04ekVtVzc4LW5OZEdISmEtWjdzdUhrZUpzVUs1a0RhMzdsNVE3YjVnT1VSTHpfSWtNNnRGVm5Lai1lS3ZmNzB4RXZOOTFWa3ZvSWJxNVlEVzE1dkdhZk9fVkk5R0tpZkZUNEM3ZzZobTJfVC1BVHhHeXQzN1l0UEZYcUdIZWxWSklyOGtvY09MQ2JpQjhmSERqZllYbG5YRnBmUWJIVUU0YTk3OGJjbTFBYUNuOVly?oc=5",
+        "published": "2026-12-20T20:26:00+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "‘Most people obey the law because of penal provisions, not respect for women’: Kerala Culture Minister calls for safer film sets - Deccan Herald",
+        "description": "‘Most people obey the law because of penal provisions, not respect for women’: Kerala Culture Minister calls for safer film sets    Deccan Herald",
+        "source": "Deccan Herald",
+        "domain": "Deccan Herald",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdkRNMmZiNjh3dFB5Rm1qaURBQXVBVUV2MXRyMV92c1RPQlkxM0k4NVB6MGlaWEF0MzU5QUZKaWp4ajVlWUMwdVRzclZZajRISTNnVW5FUHAtaFh0Y1d4SU5pVHZZMWMxdkNzOGNpQzcxcm14RHZ5SkJNUGQ2clNuNEFzV0hSVFVRa2pKMEZnUGpGNmtCVWVtNVRYS3R2R2VRNFQxMldQb01KLUJTZzdRUlhBWXpsQ0oydWlnb0YxckRHN3U2MG9kb1N2SUpVRkNtNTBzY1UtVkwyZlB4N3ByS3VndGs4ZUpGU3ljOGh4bzdvb2s1bmlwWjg5NUEyUQ?oc=5",
+        "published": "2026-12-20T20:22:01+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "276 cases registered in overnight police drive in Thiruvananthapuram Rural areas - The Times of India",
+        "description": "276 cases registered in overnight police drive in Thiruvananthapuram Rural areas    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbU5MallaaERuREJfa2JrRnoxVXdRNUVzTEoxNUxUcGpoTzdvbG1leU9WZU5uT2I4ZFR3OVFTSFRVVTM2eVZZZ29wMmZSZ3Bybml3el90Y1hlaE5CTE1UVXlWZVZWclVrSm5nZ1FRSW1LcEZYRFlLZTRKX0lzZmtxS1BHSFlDeUJsTF9VaFY0RXdNd1BoU3FycU1lbXlBR0pEdV9TcmhMVGRQSm5nQUItajY3LTN5Xzk4b0ZtNGhvTHZYZGhLQ2dpQ1AxUGQ2dTFhdUttdDRiMXMtb3NWYzQtMlA3MWNtbXpwWDg0Ul96Y2xHSnhUc1YwdnRR0gH_AUFVX3lxTE01eGdfMS1vSnZDS3pIa2pCQ0QwS3FkRXg1SmJBVmNJa0pRQ0lkR0VFS19iVHdqRGRBMzNGaHNqS25TN2lYTnFEWmtvZktXRWlHc3ZNcXAwWVd5amZibF9PcnV2Vl9oY3F5YkdNOTBvNXk0emdFRVZyWWh4UTExQ1dRYS16bnNaSmFXVW1idDlfXzA2MVlWU1BJckxQS3FsQ0x5eThaYV9ZbWptTmhEZzB3NFp2dlFnQk5YZVIzb0VLb1FUQkN0RjJhUnFuMmtJc3cybXAwcHFpZ3ZQcVVSbXNmVEIwejd2czRHbm9aS0oxOHlueUZIdjVXa0dNUUY4Yw?oc=5",
+        "published": "2026-12-20T20:08:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
@@ -143,12 +179,12 @@
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "Sabarimala pilgrimage: TDB chief urges devotees to ensure booking before arrival - The Times of India",
-        "description": "Sabarimala pilgrimage: TDB chief urges devotees to ensure booking before arrival    The Times of India",
+        "title": "Delay in road restoration after pipeline works irks Thirumala residents - The Times of India",
+        "description": "Delay in road restoration after pipeline works irks Thirumala residents    The Times of India",
         "source": "The Times of India",
         "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQlBZN0VkVGFtTktBeGdYaXJGUDVEV1lZVm9XLU1UUXBjUFlxUG14R2pzcDZfbHhjcmU1MjBfbl9Xc2pyemFRMHBtdF8zYmgzcktTd05Bd3V5SVNremFlTlFrSHJBSFZ4ZHJmcTM2MnlYQ25QZ3J3OEUxb01lT0oyaWtDUUlGSTlqRWJOS2lNaEttR1Vsb1JfMnlfNWZPWXdqQWdsdEpQRWQ4clNFdS1LbEZkYm5kWWVKbUV5OG1SLUVJQnA5c1VpcWh0NWtqR0NZSndOallyRGpRdlktdHdTZ1BtQnJkRGPSAewBQVVfeXFMTjZnQk5qbU5BNzRGNjliZ3RrTGhENF9uVVpiUDZuM0dqYTNoVnhqVEVDZlRwakIzVEoxYmlXblNjWDF6V2tmb2QxYjFkT24xZTF0dVI1VzNUbU9vVUd1bS1IS0dTVUpUSkxwcDBhMlRZcU5rV1hrMFZZRXVHVnI1OGc5WlU4MWIxdFlZTVkwbjFMOFBiNk1EV1hKTjAtYXNpXzRyRGc2UGxiekt6Wkd5Ni1yaHJWeUpvb2dMOElHd2txSHdFV1FEZDR5RjdoVmdLVUUybktoc3BWUWI1QXM2cFNPTlFhYUJwR3JqUHc?oc=5",
-        "published": "2026-12-20T18:48:00+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSmttVFd5Zlp5ajhJYldldUcydXpmR3VxY2d5WUo3Vm9BdHpIcTMteE5tcVJmMjVyTklCQU1RZFE5X1hsRmE4OW9LMWVSSmtHZDZmWVNpS2JwZWF6V0w5MUlwOE05WjdWWlZPajVHQnFFYXhITEFaZllCM3NGRjNaYWdJSGctdGFsQUl4V05HT3cxYkJ3a0J3cnVaOVJ2UGUxNUdOcU16QnNnakwxQU1Iazl4alBNanJoeHZtaHdyMkdwOVFybE41ZG93anMwd1ZyR2hKREl1QVZYNmpVbDVOal9lbmZOUkgtSnltVGdR0gHzAUFVX3lxTE9yMFc1eEp0QXFNYXJIRkN2YVFJMlgwcHBMSzZWV19qNlNnemphbnI0RzhfaTBQWG9mLS1ibWpDaVNSajhlWnYzU2IyVkREYVhNYVB5azZCdWJwRW90aHRnOW5xUElQS3gyT01RN0tIWFBJdklNMVQ2cUVOVnhOTXUxTjN2cmxWbXZnTE95SkdKTEZ0Y0NNQ05CQ0RGVF80QzUwWElwbWVwZ2lJU3l0RVJnSjBvVDNEZnhBZ0pfZnhjXzFaMGtWSGhqZktuVVQ1WXBFZHQ3cmM0X3c5WS1DNGQ2M1VCRy1WcXZIcWFfT3BLS3BJbw?oc=5",
+        "published": "2026-12-20T18:45:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
@@ -186,52 +222,16 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFh0c2g4dEFzZzl5R3Zva29yY1BVVjNreGxhTGdIekxTQUYtNFJRWXFIMHJfYnNuNEdVZ0F4dUxZQ1FnM3RrbzI1Y05SM01ON0hTeXZET3lsYl9LVDczWU5UV0tmUzdnVEhKWEh0TVBkT0Q2LTZGV0w4ZnYzaGs3Q0tDSWJ0cXlsSHRFOVV1bDgwZG1IRng5d1JXVQ?oc=5",
         "published": "2026-12-20T17:50:47+00:00",
         "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Odisha vs Kerala Blasters: Indian Super League stats & head-to-head - BBC",
-        "description": "Odisha vs Kerala Blasters: Indian Super League stats & head-to-head    BBC",
-        "source": "BBC",
-        "domain": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SS2E0YXZQa2xQVmNqcmgzWW0zUl9XS1VRNFdNWVk2OUV3ZGNBcFpyNkoyZER4bXk4ZzJHWVRDY0VoY3FGbFlOa203dmRLeVlFX2Q1V3RvenhwTFA4eG04OVVYSHJYZw?oc=5",
-        "published": "2026-12-20T17:30:44+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Couple from Keralam found dead at home in Dubai - The Times of India",
-        "description": "Couple from Keralam found dead at home in Dubai    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcTgxM0RVQVdxdXhLNXozemdaUjdteHpXbDNVRVE0d3E1TDM2aEs1bjNkWnhuWENGSVNxWTIwUHlJS3hGQkppQ01tcTBWQ0dwNzBDY2w2R2JlT002cloya0VsMktUWVpWVWk3M3h0dE15NEVzZEdjQ2pUcWU0LTFqWHBnX2NUVVFpT0V0NnhjLW5qbkhCNk96OTBTS2xDeUNQeFF6OVpReEpSSkdYb2t5MHFJTk4zSkN3eWFjUNIBwgFBVV95cUxPaF91T09KTXJHODZTWnpwZmRRbGtfVUJvWkx5NW9wbThfOU54M1V5Zjk5ZmRTSmFMcEcwaHJ1OU0zMk1kUXRaWjNRVGZ2bU1sY3VMTTc4QzhIVHhwblI5bWtVdUNiSDlpV1NTc0hyUDc2QmtOQWpudUpHUDZZSDU5OEQ5TENjZkhxd0VhSFJDeXo1VGUtQmdHNTNveXpEQ3RtRG1UQk5NN05YQi01ODdZSVQxQlJTUHlmVzREZnUxQTNkUQ?oc=5",
-        "published": "2026-12-20T16:46:00+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Odisha FC Halt Losing Streak With Draw Against Kerala Blasters - Rediff.com",
-        "description": "Odisha FC Halt Losing Streak With Draw Against Kerala Blasters    Rediff.com",
-        "source": "Rediff.com",
-        "domain": "Rediff.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3p3Vm03Q1VBTEc1T0NvUjF2SlQ3Slh1UHE5Yl9kZ3BnR25SSmRxZ2dndEhZcTIxNkNGZXlDb0dZRUJKbXVSeWE4bzhkWHdIRmkzVmRtc1g4ak9oTl80cV9IdlZTYXZpMk9IcEpqSVFIeV9ZOW5naGlJdVNLSVhtN1Qyd3pOZVVQVkNKTW1DTDA2Skw5Qjc2WjlQVmlvQkxyT25GaXh2MNIBqgFBVV95cUxPeE5CLUh4MVJkOGRwdWdrZGFqbHVzV2VvajhFQUVVTVZWd0hpdWl5b3lRZzlydExLT2g0LUNHbG1SRXZSODZ5dVNZbmQ4Nmw3Ml9VX1BpOGdtVWkzX3VWU1hHVWhuSFQ0cTU1TExQalNXN1pVVndIMWdNbm5zdUZ4VElhYUthdV9INHUya2MzVldhc2tNRUdQX3BsWVEwR0QxX0doQXd4Y3h4QQ?oc=5",
-        "published": "2026-12-20T16:41:57+00:00",
-        "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "ISL 2026-27: Kerala Blasters extends unbeaten run to seven games after goalless draw against Odisha FC - Sportstar",
-        "description": "ISL 2026-27: Kerala Blasters extends unbeaten run to seven games after goalless draw against Odisha FC    Sportstar",
-        "source": "Sportstar",
-        "domain": "Sportstar",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZzFjaTZUd3dhUU03bndzXzd5dG9YRlFnR3FZdjhLVm9HZXdSRkhISzRhd2VGT2MyQWp3VXRXYW05TDh5elN2Y3VjQTRzemJZeGNkVWFIbW5ldGF6WjRlazhGNmVlaEExdVE0WDNENWhQZDhsS25zcGZDRTNTZ05lZnhuMmF1UERISXFZV01KZTZ6WUFaVS01X1NnU1I1aVA3M2w5Z1FQaVVlbzlCMC0zT2pGaXMteFpxVEhPRkIxMHVtamNzUDd0eWN0OElwSmdjbFhoUm8zWUxqVXdtU0pvS18yT1NSSVl4ZDkzQklvWDJxOW9qNlHSAfwBQVVfeXFMT3BINGV4Zk9YT2ZyOVJaWDdobnJ3X3R5bVRQQWpLaHhKZVpaSDY4QVQxdEF5VFZfWXo4Y1NyUFB1dXpwamJldE9NeVdlaU0wZWd5MmJtSzBkR3ZIdDM1LW5TTC1YMzAxSDFXekxVQ1ZzYzRfbnFoa05uMFJwQXQyMjNMODRLOEV5SllOeGUtWXlQXzRrYU96eU5hT0pycVNQU0RieXBfTmtqRXVJYVN3Ty1YV3NnaEFvOWY5SUQtdVIzYzh1d0ZEcUh2UUFRMmZPX1BXWkR6Wk5xbEs3Z2stOVlibzJuMThlMFN4OENFWXRPcm5HejE5QTdIeUtL?oc=5",
-        "published": "2026-12-20T16:38:25+00:00",
-        "indexed_by": "Google News RSS"
       }
     ],
     "World Affairs": [
       {
-        "title": "Opinion: The MAGA movement is headed for historic election losses this year - The Herald Journal",
-        "description": "Opinion: The MAGA movement is headed for historic election losses this year    The Herald Journal",
-        "source": "The Herald Journal",
-        "domain": "The Herald Journal",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR0pVM2tjMXN6WExVejhTTXN2dlA0ZnVXTEJMLVJyY2ptdHFFSUNLbWFkVmVlM1BySURRdHMzVEwydFVOaUc5REVnT2ZZczFDa2dQaDhvUF9BYkg4ejJmYnY0YkJRc082R2FheE10b2NLLV9WOWNoeTVRUHFEYlU1SDBjampPcHdONEd4UmVkZkdPOEk1amF4NjN1dUxoODRzVlQyNnFJSjFyRkpVU0tOb1BFaFYzN3pQbGhmRlItcUlNblhZWDdVQUl1S1Q0MHQwR0w5VnpRaXk2ZlR6TWViQ3Atb2RoQl8tOFdLcTk0NDQ2a0ZVMGRxX2Jn?oc=5",
-        "published": "2026-12-19T00:00:00+00:00",
+        "title": "Statement by Bruno Rodríguez Parrilla, Minister of Foreign Affairs of Cuba, during the consideration of UNGA Item 37 entitled \"Necessity of Ending the Economic, Commercial and Financial Blockade imposed by the United States of America against Cuba - Ministerio de Relaciones Exteriores de Cuba",
+        "description": "Statement by Bruno Rodríguez Parrilla, Minister of Foreign Affairs of Cuba, during the consideration of UNGA Item 37 entitled \"Necessity of Ending the Economic, Commercial and Financial Blockade imposed by the United States of America against Cuba    Ministerio de Relaciones Exteriores de Cuba",
+        "source": "Ministerio de Relaciones Exteriores de Cuba",
+        "domain": "Ministerio de Relaciones Exteriores de Cuba",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkV3UkVtN2Q5Tm5GNjA0MHk0SDA0eVJmb1BiUE05Z3Y3VG1HX2pSeG9mU1RjamxvNnhoZ09rWGhNaWxxUVRmcGNLSmZLNVVaMzg0UXB5T2F2clpZdHl6b2d1Q2tnbFNnTHVXT09IV2hINkwzY2FLMURzRjBGMklMQzFmMEJ6eWs1UEFPNTB3cWFZbmliWHh0U194MWVqbEFtTlJYSUNKNHJGZUtFWWF4NmhzMzZ1WWRfS2pzaDJER1U?oc=5",
+        "published": "2026-12-18T08:00:00+00:00",
         "indexed_by": "Google News RSS"
       },
       {
@@ -262,12 +262,21 @@
         "indexed_by": "Google News RSS"
       },
       {
-        "title": "The post-war order is crumbling – and world peace is on the line - The National Scot",
-        "description": "The post-war order is crumbling – and world peace is on the line    The National Scot",
-        "source": "The National Scot",
-        "domain": "The National Scot",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRGtDa0ZBaTJBYVhWSlpkSmQwa1FTbjNTUXVibE1IVm96ZGFyU015cV9KYzhyMjJFYnM3UTJMSk1HNmwtUl9oM0d4cEZwZ1dTMVJjUVJkWFJpQUFuOUhoX0laX0tHTENRUHBSTzloOF9tSnhlU0NvZGhhWFFtRUVhRHNORG9IUnNxUWRlLTRwUS0?oc=5",
-        "published": "2026-12-20T09:43:18+00:00",
+        "title": "Gambari advises Nigerian leaders to draw lessons from civil war, urges national reconciliation - The Guardian Nigeria News",
+        "description": "Gambari advises Nigerian leaders to draw lessons from civil war, urges national reconciliation    The Guardian Nigeria News",
+        "source": "The Guardian Nigeria News",
+        "domain": "The Guardian Nigeria News",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV2N1cm1VS3dQaXJnMXBBNC1KdUVablZTdER5Ry04Wms4TUxOY3VGLU12SjFEZDFFck44SWR5TDV5R2V5OEphblFDMHVlaUhIQnlPMTdWb1VTZDhUNmN5dktTMm92YTVUanAxYjhpNVR3VHhVNEZEeW10RUVmdExSWEhqMzlEYTlsZThXZEl6Z1ZOSUcwb1RXdDlVbnRYWUlfYTg1aFBzQzlKbXQ5S3huanhHcmEtNWJuWmw3NDkyT3lhdFJ2Mk8taVB6UUozdw?oc=5",
+        "published": "2026-12-20T09:42:29+00:00",
+        "indexed_by": "Google News RSS"
+      },
+      {
+        "title": "Why the post-war order is now crumbling ... and world peace is on the line - The Herald",
+        "description": "Why the post-war order is now crumbling ... and world peace is on the line    The Herald",
+        "source": "The Herald",
+        "domain": "The Herald",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3Z2bVg5NGFkbWxZdWh6SG5tenhXRlNKRmVKT1BzaEJTRmtZMDE0ZXpsQ0RVcXY3R2UwOHVERWxrNGp0VFNYZ0ZXd1FIa3ZISVhZWktNb3AySHl5TVBnUnhjNjlmUDBzTFhZVEo5Y3dZd2V1MUg2Z1JkanpnTDZQVzdFaUE0TEprMGt3LWxoekFua2M?oc=5",
+        "published": "2026-12-20T06:15:21+00:00",
         "indexed_by": "Google News RSS"
       },
       {
@@ -323,18 +332,18 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXBUVUJRNHgxTG1JcDZHMmUwUGNXUkpicmttbmtjUGVVLURfWWpnX2NidWRLUGdLZWN6ZG9jeHhBbkJqdmZWdVRhWXhHMHJSZVlwZzdhbU12N0p4bXVPWkpKRzRiVUFwYms5cEx6N2ZQc2w2azktRGwycFhOOGRINVVtYk4wLW5FVlVmZEZISy1lb2VLbFlZTC1ySXVqcDV5Z2c?oc=5",
         "published": "2026-12-19T02:51:15+00:00",
         "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Cuba Warns of ‘Hell on Earth’ as Trump Sends Hundreds of US Troops - Newsweek",
-        "description": "Cuba Warns of ‘Hell on Earth’ as Trump Sends Hundreds of US Troops    Newsweek",
-        "source": "Newsweek",
-        "domain": "Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeW11Ylhqc0JwT3lMZWI0dXFCSkxkQjNLdm9vY1RNY1RPMGhLYXJac0RFY2FfWkxuUjVaNDNQWkJWN0NoX2xjNzdtNVJtdXdOQUlGUzRqVm1EX0x6LUFqdHdpZ1pBMThrRXQzdFZ6UkhPcThfQkZYVW5NUWhwR0NUVDhaNkc4a0YzVF9Bc0J4VEdFcjVON084d1VacEp3dw?oc=5",
-        "published": "2026-12-18T20:11:00+00:00",
-        "indexed_by": "Google News RSS"
       }
     ],
     "Law": [
+      {
+        "title": "The Science and Humanities Law Upheld by the Supreme Court: Another Victory for the People of Mexico - Mexico Solidarity Media",
+        "description": "The Science and Humanities Law Upheld by the Supreme Court: Another Victory for the People of Mexico    Mexico Solidarity Media",
+        "source": "Mexico Solidarity Media",
+        "domain": "Mexico Solidarity Media",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mX0JKQ0Y5cHlnTXJ1X2t2ZGdlZmtaWGRfM1BnZGZGWXRKaFFZNm9MbDhXdl80S2JqTHFORUE2MXdHMnRXSnkwU2JKejlJQm5SaWNDd1NXVGhCb2hmV3VHR3kwUDBjWFRDbDVPRnRrWjg0UlBL?oc=5",
+        "published": "2026-12-20T21:28:01+00:00",
+        "indexed_by": "Google News RSS"
+      },
       {
         "title": "Supreme Court Issues Notice On Feminist Groups' Challenge To Transgender Amendment Act - The Law Advice",
         "description": "Supreme Court Issues Notice On Feminist Groups' Challenge To Transgender Amendment Act    The Law Advice",
@@ -433,109 +442,16 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51c1RXSTVTOHJrMmJsRndPVWlGblBuMXhVNmxPVWRXU05SN1lZZkoxcFlOM2c3ZDNhWHd3ZnNVZlNRcldkajE2MmtPUUUxZmlCc1Z6MTNCMllhNjAxN0xnX1M0WnhwZXdDYWlLT0Z0TkJ2Z00wdFVhQVdB?oc=5",
         "published": "2026-12-19T14:48:32+00:00",
         "indexed_by": "Google News RSS"
-      },
-      {
-        "title": "Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To... - Live Law",
-        "description": "Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To...    Live Law",
-        "source": "Live Law",
-        "domain": "Live Law",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTjhBSU1paXdNTk94TlZ5QVBSSHRpY1lIRzYtRUtUWWZENndqdkhQb0htcXVWLVZWVGJrTU1tWDRlV0s1RjNLaG8wY1k4cXYybnoybXoyYXZJRVRqcVZ3V2NXM2xvdExPVnNURWlwVEpyQjhtVjJlTGtlWWpBdWRpMUNsRDlrSFl5ckp3cjhOT1BjT2c5VXdFUG54NlptcjJtRGhOb094MWpQeWhvaWpRUXYycWpLaEJ1azRaMjI1UFFwanR4M1NxVUp1a1VxRGU2MmJJazBDY2tIUkpVMERVY0lGendmbV9PekM1eGFHZ2lkNWR6blJNTXp2bmE0R2tPM2czaXlYYzVCWlFIQ0xnQ3gzODfSAZQCQVVfeXFMUE44QUlNaWl3TU5PeE5WeUFQUkh0aWNZSEc2LUVLVFlmRDZ3anZIUG9IbXF1Vi1WVlRia01NbVg0ZVdLNUYzS2hvMGNZOHF2Mm56Mm16MmF2SUVUanFWd1djVzNsb3RMT1ZzVEVpcFRKckI4bVYyZUxrZVlqQXVkaTFDbEQ5a0hZeXJKd3I4Tk9QY09nOVV3RVBueDZabXIybURoTm9PeDFqUHlob2lqUVF2MnFqS2hCdWs0WjIyNVBRcGp0eDNTcVVKdWtVcURlNjJiSWswQ2NrSFJKVTBEVWNJRnp3Zm1fT3pDNXhhR2dpZDVkem5STU16dm5hNEdrTzNnM2l5WGM1QlpRSENMZ0N4Mzg3?oc=5",
-        "published": "2026-12-19T13:20:14+00:00",
-        "indexed_by": "Google News RSS"
       }
     ],
     "Politics": [
       {
-        "title": "DYFI’s 3rd Congress passes 10 resolutions on youth issues across the state - The Hans India",
-        "description": "DYFI’s 3rd Congress passes 10 resolutions on youth issues across the state    The Hans India",
-        "source": "The Hans India",
-        "domain": "The Hans India",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHlzeHdocmJQY0JoSG1KcmFpbE5yRWtRNGpoemg0MGZjajRDa1dna3pDSFFJNEpkOS02WFNBdkVYa3BxVU5LVFlnY3hQckhBZWJYRUgxYWU2TkhORXlpVG5nc09IVVhBb2EtWk9uS1F4S0FXb1NUamhaZFhyckhNSnBLMHBGXzYtMEIxSWxaTFRXWkVyMHIzX2NacUJCVEtxSXZXVVJZNjVGRmVVUzFReFU3T3hMN3pGLUprS01TOEl6TVhtdktjV2Nqc3HSAdIBQVVfeXFMT1hLVENkT2NlM242RlFBbzR5bG1JR3Y2TllVSmpSeU9GNWRvXzdCNVlEbVluUDA1dW4xajJ5dWhNVndodWpwN2RaQ2V6ck5zbkNZclAzQ2ZoeVB3bkFydFlPQ0lnVWRFekd3dEhQX3k4QS1LZTZzQnhjd0dLeEpzX2NWd3hQSkZ6Q2V3MVZFNDZSYTBiZVdXSXVvYnZ4alhhMHUteDZ6cUl3bjRSaVBNck1IX1lMbURXVF9XS1BVd1U5UGtuWlA0ZEdOT1lzVkkzOEpR?oc=5",
-        "published": "2026-12-20T19:58:39+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "CM Revanth accuses BJP of targeting Sonia thru FIR - The Hans India",
-        "description": "CM Revanth accuses BJP of targeting Sonia thru FIR    The Hans India",
-        "source": "The Hans India",
-        "domain": "The Hans India",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREp0UXBlY01GX1NLZ05SdlhmamtiTlJKdGpxWElMREs0VmQ1UFp3alp0RFQ4UUxmSFcwZTFzLXRaMWN6YVRXS2p5N1k0MGJEOXRvQi1zTG9TM1dFVk9GWXJhRmkxdmhQMjdSVm1MSTZWeDZhaFJSejVMSnc3WFJHWkticEhlU21BV3FYTnJ2R09NZWhiTWJWT01ndlZHTWtUcWc2alNlSnFhSEx5cHfSAbMBQVVfeXFMT3pkTzNXX3V3SlFpRHR6MkhkZEVpRUM3WGRYNmhmb0tTeVNaQldrRWd2dDEtWEZWOWVoY3lvRVlsRWxOREtTRG9FaS12enhyQ2hTRTRNZ1hjbHFFcmgyRTRaUVVURm5laVVkMl9xZm02SzFtalJLMGpsdlFWRjlHbnFlVjRSQjREeWVaU2hNN3lVVnNvWDA2c1l5TjNhRGh2UTZqaXVyRzUzZFlFMGtNXzI5cm8?oc=5",
-        "published": "2026-12-20T19:33:23+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "Rana Gurjeet’s son, who rebelled and won in 2022, returns to Congress - The Times of India",
-        "description": "Rana Gurjeet’s son, who rebelled and won in 2022, returns to Congress    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUVROWEJZRW5VcUVfSXFTNm5wa2wzZlJNbWFYS3MtUE1zRkhMZEkwa1dIcnFXWUtVTzg0SVlKdjBRRkhQMG5BSHp2V0RNZm5tNTBtUkE4R1dybmp4S0hVS2NWckdBVWVzMGJTMUJTamVZMlZRMlNOQzY3LWFSSVc5MFFRSVdwUUFnd3dSM21LWEttOU1iUFV3TTM4SXNIN0lCelpuUU5FVDRfcG84cFBSUnFmQ3pKU185YTNyR1ZGZnBETXNvVFpkU01DUlp0Smk2eVdEai1YdWtYXzlE0gHiAUFVX3lxTE8xTU5wU3lJUklUNFhrcmVXNEZtZ0NZSzZBWElVbmp6QVI5aWZhS1FwNTBOZjJMeENrdlJBRWkxR3Z2cC1WTU1PRTFBU1VIVWtmbmNJYUQwV3ZnblF5d0NqdGVFZ0pfM0tuZUNyZUtqc1FObXhNWERteUNEeXZNa2M1anBrTkVmRGJEN25iRHJKQWNhRFF0WmM0ZkJOa09Wdm00VzVINGIxbnc2cU5PaG15MEx5VlAxNFdUanpOSWJfSEpETFp4NXR3NnhMaTdzczN4V2I1d21tNmVzUmstSERWeXc?oc=5",
-        "published": "2026-12-20T19:31:00+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "Congress eyes Vagad belt revival, leaves door open for BAP alliance - The Times of India",
-        "description": "Congress eyes Vagad belt revival, leaves door open for BAP alliance    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb3ZaZXlqMUhldFlmbTlLNV9OQkc0bGRwdE0zWW1oTXlEN0U2Q1lTN0F6TkY3Z1MzMXJoaDhsRkhvSHNhOW03UERuQXV6QVdJVEpyMlZ6TkgzQmRwc1c3a0ZlWk1rQlZWYzUtOGk4N0FEWkkyZDVYWHlOMS1DaVBWWjdVNU5NMVdKRWJsTGhKNHpQWktxcGVZaEtiNVNQdDBESXhmUFN5eV92STZqRVdZX0h1enRGQkd1VUJWVnZHZE5pTnFEZ1A1c1BVbUh3RnJJb1hJWnJ0MNIB3AFBVV95cUxQRnJqal9NeDdHbTFrZHF5WE44b183NXZpTWN3MXBFbk9JY1ZWcUQzdXZJMjI5X2Y1YWVtZ1RhUkVQZmxqd0lDQ1RaN1hBZTZDS3pwdW9VYktsQzNlU1d2YkJneTh3VEZfNmp3NXFrSGJFb3pxQ2UwajhhbC00NGJsSXVtTC1mVVB0UHNXSG9BWDNzLV8xZkhBakdTX1FFWjZ3NGctZkltckVZVTJvSzZwNUpxaW53SXNMVEVLUV9XQWRMcFZsQUJYWC1xalNHMXhwRUFIN1hHRS1yVXl6?oc=5",
-        "published": "2026-12-20T19:27:00+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "INC"
-        ],
-        "party": "INC",
-        "label": "INC"
-      },
-      {
-        "title": "3-day ultimatum from BJP MLA to liquor joints - The Times of India",
-        "description": "3-day ultimatum from BJP MLA to liquor joints    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk5wRUpEUFFJaGdlZXFFTzVGSy1BN254RU9Vc25ZVE1vMzlqbmZ3eXE2TFZEODZ2UjF3bnBzSTY1YmZFdFhYVWg1U04xeEstbnp4TEEzOTR5czlsWW56ZmxjUUxPVjJlN0ZyUUdQN19sNDRic0t2bndueHRQM2lOUVdtcDdYd1JuR3Q0YUlNdmNiVlRjMkxRWk0zbVV4TzVOZzdaOG1Gb0FtNnB0M3c1S0daZHQwai1QckZ3StIBwgFBVV95cUxNamtDSWNlOHlOelpncEViWkcyTW1KU2ZjV0s5WVFzMkE5TW9XUnlQVmVKOE4wTWp1U2MtSllxQnNMUDJHdG9BMG0yOGs3NVN1ZnlzVlc2eDg1SGphYjJiZ3ljR0lYQldHcnMwS1dsbmdRUWVHMUtFdFZrUVhJajBoc3VzY3NONUYzZFNJZW5ubTZLREg3WUZsN0J0Z2RCR1FCYVJPeXdNUG1RSC1pN1BUeV9JcUVjV21SenZaMi03QlZ0dw?oc=5",
-        "published": "2026-12-20T19:26:00+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "PM Modi pitches BJP rule in states, says trade deals have opened Rs 1,500 lakh crore opportunities - Telegraph India",
-        "description": "PM Modi pitches BJP rule in states, says trade deals have opened Rs 1,500 lakh crore opportunities    Telegraph India",
+        "title": "Congress asks Delhi Police to show ‘forged’ Sonia Gandhi voter form behind FIR order - Telegraph India",
+        "description": "Congress asks Delhi Police to show ‘forged’ Sonia Gandhi voter form behind FIR order    Telegraph India",
         "source": "Telegraph India",
         "domain": "Telegraph India",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORHZtR2Z6S0NLTFZpSFhHWWMxUnpJV3dYLThDRmxjYTc3TndoOUltdkljbW1hQTlYd1pWS2xiMlJ0cWdOTVdlTm1pcW9mMVV0a01mSF85Y3lvMENFTlE4M1hjNzVqVkZVbFBHbWx0bUFzUXI0aHUxUU96cVRXZUlVNi16dGpMZE80dFZ3cElBbjBaajl4V1ZCbEtyS3d1Mk5wYk03NzVqOEJYdGJvTkNxTTQ1UzdqcGxnSFJOckVSVVBwSGd1S1ZNV0JEZEF0QUxRX3BmWjlHMkZfSFNjQlHSAeMBQVVfeXFMUE9jalQ2dzlsRGFMTDJCVVBIQXd2YVlGbEFmbWw4V3hZNjFMX1NLekNZMFlrVlZ1UmMxYW1MRlZ2bWtmUWtjNFYwTWlaRDdmSk9VN2NLYzVaaHVaSUM2bkZua0Ezekt2M05pQlJtYjBwcGpHU3JLY2J2bWlIVVM5VFV1WWEtUHlzbkRTcDE4VGdtRjVHTjNucExFUWszNlVJY1lYMkY2SDVoVVVVVGFNTnhXekRLWlVVU0JVRFZUVG9mdHhMQW1wNkJleDhyUnR3bzlDX0FUdlJ5N29ETGdtVTdhd28?oc=5",
-        "published": "2026-12-20T18:53:08+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "UP Polls: Akhilesh sets 403-name formula as Gautam says SP-Congress deal likely in days - The New Indian Express",
-        "description": "UP Polls: Akhilesh sets 403-name formula as Gautam says SP-Congress deal likely in days    The New Indian Express",
-        "source": "The New Indian Express",
-        "domain": "The New Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb3gzTnN1V0NwM3lWVkVnd2VSRjRLWE5uZmJUQzdfMmJIcGtubFhUSHFDTzZVYS1FU1NoaWduY3U3aVRuRjlydnhGRmhoT2JhU2hoY1MxOEVnN0l0VFh2ZWZLeV96dzNkY1JmWG9KSEtjRHpzMUZiVU8wbU1Pc0Y0cXlMSmRMTVA3WGxlX3A4T0lqbHZSdTBKV3M2RUJaaENZXzd4U3p6WERYYUZsVU1iLWJGdDR5Y29sci1FNDhVblF6Qm93V3dDYlNobHFiYjhmWW5iOEE1V1JRSXRJRlYwNWZxSEQySFnSAfQBQVVfeXFMTzByYUozaXROUDBqRnJsdlVzY0NzcFJ4b1U4UDhnOU1ET2ozbld3RkxGZEs5VEhwLTJPY1lUa0VJWHdkVkJWWkxNSlMydzJtMDdnZm1QcDV5MTAyNlFuZG95MHRaTFpEWWxwV1pnNDBnNWV1Ym1weU9FN2M4VldfZlRRa3ZYMVVDT3d5Rl9nYWFoX3VjUVhvcXpVRkJwc19wNjFNdFRQT1ZiWnZ3SXFzbXRVckRqZjVkMkdQTTNlX09CUWdzbnFWOV9DU0JsYU9USGZEZFhfcm50NWlhRjMycEZTX1B4MENaQ1c5YjVjbElWR1Y0dg?oc=5",
-        "published": "2026-12-20T18:44:35+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHNsRkh3ekNGb1QxbTNnczVIcWxFWjZ3Sk9GRFNyREh1d2NHeVNFRFU5TmNKZVNMeTkwWkpoakJreWx0eEJMOTF4ZUFjRDRwMzh0RUhjbHB3enVOVFlsbk5oaU5uU1NZYWIwakhjWE5GTE1McmRPdVlfMDlleXJDWXdWcEdyYnNQWUJuWDAtZHU5S1VxR2piRDlSYmJ2UVBQV1pKNFZXVzVfaXpWVW9MaFpjNGxFMUNCeXRqWXZHTjBfYlplT1JRSlZNYjFyOXZHdWdiTG5wTVVYRHprN25R0gHkAUFVX3lxTFBJbTN4bUFTRDgwczBpMzcxNzh4X2ZzanpZR1F6MVA5VExDd2RQZzBuWlpmNFB6OVpLckhxN29nM0lNWVBYUW5weWZqSlBOeUpwV2hjRzE1aEQ2S1hRTm1WcjJEMEFtc1ZOcVJZS1p0ZF9wYXpRTm8xYTlzdlppa1B2ejlEaV9aMC1qejNFWlp1TEtWelhPdDNrYk85UHN3Qm1PdFlsTXNOTlVWR3NkUk50NE5uZnV0STBjd2NReTJ1LWh3amtRc3hTYnVrMTZYcl94YU5zMzdRbVNlWjljRGpuZ0dOYg?oc=5",
+        "published": "2026-12-20T23:10:25+00:00",
         "indexed_by": "Google News RSS",
         "parties_mentioned": [
           "INC"
@@ -544,75 +460,156 @@
         "label": "INC"
       },
       {
-        "title": "Administration delaying LAHDCs' formation to help BJP grab 3 dists: Wangchuk - The Times of India",
-        "description": "Administration delaying LAHDCs' formation to help BJP grab 3 dists: Wangchuk    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFZkbzJiSUhTUW9DeldJekhvSW15ZkdFazVEdHJfMl9GS0w0T3gtUzBwckFZazlnQmdta0VscFlWZ1NER2FxUGhud0w4UXFRbk05T0RiZDN5b19lZEFORTFCeXVaMzBoME1KbUk1SGpBeWlkd3FtdV9ZSnFKamdZbUpfSjhhZjNUWkl4TnNrV3pESTlCVXFMVlp5elVycFFIWEpVSVpFV2VGTmNGQ3JnSHYtYnZQSFFNak1Ud2s0R0RSV0ZHOEFyZ3lCQ3YxRF9mUGVlZnZpVzBPd9IB3wFBVV95cUxOMjRaal9abExrTm1jd3hjdk5YSjlMWWJxVkpQQmZ5a0NCbUtWWndSam1Tdy1IZ0RMZWhzLTdSdHVFM1ljMzk1SmtBMTB6VWRiYk9pSXlOLUw1N1lXWDZFNWlha202ZTNDWG5hcjFscnk0Q3JLc1VCcnVwQTNxRUU1SkNUeXR2MXVrYkpRMDlPZlhKY2xGODh1Vldrb1NOMzEwbU9GNUl2eFVFVHJfVG16WmN3NGtZb3o2VnA5a3Vubkk2ZENDbXhDMUtrNk9SSVNsM2F3cXd6S0dtWE1RSUFv?oc=5",
-        "published": "2026-12-20T18:38:00+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "Municipal polls in focus at BJP state committee meet on Dec 26-27 - The Times of India",
-        "description": "Municipal polls in focus at BJP state committee meet on Dec 26-27    The Times of India",
-        "source": "The Times of India",
-        "domain": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPblp2RU51VHZmckIzMkRSdHloVk52bXcyMG5OcVRzNmJGVDgybFlQMEVUQW85cElBa1F5T3dGWW85a1hUcG14bUVRRDdOamU2N0JNLW9STnFscGh6ck9vWTBjdU9SR3ZTS3VlX1ZrNkl2bGVpczhvY3BmWFYwT3VmbHRuNlJjX0dPSm5lMEdrWDI5V0hCYTlSdm93bFZKWURDeGdERGZ1TDQ4VTdiODMyNEhlbDZZZ3Nwc29JWm9jQnk2MFRCWXdzWVV1Y3Z0TkpUQ2J4dHo3SdIB3AFBVV95cUxOaEVBaFg2NWsxaG1OUWhYQmd6ajR5cDVtcmdBYVhnZzFZMlBuUG5mVlhQS3VOeDE1dnQ5eFhELXhiSm9HbWhMZXVwVmZSMElySEl2YU9FazFPWjFGS1hiRVJzQS1DRGhYYl9nSUE4TWR5MTBvLTBKeWpBZmZwTm9QQzBtQzJLMVJJR3E4eUNKRzlaRGIzTWZiSU9lNTlqbEdLd0JEYkZ6cDEtTW1wcl96ZXI4cm9feFk3aVhKSDlvTUxQTzBPNjBPdC16SlNfTXE1MVFzZEs0RGUxdTZn?oc=5",
-        "published": "2026-12-20T18:38:00+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "Born in independent India: PM draws generational contrast with BJP boss Nitin Nabin - India Today",
-        "description": "Born in independent India: PM draws generational contrast with BJP boss Nitin Nabin    India Today",
-        "source": "India Today",
-        "domain": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNmlJQ2ZXWkNHRjJCajRfdlQ5U09iLVpib1ctQUFET1U0dm1nTjJDMG5xMFQwVHBjZjMzLWhiVjZDdGs2ei1jYVNCYjhyWHFEaElsY2tRdHd2SEtHaElZU0k4LVVDVEc3SHJuRVRKSFNWTGRYMkQ3OXB4TkZyQ3l4Wm1kZXYzSmVKbFpXNDVxSEdnUW1MOVZYNjd4eWdtNnhvUjIzSTRtUHpPMWx1bjlTVUNLTVpKa2syQ2hGel9XNkdxNXhDTVcyeU1OZDNzOHAxQXRHWjRjSGhVTEdxaHcw0gHkAUFVX3lxTFB0eG92RjJDc1VJMVpVN2JSWWNXWXpxVjZMYXgzamRROGpvNVJDX2ZNUDVENVlzYkd2Qlk0dWZZVi1kdlh0UEN3c3BwQ0FmS1JmSG1DbGhMLXVLMk1tTmQ3bU5yX2lZWW80NGtscFRhWU9OQXB6dkwyczlPVENNWGNpWDJnQVZiZ1Q5V0RpN0ItM3Jabk9KSkRLOUJnUm43SWlhUF84bFEyS2YzdWROZVJQd093cVJBMnFLQzNjdnVsdzJNeFlEcTlTYjN1YjlGTnNudUEzT3luVkYyZTlJc1VsTmswUw?oc=5",
-        "published": "2026-12-20T18:34:55+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "Political stability strengthened global confidence in India : PM Modi at BJP meet - The Indian Awaaz",
-        "description": "Political stability strengthened global confidence in India : PM Modi at BJP meet    The Indian Awaaz",
-        "source": "The Indian Awaaz",
-        "domain": "The Indian Awaaz",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzJhODlaZ1Z5RFJLZUZldjVaTllTbl9ad2UySVppTjhNaEpkRkJSWG10TE5BZkdFVjhwd3FaTGxHUUpzN290TEVVWGdWUmhJcVhlM0wyWUhnblJLOGlTZmU4cUcyaEdxM09kMTl4Z1ZzWkFIUl9vMklVbVBQOV80akdmcHZwZHJIYzFBVlhKUGk2Q01EazlwT0ptR0t4N2tUQ0V2ODQ4ZUpJTnc?oc=5",
-        "published": "2026-12-20T18:29:24+00:00",
-        "indexed_by": "Google News RSS",
-        "parties_mentioned": [
-          "BJP"
-        ],
-        "party": "BJP",
-        "label": "BJP"
-      },
-      {
-        "title": "Congress manifesto maintained ‘mysterious silence’ on drugs, law and order: Punjab BJP - The Hans India",
-        "description": "Congress manifesto maintained ‘mysterious silence’ on drugs, law and order: Punjab BJP    The Hans India",
+        "title": "Modi targets K’taka Congress govt in JDS women’s meet - The Hans India",
+        "description": "Modi targets K’taka Congress govt in JDS women’s meet    The Hans India",
         "source": "The Hans India",
         "domain": "The Hans India",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0phQUhaMWdLenUtZXdVVEdVd3VkaTZjN1p3eVZ2SEVBcEF5ZlFHaHRLa1dDdnBBMENEMnZpRWtyODVMN2NhQmFyOE9QWGlTNGdiWGVTVVkyRENUMEU4TkVrc3FCTU1iTGhsalo5RUdQT2U2V1hVSExfME1IXzN6TEhxVlNncnR0SXdSblJyN0RyOEN2bGkzOXpJS09xdDhyQm5lSzVub2t6VDdLb0VvLTlTQzd2NDJCX1N6TU92R2RBOWpTblJHNG80N0VPZ9IB0wFBVV95cUxNaDFLTnJ6MksyV1RvdU5zeHAwZWZ0ZmVUMGRvU1cyVFZMX1RyWThkTV8wTkM5VWpQOWRnYVNLcFQ1MEtGTWRDR3VLT0g1cTFRRmgtbGZyWHJidTdMWFVEXzhiZTVUaXVSNzh6djFyUEYyQk4zT1g2QjlKVkRWZ1NWdjVzQ1l6SUhFQ0x4NnJMbmkyN0doMU9Rd2JRbF9vM0RrTFVkVnFDZWJ1RTBoWjB4Ry1aSW10ZDdndGtaYTMxQWYxN0Jfa0ZEWWRsTlJKRUdOekFZ?oc=5",
-        "published": "2026-12-20T18:26:00+00:00",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmQtVEY5aWI3Ump3NlZxcTl5cUxHTkVZOGdweUI5VHJ1aXQ4Y3ViUWRoTWlUczJGWGhoVTJWcW9xc3kySG9iTlVNM3hrdVhaNnlUUDVOdTB2eWVvY3R2QWFyc3RZa0JSMXJmM3RZWlF0S0NLY0pWaEtyVkJtOGg0ejY0b19TZFVyU1BwR3QxSlFHUEhGX21BTXNSUkN1blFtVTRjenNyVS1ZVDJHSWlJ0gG0AUFVX3lxTE51bjBTQTV2dm8tV1hzWUd2SVN6bFFINUpTcFh6ZEl1WW8tYlBvZGs4cmJzdW9WZW1yenNOYmxuSEFhelpGd3JQb1FFY2pvMFV4ZTdkd0FKbEhPWGIzN0gzUGV3c2NmQlBUYVlIT0FzUkNrcE0yQ19qTlcyd3ZTNGlIblMyS1pjR1g2STAtR2RTckVTQXlsY0hqNktrSTR4ak1rVkItX1JiQ2hMbTVBTkhpQjdUTA?oc=5",
+        "published": "2026-12-20T23:09:31+00:00",
         "indexed_by": "Google News RSS",
         "parties_mentioned": [
-          "BJP",
           "INC"
         ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "College sports bill clears Congress, reshaping athlete pay rules - The Washington Post",
+        "description": "College sports bill clears Congress, reshaping athlete pay rules    The Washington Post",
+        "source": "The Washington Post",
+        "domain": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEdMVEJZLURUZmpzcnh2d2JkNWtabFM5dWlDaVRzV1V1ekdHYnU1V29TQmNRMmpBUWlVOUxoWUhWVjhZUFlfUWxETG9hdWZUaENHZkZCYjBMQVc0RzM0UTY0WnRIV0V2aGtIVXFSY3FlVjdYTFVQc0dseW4yVy0wdnNXbGg5TmcxQVA1QUN5UGhDYTJHekhUekxPazlMekhPZGRncDktNXZYYlVkWHYxQkJqR19ZQQ?oc=5",
+        "published": "2026-12-20T23:06:09+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "TN: BJP flags Lankan MP’s attendance at CM Vijay event - The Hans India",
+        "description": "TN: BJP flags Lankan MP’s attendance at CM Vijay event    The Hans India",
+        "source": "The Hans India",
+        "domain": "The Hans India",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnlyblY2amphZzlHY0Z6UU1lTDNxc2ZIZ3RCY1ZFV0ZqcEFzLVFmaWwzNVNwZEdjR2VQMVUwZXRFRzRvbkUyTjdwRGF1bDJ6VHlEcGhrRTEyeUFmLXRXbzhIRkhBMUZtUkdSX25fT2VmNjRfcXFGNWFubFU1UXhoYVVkRmNfWGwzRHhnSDVJczNWWFlzREdFbm5qLTVaLVczN3pUQ1EwbmZ1TWpSVEHSAbMBQVVfeXFMTWlNbWdGUkc0LWdGVjZzREJXcjFRZ19BbENBLVNIQTdaNFJiTGQ3eHhUdU5pR2xlX0RyT3o0Y1RfWFFuN0FGUWdEWlFCbUhJcDBxMDdRSWlFUTR3bVhwRmY2QklFX24wQ3ROWWkxRFdPSlBhcmRYX2ZLT2pQc2lwXzNwcGI0b0tWQmxXYUtqNmwwTHJQRVdmVnc1ejRVUzAyUnp0cHV6NC1YR0UwOWFNNGJWb2c?oc=5",
+        "published": "2026-12-20T22:58:25+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "BJP"
+        ],
         "party": "BJP",
-        "label": "BJP · INC"
+        "label": "BJP"
+      },
+      {
+        "title": "PMK, Congress condemn Centre’s nod for Mekedatu dam studies - The Hans India",
+        "description": "PMK, Congress condemn Centre’s nod for Mekedatu dam studies    The Hans India",
+        "source": "The Hans India",
+        "domain": "The Hans India",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2RoUDR3RTg0bG9QcEFudk5GUTdHMTFOR0lUek5YTi1fOHdMYTZWeUhRSkdJbHd2RlJGM2dVT2RaUHZMclFQNUZXTEdra19JN3F5V1VIT09sU1lqckp3UzBoOVlUd0VpVXBUOHBHN3RTb1llNkstaWFvWlZ4ZmRZcVRKM25HT1JxMWVUQXJvb3pBQ3ZNWGpPc25CcTM0U3RNa3RaMUNPZTc4TEhibUE0Njh6Q3LSAboBQVVfeXFMT1MyRThlci1mWV9LaU15TUtfMVphd093bnpGeUg2QzVjbF9XaFV0d2FYWS15amZXR0FnbExqNG4xZTRDck1sYnVQMHFGQVVvTjcxcnBqbjg4M19SQmh4SDZocHVYc2Y4VlhKeXpUTXhmV1BwLWJOZ1UwSVZoMkhJM1NwbHRuQW1CVnlVOFNwLVZqS0JiQmdmRUQzY2xLUEcwM05tamtoOTJ0dm5mRkN4V0FfREZSNExMRi1n?oc=5",
+        "published": "2026-12-20T22:53:16+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Kharge meets family of slain Mohali Congress chief - The Hans India",
+        "description": "Kharge meets family of slain Mohali Congress chief    The Hans India",
+        "source": "The Hans India",
+        "domain": "The Hans India",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTkd6SERiRXZpeW9NRmNMbkFjaDVSR29RdE13SlBVZWRTT0k0UTFqWXlMUEc5Z1ZVaVctV09ZeFlLQTNYd3RDSDBpbUkyemVyc245UTVnSnlPNXdlY0Y5T0lBcHo2bEZEckF5OVZBc1JmQU0wcTI1bzMtWTJIQmVXQWRvMGV6WmJ4VG5BQkhEYTBoQ01SdWRMZUpRNFM3XzRfMUtR0gGoAUFVX3lxTE5Iby1JSlN6U21pMVpiU2VuZ2Z0V3BoT2ZodGxMV0hjM3B3YnM0ZmlpSm1OZXNxOFQyY3RvZF84b0dNTC1sY0JmZEdrNDF2ZmV3dWE2bkwzRGswLV96WkQ4WTB4RkZGN3EyNG53a3kwS2lBX2ROSEJuWkZTNjU4ZmxKUlh6UUVOd09FQ3VTNlhaTnhuUFVWYnllUnZQT01Nd3VGdndwZGJCUA?oc=5",
+        "published": "2026-12-20T22:29:42+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Trade pacts opening doors to opportunities, Congress stalled India growth: PM Modi - The Indian Express",
+        "description": "Trade pacts opening doors to opportunities, Congress stalled India growth: PM Modi    The Indian Express",
+        "source": "The Indian Express",
+        "domain": "The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNazFzWERSeFRmMHEyZnhSUTZZVUM3LVNWV0ZnMGpmWi0zaHN6Y0lHU2JPaXdjSHFYcjNzRTc4RVZvMTNaS3RTZ3U4QWhMZkdrSkQzaDQtQVFtRTJLc2JHWVhUc2t0MHMtNEtoUUw3cmxibnE1WmtVN3JXSkViN3h5OHJKR0xhU0VucTJDc0k1TTZUVG9Jc2xnUjhIUllITTY4Uks2R3J5NVBzVHhXNVVEUHRsdXJ6QTJua1hrdTRZdnJXQ0VNN0dwMUV30gHQAUFVX3lxTFBhUVpfOFkwa3dGeHNUZzhFcEFDMHRfZFBnX0FBUEs0MFFsNkZXSGVHQ1J3N0pQT3VwUnhkbDh1RElFbS1idU1PaERURUgzemI1cXFnOVpkVGtqb0FPdlZIaFdoYmZfSkhaZWRlV1pVS2VINEdWSmJxM1l4a2liNUpucDlmYnkxUjNxWGViamR0ZHdoTlBsMFBRWU53aVUxUFRveUtMY0Q0bE9ka2VRNDd3WHY5bmtnMW9ZeVRrTGRpSmRtcDNoQlg2M0NkUmxxUjE?oc=5",
+        "published": "2026-12-20T22:19:22+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "BJP sees Bengal poll win as a model for national expansion - The Times of India",
+        "description": "BJP sees Bengal poll win as a model for national expansion    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdkFGZGl1aEdNa0hENFhtNW8xaE5pOG1IOTVyWjR0TWRlR2VqSFZ0QnI5SFRUTEdDYVRzQU9QYnJJQUpnZC1wcElUOGRmYUU4dVFzRVpDR0w2OXhPLWhERU82aTk1dnJVd0dBS2VaRnVoMVA0bEJvY2lHNmFMbEFuWkN5QTRXb0diOEhfQkZleVF5SVRrdVBGcEJhNXdHTFdDYlBjSlV6aXJTOWdXTnZwREFSRHUwdEFEZmZnS0NHTzR1cG83bnBLRGRWVXc2UdIB0wFBVV95cUxOM2FxRXBGanFWZ1MwNEJsYlhac0RHeWVWUnpzSFcyS0gydFlHMzI4UmZUN2NQejJiSFNFQ1hPdWN0MXN0bjdoSkRvSWdacGZsWnF0ZlBrYnBRRkJDbUhyY3BOVWctYnYzdkkxeWxLMkdpZkN2bnY1bFJQV3k4TXRpdXplZ0xFVFA0NkgxU1ExbVhNQUJGWUFUTnlVUFhXX1M3MWVRRkxxZDZMUlpsTDhzV19hTGZGcmx3cGR5Y3JPVHh1SUFhVTZqV3U5c3JtbTR3MUUw?oc=5",
+        "published": "2026-12-20T22:13:00+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "BJP"
+        ],
+        "party": "BJP",
+        "label": "BJP"
+      },
+      {
+        "title": "\"Strong feeling in Maharashtra that NCP(SCP) shouldn't be part of INDIA bloc and MVA\": Congress' Prithviraj Chavan - ANI News",
+        "description": "\"Strong feeling in Maharashtra that NCP(SCP) shouldn't be part of INDIA bloc and MVA\": Congress' Prithviraj Chavan    ANI News",
+        "source": "ANI News",
+        "domain": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWGZMUEY0WFRfR3lLWWp5ZFE5MldTSGZQMGpNT3otcUUzcjh2ZXhycTVhelAzeVNPTExnTVhQa3hFRW5IYmpIeE8wNkZFUEJXQ3F3YnBRdjA5T2I2UFZmM2RZTEJ6VmF4NnR3ZFBQeTBEc253MmR6VmF2SEdEOUViV0xfVWFhTExTOWFIeHNpOW9UQXRjRHhYTmFMVFJhNXlXRF9Sa2pwcWxCM2YwM1IyelJpVUZ2bFdicEdUQVRKM3A4S01wY2dVNUlWMEFWMjJoMHlYcDNzbTl2VUZHX1g1UlNaeVRGWHpmVUZIeW5HajZvWFZIcW9nOHFmbWs?oc=5",
+        "published": "2026-12-20T22:09:00+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Punjab polls: Akali promises Rs 10 lakh loans to help drug addicts start businesses - India Today",
+        "description": "Punjab polls: Akali promises Rs 10 lakh loans to help drug addicts start businesses    India Today",
+        "source": "India Today",
+        "domain": "India Today",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkJjUFJpdGxzWTlNTGlCRDVEcmtoaDBOMGExdDMtbXV6SmxXel9sVEF4X19zb294Yk9TT01zdXRDN25Jal9qQ3lIZEhhbzh3Ynp3dnFNUXZEMmFlWm5KYTFYd0ZBRGhFN01oWXJHNm0tZVN2S0tGWlAyYXlPOGNHTGFzZmhXNlNKZlNsb2ZPNnp3WTNoXzlGT0RISW9OemFndXFPVkVDSXBIcFY1MzRnRy11aUNMb2dWNGlBbnREQTMzT3U1UWVZX0hiUkR2aXZ2?oc=5",
+        "published": "2026-12-20T21:27:53+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [],
+        "party": "",
+        "label": ""
+      },
+      {
+        "title": "Sandeep calls for stronger Mahila Congress network - The Hans India",
+        "description": "Sandeep calls for stronger Mahila Congress network    The Hans India",
+        "source": "The Hans India",
+        "domain": "The Hans India",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1BOb2c2NDEzVF81WU5ZZ2Rza0dNcTJnTk1OVHFRRkJ4T2FxQ01mYS1EaHBiNEpLaXY3dWdEUkFNd1FIZzJxSUl3Wnl0N0trMW9RVkJQTVotQkRpeUpqYkMtT1Yyd291TE5xdGxtdkFZd1VmdHRtY2trc0dkdlVvb3o1T0pSU3k4ZjdGNXdSUjhLek56dnBPWnphb2VOTVNCQzhKTmNQbnpGZGZQX0HSAbMBQVVfeXFMTlQ1VnVISzJLeVpzLUl3ZVFZaWF3N2tyLTNqU0hIVWVQcDZpWGJFTkJjdzhXMHkyenJhZEVfekxNYm5Mbl9wT0lodVJzV1dpbFdkM0FSUWJicDJBQVY0VHRFWnZ4OWR1TkNleUhYb0NLLWlkejByMDZTYXZwSEtaSWFYdV9UZFlVS3I0bWVLMFRPOFhISDdVZVVZNjZHTnVaWGN2bG82c1BWcmZGd1g2RDhnMmM?oc=5",
+        "published": "2026-12-20T21:13:16+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
+      },
+      {
+        "title": "Congress slams delays in Gujarat higher education admissions - The Times of India",
+        "description": "Congress slams delays in Gujarat higher education admissions    The Times of India",
+        "source": "The Times of India",
+        "domain": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNalhjXzJkZEtNMk1jWmVlSUJmeWtTM05uQXBMbFlCYi12Ym9ZUnVpaFZ0cUQzWjRtRk56c3pxUURUYjB6VGNwSjljemdKWno2a21DSHJsVlp3VW9TbWhSSGQ3X0FGcDVfc1lLUTJMUFhMU2s4MXBham9MX2hXdjBDRDJ0T3E1aHZpMFBlSXRRX0p6cjRNcDQ0bEg2SzRoQVd3Tzk4eFdBTzk4QnI2OUlkbUM1aFd0dXVoZ3JrRnJEVkotWHpaSC15NGZHbkZ0RUF5X2tV0gHYAUFVX3lxTFBoaFNGdVdEZG1sT21ENFE1RFIteGZGQlRCckpGSWEyYWJBZ2wyeUxPSy1CSUZjdmdrckU5MDJ1S3oySjZHeWpmTExON29mbmsyOENLMk9SR3BJZXdlUFQ1THN4RXUtVHNLXzk4VWo0ODZQQkVxT29xMGY0Y2RCeWROMU1UYXkyYjR6U3owY0JTbjRNN0d1TTJObmQyQnhDMGtCYVVxWHdLVUN6VjBvMjJoeGdaclJxRGVQSXFnSWpvM0dYUlNVVHdNWDBfZExyOXJEWC1BV2ZBYQ?oc=5",
+        "published": "2026-12-20T21:03:00+00:00",
+        "indexed_by": "Google News RSS",
+        "parties_mentioned": [
+          "INC"
+        ],
+        "party": "INC",
+        "label": "INC"
       }
     ]
   }
